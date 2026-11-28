@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-28T14:12:45.927036+00:00",
+  "last_checked_utc": "2026-11-28T22:49:02.668507+00:00",
   "last_checked_fr": "28 novembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -22,14 +22,40 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 1,
+      "detections": 2,
       "liens_examines": 19,
       "extractions_vides": 4,
       "liens_trouves": 135,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 1,
+        "nombre": 2,
         "articles": [
+          {
+            "type": "media_independant_investigation",
+            "source": "Blast",
+            "titre": "Cher David Lisnard – Boxing Day #104",
+            "url": "https://www.blast-info.fr/articles/2026/cher-david-lisnard-boxing-day-104-y8NXKibUR1-z21VJJHCnUg",
+            "resume": "Mercredi 25 novembre , vous étiez l’invité du journal de 20h de France 2, félicitations, pour une interview consacrée à votre réélection à la tête de l’Association des maires de France (AMF) et, surtout, à votre candidature présidentielle, qui n’a pas franchement déchaîné les passions puisqu’en trois minutes ce sont environ 650 000 téléspectateurs et téléspectatrices qui ont zappé, joli score, la chute d’audimat atteignant même 1,1 million au bout de 15 minutes, visiblement il s’est passé quelque chose. En un quart d’heure France 2 a ainsi perdu 28% de son audience, laquelle est passée de 3,9 à 2,8 millions, ce qui signifie que vous avez…",
+            "date_detection": "28 novembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [
+              "École",
+              "Santé",
+              "Énergie",
+              "Fiscalité",
+              "Finances publiques",
+              "Écologie",
+              "Institutions / libertés publiques",
+              "Immigration",
+              "Travail"
+            ],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
           {
             "type": "media_independant_investigation",
             "source": "Blast",
