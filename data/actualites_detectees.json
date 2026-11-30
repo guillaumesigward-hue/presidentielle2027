@@ -3275,5 +3275,23 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10404 Pres IV CLUSTER17 Politico 30 novembre",
+    "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+    "date_detection": "30 novembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10402 Pres popularite executif CSA JDD 28 novembre",
+    "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2429",
+    "date_detection": "30 novembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
   }
 ]

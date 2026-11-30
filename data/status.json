@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-11-29T23:08:58.005311+00:00",
-  "last_checked_fr": "29 novembre 2026",
+  "last_checked_utc": "2026-11-30T16:56:15.548508+00:00",
+  "last_checked_fr": "30 novembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
       "ok": true,
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/2027-Presidentielle",
-      "notices_detectees": 266,
-      "dernier_id_detecte": 2428,
+      "notices_detectees": 268,
+      "dernier_id_detecte": 2430,
       "publication_automatique": false,
       "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
     },
@@ -25,7 +25,7 @@
       "detections": 2,
       "liens_examines": 19,
       "extractions_vides": 4,
-      "liens_trouves": 134,
+      "liens_trouves": 135,
       "etat_extraction": "partielle",
       "mise_a_jour": {
         "nombre": 2,
@@ -36,7 +36,7 @@
             "titre": "Cher David Lisnard – Boxing Day #104",
             "url": "https://www.blast-info.fr/articles/2026/cher-david-lisnard-boxing-day-104-y8NXKibUR1-z21VJJHCnUg",
             "resume": "Mercredi 25 novembre , vous étiez l’invité du journal de 20h de France 2, félicitations, pour une interview consacrée à votre réélection à la tête de l’Association des maires de France (AMF) et, surtout, à votre candidature présidentielle, qui n’a pas franchement déchaîné les passions puisqu’en trois minutes ce sont environ 650 000 téléspectateurs et téléspectatrices qui ont zappé, joli score, la chute d’audimat atteignant même 1,1 million au bout de 15 minutes, visiblement il s’est passé quelque chose. En un quart d’heure France 2 a ainsi perdu 28% de son audience, laquelle est passée de 3,9 à 2,8 millions, ce qui signifie que vous avez…",
-            "date_detection": "29 novembre 2026",
+            "date_detection": "30 novembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "École",
@@ -62,7 +62,7 @@
             "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
             "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
             "resume": "Fin février 2026, Christian Estrosi, vice-président du parti Horizons d'Édouard Philippe, voit se matérialiser son pire cauchemar : son meilleur ennemi Eric Ciotti le devance largement dans la campagne des municipales de Nice. Devant la défaite qui se dessine, l’homme aux abois, recourt à une stratégie baroque. Depuis le 20 février 2026, une équipe secrète travaillé à le sauver, en parallèle de l’équipe officielle .",
-            "date_detection": "29 novembre 2026",
+            "date_detection": "30 novembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Institutions / libertés publiques",
@@ -129,14 +129,14 @@
     "notices_examinees": 8,
     "scenarios_extraits": 0,
     "non_exploitables": [
+      "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
       "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
       "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2417",
       "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2416",
       "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2410",
       "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2406",
       "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2402",
-      "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2393",
-      "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387"
+      "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2393"
     ],
     "nouvelles_personnes_testees": 0
   },
