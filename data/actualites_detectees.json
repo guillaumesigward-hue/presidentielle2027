@@ -3293,5 +3293,23 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10406 Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre",
+    "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2432",
+    "date_detection": "2 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10405 Pres IV IFOP 1er decembre",
+    "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+    "date_detection": "2 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
   }
 ]
