@@ -3311,5 +3311,32 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "2027 - Présidentielle",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/bytag/14/2027-Presidentielle",
+    "date_detection": "4 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "2022 - 2° tour présidentielle",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/bytag/11/2022-2-tour-presidentielle",
+    "date_detection": "4 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "2022 - 1er tour présidentielle",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/bytag/12/2022-1er-tour-presidentielle",
+    "date_detection": "4 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
   }
 ]

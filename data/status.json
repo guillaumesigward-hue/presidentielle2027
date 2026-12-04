@@ -1,13 +1,15 @@
 {
-  "last_checked_utc": "2026-12-03T18:50:29.776869+00:00",
-  "last_checked_fr": "3 décembre 2026",
+  "last_checked_utc": "2026-12-04T14:02:05.108683+00:00",
+  "last_checked_fr": "4 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
-      "ok": false,
+      "ok": true,
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/2027-Presidentielle",
-      "erreur": "HTTP Error 404: Not Found",
-      "publication_automatique": false
+      "notices_detectees": 3,
+      "dernier_id_detecte": 2027,
+      "publication_automatique": false,
+      "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
     },
     "verian": {
       "ok": true,
@@ -34,7 +36,7 @@
             "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
             "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
             "resume": "Fin février 2026, Christian Estrosi, vice-président du parti Horizons d'Édouard Philippe, voit se matérialiser son pire cauchemar : son meilleur ennemi Eric Ciotti le devance largement dans la campagne des municipales de Nice. Devant la défaite qui se dessine, l’homme aux abois, recourt à une stratégie baroque. Depuis le 20 février 2026, une équipe secrète travaillé à le sauver, en parallèle de l’équipe officielle .",
-            "date_detection": "3 décembre 2026",
+            "date_detection": "4 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Institutions / libertés publiques",
