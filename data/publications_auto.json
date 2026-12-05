@@ -1,6 +1,24 @@
 {
-  "last_checked_utc": "2026-12-04T14:02:05.108683+00:00",
+  "last_checked_utc": "2026-12-04T23:56:54.118456+00:00",
   "articles": [
+    {
+      "titre": "Bardella : Non, le RN n’est toujours pas le bienvenu aux Antilles",
+      "source": "Blast",
+      "url": "https://www.blast-info.fr/articles/2026/bardella-non-le-rn-nest-toujours-pas-le-bienvenu-aux-antilles-cPXIZsajSOWAsDoxvITLWA",
+      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
+      "date_publication": "2026-12-04T15:50:38.735000+00:00",
+      "controle": "automatique",
+      "themes": [],
+      "candidats_mentions": [
+        "Jordan Bardella"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Lien de presse — contrôle automatique",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
     {
       "titre": "Cher David Lisnard – Boxing Day #104",
       "source": "Blast",
@@ -25,7 +43,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
       "resume_tente_utc": "2026-11-28T22:59:50.090559+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -47,7 +65,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -72,7 +90,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
       "resume_tente_utc": "2026-11-21T22:27:44.974867+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -97,7 +115,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
       "resume_tente_utc": "2026-11-19T23:54:24.406650+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -127,7 +145,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
       "resume_tente_utc": "2026-11-16T16:11:50.516158+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -149,31 +167,9 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
+      "derniere_verification_utc": "2026-12-04T23:56:54.118456+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
-    },
-    {
-      "titre": "Sois jeune et ne te tais (surtout) pas",
-      "source": "Blast",
-      "url": "https://www.blast-info.fr/emissions/2026/sois-jeune-et-ne-te-tais-surtout-pas-Osuly8W6Sj2qShbOJL7R6g",
-      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
-      "date_publication": "2026-11-12T17:21:35.862000+00:00",
-      "controle": "automatique",
-      "themes": [
-        "Institutions / libertés publiques"
-      ],
-      "candidats_mentions": [
-        "Éric Zemmour"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-04T14:02:05.108683+00:00",
-      "resume_tente_utc": "2026-12-04T14:13:04.822262+00:00",
-      "resume_statut": "indisponible",
-      "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
-      "resume_erreur": "ValueError"
     }
   ]
 }

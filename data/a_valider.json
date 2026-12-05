@@ -1668,5 +1668,19 @@
     ],
     "statut": "À vérifier manuellement",
     "publication_automatique": false
+  },
+  {
+    "source": "Blast",
+    "titre": "Bardella : Non, le RN n’est toujours pas le bienvenu aux Antilles",
+    "url": "https://www.blast-info.fr/articles/2026/bardella-non-le-rn-nest-toujours-pas-le-bienvenu-aux-antilles-cPXIZsajSOWAsDoxvITLWA",
+    "resume": "",
+    "date_detection": "4 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "Jordan Bardella"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
   }
 ]
