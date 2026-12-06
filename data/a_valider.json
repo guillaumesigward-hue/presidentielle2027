@@ -1682,5 +1682,19 @@
     ],
     "statut": "À vérifier manuellement",
     "publication_automatique": false
+  },
+  {
+    "source": "Blast",
+    "titre": "Lisnard : est-ce qu'il se passe vraiment quelque chose ?",
+    "url": "https://www.blast-info.fr/emissions/2026/lisnard-est-ce-qu-il-se-passe-vraiment-quelque-chose-Jb5IF8EUQOagp7kyp6ReEA",
+    "resume": "Présenté comme un grand libéral, vendu comme un homme de terrain, au contact des Français, David Lisnard est de plus en plus placé comme un candidat sérieux à droite. Qui est-il, et à quoi ressemble vraiment sa « liberté » ? C’est ce qu’on va découvrir dans ce nouvel épisode de Propaganda.",
+    "date_detection": "6 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
   }
 ]
