@@ -1,6 +1,6 @@
 {
-  "last_checked_utc": "2026-12-08T05:42:19.338190+00:00",
-  "last_checked_fr": "8 décembre 2026",
+  "last_checked_utc": "2026-12-09T02:38:28.204439+00:00",
+  "last_checked_fr": "9 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
@@ -22,37 +22,21 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 3,
+      "detections": 1,
       "liens_examines": 19,
       "extractions_vides": 4,
-      "liens_trouves": 135,
+      "liens_trouves": 134,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 3,
+        "nombre": 1,
         "articles": [
-          {
-            "type": "media_independant_investigation",
-            "source": "Blast",
-            "titre": "Bardella : Non, le RN n’est toujours pas le bienvenu aux Antilles",
-            "url": "https://www.blast-info.fr/articles/2026/bardella-non-le-rn-nest-toujours-pas-le-bienvenu-aux-antilles-cPXIZsajSOWAsDoxvITLWA",
-            "resume": "",
-            "date_detection": "8 décembre 2026",
-            "nature": "actualité à qualifier",
-            "themes": [],
-            "candidats_mentions": [
-              "Jordan Bardella"
-            ],
-            "statut": "À vérifier manuellement",
-            "publication_automatique": false,
-            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
-          },
           {
             "type": "media_independant_investigation",
             "source": "Blast",
             "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
             "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
             "resume": "Fin février 2026, Christian Estrosi, vice-président du parti Horizons d'Édouard Philippe, voit se matérialiser son pire cauchemar : son meilleur ennemi Eric Ciotti le devance largement dans la campagne des municipales de Nice. Devant la défaite qui se dessine, l’homme aux abois, recourt à une stratégie baroque. Depuis le 20 février 2026, une équipe secrète travaillé à le sauver, en parallèle de l’équipe officielle .",
-            "date_detection": "8 décembre 2026",
+            "date_detection": "9 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Institutions / libertés publiques",
@@ -60,22 +44,6 @@
             ],
             "candidats_mentions": [
               "Édouard Philippe"
-            ],
-            "statut": "À vérifier manuellement",
-            "publication_automatique": false,
-            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
-          },
-          {
-            "type": "media_independant_investigation",
-            "source": "Blast",
-            "titre": "Lisnard : est-ce qu'il se passe vraiment quelque chose ?",
-            "url": "https://www.blast-info.fr/emissions/2026/lisnard-est-ce-qu-il-se-passe-vraiment-quelque-chose-Jb5IF8EUQOagp7kyp6ReEA",
-            "resume": "Présenté comme un grand libéral, vendu comme un homme de terrain, au contact des Français, David Lisnard est de plus en plus placé comme un candidat sérieux à droite. Qui est-il, et à quoi ressemble vraiment sa « liberté » ? C’est ce qu’on va découvrir dans ce nouvel épisode de Propaganda.",
-            "date_detection": "8 décembre 2026",
-            "nature": "actualité à qualifier",
-            "themes": [],
-            "candidats_mentions": [
-              "David Lisnard"
             ],
             "statut": "À vérifier manuellement",
             "publication_automatique": false,
@@ -135,7 +103,7 @@
   "campagnes_automatiques": {
     "pages_examinees": 59,
     "pages_accessibles": 43,
-    "propositions_extraites": 3,
+    "propositions_extraites": 2,
     "statuts_actualises": 0,
     "sources": {
       "Gabriel Attal": {
