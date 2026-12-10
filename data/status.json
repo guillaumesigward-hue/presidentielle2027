@@ -1,6 +1,6 @@
 {
-  "last_checked_utc": "2026-12-09T19:00:06.657357+00:00",
-  "last_checked_fr": "9 décembre 2026",
+  "last_checked_utc": "2026-12-10T20:53:21.417647+00:00",
+  "last_checked_fr": "10 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
@@ -25,7 +25,7 @@
       "detections": 1,
       "liens_examines": 19,
       "extractions_vides": 4,
-      "liens_trouves": 134,
+      "liens_trouves": 133,
       "etat_extraction": "partielle",
       "mise_a_jour": {
         "nombre": 1,
@@ -36,7 +36,7 @@
             "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
             "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
             "resume": "Fin février 2026, Christian Estrosi, vice-président du parti Horizons d'Édouard Philippe, voit se matérialiser son pire cauchemar : son meilleur ennemi Eric Ciotti le devance largement dans la campagne des municipales de Nice. Devant la défaite qui se dessine, l’homme aux abois, recourt à une stratégie baroque. Depuis le 20 février 2026, une équipe secrète travaillé à le sauver, en parallèle de l’équipe officielle .",
-            "date_detection": "9 décembre 2026",
+            "date_detection": "10 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Institutions / libertés publiques",
@@ -60,7 +60,7 @@
       "detections": 0,
       "liens_examines": 20,
       "extractions_vides": 0,
-      "liens_trouves": 167,
+      "liens_trouves": 165,
       "etat_extraction": "ok",
       "mise_a_jour": {
         "nombre": 0,
@@ -102,13 +102,13 @@
   },
   "campagnes_automatiques": {
     "pages_examinees": 59,
-    "pages_accessibles": 43,
-    "propositions_extraites": 2,
+    "pages_accessibles": 47,
+    "propositions_extraites": 3,
     "statuts_actualises": 0,
     "sources": {
       "Gabriel Attal": {
         "examinees": 10,
-        "accessibles": 10
+        "accessibles": 9
       },
       "Bruno Retailleau": {
         "examinees": 10,
@@ -116,7 +116,7 @@
       },
       "Fabien Roussel": {
         "examinees": 6,
-        "accessibles": 0
+        "accessibles": 5
       },
       "Jean-Luc Mélenchon": {
         "examinees": 10,
