@@ -3370,5 +3370,26 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "media_independant_investigation",
+    "source": "Blast",
+    "titre": "David Lisnard, une campagne sous influence israélienne ?",
+    "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
+    "resume": "Pour David Lisnard, Emmanuel Macron a « commis une faute lourde » en reconnaissant l'État de Palestine. Invité de « L'Heure de vérité » sur France 2, jeudi 10 décembre, le candidat à l'Élysée a réaffirmé son soutien à Israël. Le maire de Cannes, favori de la droite selon les sondages, a estimé que cette reconnaissance relevait « soit d’une immense naïveté, soit d’une grande hypocrisie.",
+    "date_detection": "11 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie",
+      "Écologie",
+      "Institutions / libertés publiques",
+      "Travail"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
   }
 ]

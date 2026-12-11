@@ -1,6 +1,33 @@
 {
-  "last_checked_utc": "2026-12-10T20:53:21.417647+00:00",
+  "last_checked_utc": "2026-12-11T21:58:46.556037+00:00",
   "articles": [
+    {
+      "titre": "David Lisnard, une campagne sous influence israélienne ?",
+      "source": "Blast",
+      "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
+      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
+      "date_publication": "2026-12-11T18:00:00+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie",
+        "Écologie",
+        "Institutions / libertés publiques",
+        "Travail"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Lien de presse — contrôle automatique",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "resume_statut": "disponible",
+      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
+      "resume_tente_utc": "2026-12-11T22:09:37.582402+00:00",
+      "resume": "Selon Blast, la campagne présidentielle de David Lisnard est influencée par des lobbies israéliens comme Elnet. Le maire de Cannes, favori des sondages à droite, a reçu le soutien de personnalités pro-israéliennes lors de rassemblements politiques. Lisnard a également recruté des experts de sécurité et des conseillers proches d'Israël, ce qui soulève des questions sur la neutralité de sa campagne.\n\nL'équipe de communication de David Lisnard n'a pas répondu aux questions de Blast au moment de la publication de l'article. Aucune déclaration officielle n'est disponible pour commenter ces allégations.",
+      "resume_empreinte": "1fb5dbeb59566ee2f285d6fb6064863d26ad870e13c92014867c5991f573e156",
+      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
+    },
     {
       "titre": "Lisnard : est-ce qu'il se passe vraiment quelque chose ?",
       "source": "Blast",
@@ -15,7 +42,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -33,7 +60,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -61,7 +88,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
       "resume_tente_utc": "2026-11-28T22:59:50.090559+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -83,7 +110,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -108,7 +135,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
       "resume_tente_utc": "2026-11-21T22:27:44.974867+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -133,42 +160,12 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
+      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
       "resume_tente_utc": "2026-11-19T23:54:24.406650+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
       "resume": "Selon Blast, Christian Estrosi, maire de Nice, a été impliqué dans une opération controversée visant à déstabiliser son adversaire Eric Ciotti lors de la campagne municipale de 2026. Cette opération a consisté à déposer une tête de porc et une affiche antisémite devant la maison d'Estrosi, qui est marié à une femme juive. L'enquête révèle que deux hommes, Sevan Bolikian et Mohamed Slama, ont été mis en examen pour cette affaire.\n\nChristian Estrosi et Laura Tenoudji n'ont pas souhaité commenter cette affaire. Les avocats de Sevan Bolikian et Mohamed Slama ont invoqué le secret de l'instruction, empêchant toute communication sur l'enquête en cours.",
       "resume_empreinte": "386f4cf4716c0d2db86352a54e5f0da77ac5cd11572a12809bfaadce121cb073",
-      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
-    },
-    {
-      "titre": "Cher Teddy Riner – Boxing Day #102",
-      "source": "Blast",
-      "url": "https://www.blast-info.fr/articles/2026/cher-teddy-riner-boxing-day-102-wwaCiu5US7KC3Ofbt_4TWw",
-      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
-      "date_publication": "2026-11-14T16:00:00+00:00",
-      "controle": "automatique",
-      "themes": [
-        "École",
-        "Santé",
-        "Fiscalité",
-        "Finances publiques",
-        "Institutions / libertés publiques",
-        "Immigration",
-        "Travail"
-      ],
-      "candidats_mentions": [
-        "Gabriel Attal"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-10T20:53:21.417647+00:00",
-      "resume_tente_utc": "2026-11-16T16:11:50.516158+00:00",
-      "resume_statut": "disponible",
-      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
-      "resume": "Selon Blast, Teddy Riner a annoncé sa candidature à l'élection présidentielle en dénonçant un système où les travailleurs durs paient pour les autres. Cette candidature a suscité un grand intérêt médiatique, avec plus de 1 000 mentions dans les médias francophones en trois jours.\n\nAucune réponse officielle n'est rapportée dans l'article. Cependant, Emmanuel Macron a déclaré être heureux de la candidature de Riner, tandis que Pierre Gattaz a salué ses valeurs de travail et de mérite. La réaction de Bruno Retailleau a été plus nuancée, suggérant que les choses se clarifieront avec le temps.",
-      "resume_empreinte": "b78f1b0c2aee1aa9d30064da80ce027f92ee74624b822ce034e83c92fc482756",
       "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
     }
   ]

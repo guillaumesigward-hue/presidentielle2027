@@ -1,15 +1,13 @@
 {
-  "last_checked_utc": "2026-12-10T20:53:21.417647+00:00",
-  "last_checked_fr": "10 décembre 2026",
+  "last_checked_utc": "2026-12-11T21:58:46.556037+00:00",
+  "last_checked_fr": "11 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
-      "ok": true,
+      "ok": false,
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/2027-Presidentielle",
-      "notices_detectees": 0,
-      "dernier_id_detecte": null,
-      "publication_automatique": false,
-      "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
+      "erreur": "HTTP Error 404: Not Found",
+      "publication_automatique": false
     },
     "verian": {
       "ok": true,
@@ -22,21 +20,42 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 1,
+      "detections": 2,
       "liens_examines": 19,
       "extractions_vides": 4,
-      "liens_trouves": 133,
+      "liens_trouves": 132,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 1,
+        "nombre": 2,
         "articles": [
+          {
+            "type": "media_independant_investigation",
+            "source": "Blast",
+            "titre": "David Lisnard, une campagne sous influence israélienne ?",
+            "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
+            "resume": "Pour David Lisnard, Emmanuel Macron a « commis une faute lourde » en reconnaissant l'État de Palestine. Invité de « L'Heure de vérité » sur France 2, jeudi 10 décembre, le candidat à l'Élysée a réaffirmé son soutien à Israël. Le maire de Cannes, favori de la droite selon les sondages, a estimé que cette reconnaissance relevait « soit d’une immense naïveté, soit d’une grande hypocrisie.",
+            "date_detection": "11 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [
+              "Énergie",
+              "Écologie",
+              "Institutions / libertés publiques",
+              "Travail"
+            ],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
           {
             "type": "media_independant_investigation",
             "source": "Blast",
             "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
             "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
             "resume": "Fin février 2026, Christian Estrosi, vice-président du parti Horizons d'Édouard Philippe, voit se matérialiser son pire cauchemar : son meilleur ennemi Eric Ciotti le devance largement dans la campagne des municipales de Nice. Devant la défaite qui se dessine, l’homme aux abois, recourt à une stratégie baroque. Depuis le 20 février 2026, une équipe secrète travaillé à le sauver, en parallèle de l’équipe officielle .",
-            "date_detection": "10 décembre 2026",
+            "date_detection": "11 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Institutions / libertés publiques",
@@ -83,8 +102,8 @@
     }
   },
   "resumes_automatiques": {
-    "resumes": 0,
-    "reutilises": 4,
+    "resumes": 1,
+    "reutilises": 3,
     "indisponibles": 3,
     "modele": "Qwen/Qwen2.5-14B-Instruct-GGUF",
     "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
