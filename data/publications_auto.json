@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T21:58:46.556037+00:00",
+  "last_checked_utc": "2026-12-12T20:44:30.134003+00:00",
   "articles": [
     {
       "titre": "David Lisnard, une campagne sous influence israélienne ?",
@@ -20,12 +20,12 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "resume_tente_utc": "2026-12-12T20:55:12.168508+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
-      "resume_tente_utc": "2026-12-11T22:09:37.582402+00:00",
-      "resume": "Selon Blast, la campagne présidentielle de David Lisnard est influencée par des lobbies israéliens comme Elnet. Le maire de Cannes, favori des sondages à droite, a reçu le soutien de personnalités pro-israéliennes lors de rassemblements politiques. Lisnard a également recruté des experts de sécurité et des conseillers proches d'Israël, ce qui soulève des questions sur la neutralité de sa campagne.\n\nL'équipe de communication de David Lisnard n'a pas répondu aux questions de Blast au moment de la publication de l'article. Aucune déclaration officielle n'est disponible pour commenter ces allégations.",
-      "resume_empreinte": "1fb5dbeb59566ee2f285d6fb6064863d26ad870e13c92014867c5991f573e156",
+      "resume": "Selon Blast, la campagne présidentielle de David Lisnard, maire de Cannes, est influencée par des groupes pro-israéliens. L'article souligne des liens avec Elnet, un lobby israélien, et des personnalités proches d'Israël. Lisnard a été invité à deux rassemblements d'Elnet, bien qu'il n'ait finalement pas participé à l'un d'eux. Son entourage inclut des individus ayant des positions proches de l'ancien gouvernement israélien.\n\nL'équipe de communication de David Lisnard n'a pas répondu aux questions de Blast au moment de la publication. Aucune information supplémentaire n'est disponible concernant les allégations de l'article.",
+      "resume_empreinte": "e10d6f885a1aecf368c7ec4eab436aa1d10c3af74bfcfb45dd32469a8973a355",
       "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
     },
     {
@@ -42,7 +42,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -60,7 +60,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -88,7 +88,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
       "resume_tente_utc": "2026-11-28T22:59:50.090559+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -110,7 +110,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -135,7 +135,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
       "resume_tente_utc": "2026-11-21T22:27:44.974867+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -160,7 +160,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-11T21:58:46.556037+00:00",
+      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
       "resume_tente_utc": "2026-11-19T23:54:24.406650+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
