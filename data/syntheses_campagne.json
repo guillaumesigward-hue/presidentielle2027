@@ -22,7 +22,7 @@
     ],
     "nature": "Synthèse sourcée du discours",
     "evolution": "Présentation du programme au Bourget ; caractère inédit de chaque mesure non établi par cette seule transcription.",
-    "dernier_controle_utc": "2026-12-13T17:50:53.425224+00:00",
+    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
     "limite": "Source primaire de campagne : engagements attribués au candidat, sans validation indépendante de leur faisabilité.",
     "version": "synthese-campagne-v1",
     "verification_differee": false
@@ -50,10 +50,10 @@
     ],
     "nature": "Synthèse sourcée du programme",
     "evolution": "Engagements actuellement publiés ; date initiale et nouveauté politique non établies.",
-    "dernier_controle_utc": "2026-11-17T00:49:57.313278+00:00",
+    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
     "limite": "Source primaire de campagne : engagements attribués au candidat, sans validation indépendante de leur faisabilité.",
     "version": "synthese-campagne-v1",
-    "verification_differee": true
+    "verification_differee": false
   },
   {
     "candidat": "Jean-Luc Mélenchon",
@@ -69,11 +69,11 @@
     ],
     "nature": "Synthèse automatique de source primaire",
     "version": "synthese-campagne-v1",
-    "dernier_controle_utc": "2026-11-18T13:59:32.428753+00:00",
+    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
     "date_evenement": "2026-09-25T11:33:06+02:00",
     "evolution": "Document nouveau ou modifié dans la veille ; nouveauté politique non établie.",
     "limite": "Propositions du candidat, sans validation indépendante de leur faisabilité.",
-    "verification_differee": true
+    "verification_differee": false
   },
   {
     "candidat": "Nicolas Dupont-Aignan",
@@ -89,11 +89,11 @@
     ],
     "nature": "Synthèse automatique de source primaire",
     "version": "synthese-campagne-v1",
-    "dernier_controle_utc": "2026-11-18T13:59:32.428753+00:00",
+    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
     "date_evenement": "2026-09-19T15:13:01+00:00",
     "evolution": "Document nouveau ou modifié dans la veille ; nouveauté politique non établie.",
     "limite": "Propositions du candidat, sans validation indépendante de leur faisabilité. Source longue : seuls des passages ont été traités.",
-    "verification_differee": true
+    "verification_differee": false
   },
   {
     "candidat": "Nicolas Dupont-Aignan",
@@ -109,11 +109,11 @@
     ],
     "nature": "Synthèse automatique de source primaire",
     "version": "synthese-campagne-v1",
-    "dernier_controle_utc": "2026-11-18T13:59:32.428753+00:00",
+    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
     "date_evenement": "2026-11-12T11:51:43+00:00",
     "evolution": "Document nouveau ou modifié dans la veille ; nouveauté politique non établie.",
     "limite": "Propositions du candidat, sans validation indépendante de leur faisabilité.",
-    "verification_differee": true
+    "verification_differee": false
   },
   {
     "candidat": "Bruno Retailleau",
@@ -129,10 +129,10 @@
     ],
     "nature": "Synthèse automatique de source primaire",
     "version": "synthese-campagne-v1",
-    "dernier_controle_utc": "2026-11-18T13:59:32.428753+00:00",
+    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
     "date_evenement": "2026-10-08T08:45:19.602Z",
     "evolution": "Document nouveau ou modifié dans la veille ; nouveauté politique non établie.",
     "limite": "Propositions du candidat, sans validation indépendante de leur faisabilité.",
-    "verification_differee": true
+    "verification_differee": false
   }
 ]

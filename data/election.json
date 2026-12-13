@@ -179,11 +179,11 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 18
+          "pourcentage": 18.0
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "Marine Tondelier",
@@ -191,15 +191,15 @@
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 10
+          "pourcentage": 10.0
         },
         {
           "nom": "Gabriel Attal",
-          "pourcentage": 3
+          "pourcentage": 3.0
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 7
+          "pourcentage": 7.0
         },
         {
           "nom": "Dominique de Villepin",
@@ -207,11 +207,11 @@
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "David Lisnard",
-          "pourcentage": 17
+          "pourcentage": 17.0
         },
         {
           "nom": "Nicolas Dupont-Aignan",
@@ -219,15 +219,15 @@
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 31
+          "pourcentage": 31.0
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 3
+          "pourcentage": 3.0
         },
         {
           "nom": "Natacha Polony",
-          "pourcentage": 1
+          "pourcentage": 1.0
         },
         {
           "nom": "Teddy Riner",
@@ -262,43 +262,43 @@
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 11
+          "pourcentage": 11.0
         },
         {
           "nom": "Gabriel Attal",
-          "pourcentage": 3
+          "pourcentage": 3.0
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 7
+          "pourcentage": 7.0
         },
         {
           "nom": "Dominique de Villepin",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "David Lisnard",
-          "pourcentage": 18
+          "pourcentage": 18.0
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1
+          "pourcentage": 1.0
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 32
+          "pourcentage": 32.0
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 3
+          "pourcentage": 3.0
         }
       ],
       "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=3",
@@ -329,35 +329,35 @@
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 12
+          "pourcentage": 12.0
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 9
+          "pourcentage": 9.0
         },
         {
           "nom": "Dominique de Villepin",
-          "pourcentage": 3
+          "pourcentage": 3.0
         },
         {
           "nom": "David Lisnard",
-          "pourcentage": 19
+          "pourcentage": 19.0
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1
+          "pourcentage": 1.0
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 32
+          "pourcentage": 32.0
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 3
+          "pourcentage": 3.0
         }
       ],
       "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
@@ -380,11 +380,11 @@
       "resultats": [
         {
           "nom": "Nathalie Arthaud",
-          "pourcentage": 1
+          "pourcentage": 1.0
         },
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 20
+          "pourcentage": 20.0
         },
         {
           "nom": "Fabien Roussel",
@@ -396,19 +396,19 @@
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 17
+          "pourcentage": 17.0
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 3
+          "pourcentage": 3.0
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 35
+          "pourcentage": 35.0
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 5
+          "pourcentage": 5.0
         }
       ],
       "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
@@ -435,27 +435,27 @@
         },
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 21
+          "pourcentage": 21.0
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 3
+          "pourcentage": 3.0
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 15
+          "pourcentage": 15.0
         },
         {
           "nom": "David Lisnard",
-          "pourcentage": 23
+          "pourcentage": 23.0
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 2
+          "pourcentage": 2.0
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 32
+          "pourcentage": 32.0
         },
         {
           "nom": "Éric Zemmour",

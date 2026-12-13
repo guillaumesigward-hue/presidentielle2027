@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-13T17:49:59.227909+00:00",
+  "last_checked_utc": "2026-12-13T19:58:42.807808+00:00",
   "last_checked_fr": "13 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -192,15 +192,51 @@
     }
   },
   "syntheses_campagne": {
-    "documents_examines": 2,
-    "accessibles": 2,
+    "documents_examines": 13,
+    "accessibles": 10,
     "syntheses": 6,
-    "reportes": 1,
+    "reportes": 4,
     "sources": {
       "https://melenchon.fr/2026/11/07/grand-meeting-du-bourget-notre-programme-de-gouvernement/": {
         "ok": true
       },
       "https://www.edouardphilippe.fr/programme/retraites": {
+        "ok": true
+      },
+      "https://www.avecretailleau.fr/projet/theme/logement": {
+        "ok": true
+      },
+      "https://www.unenouvelleenergie.fr/notre-programme/education/": {
+        "ok": true
+      },
+      "https://www.unenouvelleenergie.fr/notre-programme/sante/": {
+        "ok": true
+      },
+      "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/": {
+        "ok": false,
+        "erreur": "ValueError"
+      },
+      "https://melenchon2027.fr/programme/decouvrir/": {
+        "ok": true
+      },
+      "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/": {
+        "ok": true
+      },
+      "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/": {
+        "ok": true
+      },
+      "https://www.avecretailleau.fr/projet/mesure/d": {
+        "ok": true
+      },
+      "https://attalpresident.fr/programme": {
+        "ok": false,
+        "erreur": "ValueError"
+      },
+      "https://www.avecretailleau.fr/projet": {
+        "ok": false,
+        "erreur": "ValueError"
+      },
+      "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers": {
         "ok": true
       }
     }
@@ -220,9 +256,8 @@
   },
   "sondages_automatiques": {
     "notices_examinees": 8,
-    "scenarios_extraits": 0,
+    "scenarios_extraits": 5,
     "non_exploitables": [
-      "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2432",
