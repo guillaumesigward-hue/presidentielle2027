@@ -166,6 +166,309 @@
   "sondages": [
     {
       "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "6dd4a437797da72a",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse offre élargie",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 31 %, Jean-Luc Mélenchon obtient 18 %, David Lisnard obtient 17 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Jean-Luc Mélenchon 18 %; Fabien Roussel 2 %; Marine Tondelier 1,5 %; Raphaël Glucksmann 10 %; Gabriel Attal 3 %; Edouard Philippe 7 %; Dominique de Villepin 1,5 %; Bruno Retailleau 2 %; David Lisnard 17 %; Nicolas Dupont-Aignan 1,5 %; Marine Le Pen 31 %; Éric Zemmour 3 %; Natacha Polony 1 %; Teddy Riner 1,5 %",
+      "resultats": [
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 18
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Marine Tondelier",
+          "pourcentage": 1.5
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 10
+        },
+        {
+          "nom": "Gabriel Attal",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 7
+        },
+        {
+          "nom": "Dominique de Villepin",
+          "pourcentage": 1.5
+        },
+        {
+          "nom": "Bruno Retailleau",
+          "pourcentage": 2
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 17
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 1.5
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 31
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Natacha Polony",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Teddy Riner",
+          "pourcentage": 1.5
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=2",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 2,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "56a0de9251ef2a67",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse avec quatre candidats de la droite et du centre",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, Jean-Luc Mélenchon obtient 18,5 %, David Lisnard obtient 18 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 18,5 %; Fabien Roussel 2 %; Raphaël Glucksmann 11 %; Gabriel Attal 3 %; Edouard Philippe 7 %; Dominique de Villepin 2 %; Bruno Retailleau 2 %; David Lisnard 18 %; Nicolas Dupont-Aignan 1 %; Marine Le Pen 32 %; Éric Zemmour 3 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 0.5
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 18.5
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 11
+        },
+        {
+          "nom": "Gabriel Attal",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 7
+        },
+        {
+          "nom": "Dominique de Villepin",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Bruno Retailleau",
+          "pourcentage": 2
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 18
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 32
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=3",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 3,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "40539016f12b7cc4",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe et D. Lisnard",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, David Lisnard obtient 19 %, Jean-Luc Mélenchon obtient 18,5 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 18,5 %; Fabien Roussel 2 %; Raphaël Glucksmann 12 %; Edouard Philippe 9 %; Dominique de Villepin 3 %; David Lisnard 19 %; Nicolas Dupont-Aignan 1 %; Marine Le Pen 32 %; Éric Zemmour 3 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 0.5
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 18.5
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 12
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 9
+        },
+        {
+          "nom": "Dominique de Villepin",
+          "pourcentage": 3
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 19
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 32
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 4,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "ede4661c645e46c9",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe candidat unique de la droite et du centre",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 35 %, Jean-Luc Mélenchon obtient 20 %, Edouard Philippe obtient 17 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 1 %; Jean-Luc Mélenchon 20 %; Fabien Roussel 3,5 %; Raphaël Glucksmann 15,5 %; Edouard Philippe 17 %; Nicolas Dupont-Aignan 3 %; Marine Le Pen 35 %; Éric Zemmour 5 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 20
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 3.5
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 15.5
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 17
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 35
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 5
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 4,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "a1f773842147e39b",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse D. Lisnard candidat unique de la droite et du centre",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, David Lisnard obtient 23 %, Jean-Luc Mélenchon obtient 21 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 21 %; Fabien Roussel 3 %; Raphaël Glucksmann 15 %; David Lisnard 23 %; Nicolas Dupont-Aignan 2 %; Marine Le Pen 32 %; Éric Zemmour 3,5 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 0.5
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 21
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 15
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 23
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 32
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3.5
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=5",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 5,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
       "commanditaire": "LCI, le Figaro et Sud Radio",
       "terrain": "25 au 29 septembre 2026",
       "date_fin": "2026-09-29",
@@ -795,309 +1098,6 @@
       "terrain": "31 août au 2 septembre 2026",
       "echantillon": "1 500 personnes inscrites sur les listes électorales ; échantillon général de l’enquête",
       "url": "https://www.ipsos.com/fr-fr/presidentielle-2027-marine-le-pen-conserve-une-avance-nette-dans-les-intentions-de-vote"
-    },
-    {
-      "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI et Sud Radio",
-      "terrain": "7 au 9 décembre 2026",
-      "date_fin": "2026-12-09",
-      "echantillon": "1 884 personnes inscrites sur les listes électorales",
-      "methode": "Quotas",
-      "id": "6dd4a437797da72a",
-      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse offre élargie",
-      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 31 %, Jean-Luc Mélenchon obtient 18 %, David Lisnard obtient 17 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
-      "description": "Jean-Luc Mélenchon 18 %; Fabien Roussel 2 %; Marine Tondelier 1,5 %; Raphaël Glucksmann 10 %; Gabriel Attal 3 %; Edouard Philippe 7 %; Dominique de Villepin 1,5 %; Bruno Retailleau 2 %; David Lisnard 17 %; Nicolas Dupont-Aignan 1,5 %; Marine Le Pen 31 %; Éric Zemmour 3 %; Natacha Polony 1 %; Teddy Riner 1,5 %",
-      "resultats": [
-        {
-          "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 18
-        },
-        {
-          "nom": "Fabien Roussel",
-          "pourcentage": 2
-        },
-        {
-          "nom": "Marine Tondelier",
-          "pourcentage": 1.5
-        },
-        {
-          "nom": "Raphaël Glucksmann",
-          "pourcentage": 10
-        },
-        {
-          "nom": "Gabriel Attal",
-          "pourcentage": 3
-        },
-        {
-          "nom": "Edouard Philippe",
-          "pourcentage": 7
-        },
-        {
-          "nom": "Dominique de Villepin",
-          "pourcentage": 1.5
-        },
-        {
-          "nom": "Bruno Retailleau",
-          "pourcentage": 2
-        },
-        {
-          "nom": "David Lisnard",
-          "pourcentage": 17
-        },
-        {
-          "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1.5
-        },
-        {
-          "nom": "Marine Le Pen",
-          "pourcentage": 31
-        },
-        {
-          "nom": "Éric Zemmour",
-          "pourcentage": 3
-        },
-        {
-          "nom": "Natacha Polony",
-          "pourcentage": 1
-        },
-        {
-          "nom": "Teddy Riner",
-          "pourcentage": 1.5
-        }
-      ],
-      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=2",
-      "source": "Commission des sondages — notice Ifop-Fiducial",
-      "controle": "automatique",
-      "page": 2,
-      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
-    },
-    {
-      "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI et Sud Radio",
-      "terrain": "7 au 9 décembre 2026",
-      "date_fin": "2026-12-09",
-      "echantillon": "1 884 personnes inscrites sur les listes électorales",
-      "methode": "Quotas",
-      "id": "56a0de9251ef2a67",
-      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse avec quatre candidats de la droite et du centre",
-      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, Jean-Luc Mélenchon obtient 18,5 %, David Lisnard obtient 18 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
-      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 18,5 %; Fabien Roussel 2 %; Raphaël Glucksmann 11 %; Gabriel Attal 3 %; Edouard Philippe 7 %; Dominique de Villepin 2 %; Bruno Retailleau 2 %; David Lisnard 18 %; Nicolas Dupont-Aignan 1 %; Marine Le Pen 32 %; Éric Zemmour 3 %",
-      "resultats": [
-        {
-          "nom": "Nathalie Arthaud",
-          "pourcentage": 0.5
-        },
-        {
-          "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 18.5
-        },
-        {
-          "nom": "Fabien Roussel",
-          "pourcentage": 2
-        },
-        {
-          "nom": "Raphaël Glucksmann",
-          "pourcentage": 11
-        },
-        {
-          "nom": "Gabriel Attal",
-          "pourcentage": 3
-        },
-        {
-          "nom": "Edouard Philippe",
-          "pourcentage": 7
-        },
-        {
-          "nom": "Dominique de Villepin",
-          "pourcentage": 2
-        },
-        {
-          "nom": "Bruno Retailleau",
-          "pourcentage": 2
-        },
-        {
-          "nom": "David Lisnard",
-          "pourcentage": 18
-        },
-        {
-          "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1
-        },
-        {
-          "nom": "Marine Le Pen",
-          "pourcentage": 32
-        },
-        {
-          "nom": "Éric Zemmour",
-          "pourcentage": 3
-        }
-      ],
-      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=3",
-      "source": "Commission des sondages — notice Ifop-Fiducial",
-      "controle": "automatique",
-      "page": 3,
-      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
-    },
-    {
-      "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI et Sud Radio",
-      "terrain": "7 au 9 décembre 2026",
-      "date_fin": "2026-12-09",
-      "echantillon": "1 884 personnes inscrites sur les listes électorales",
-      "methode": "Quotas",
-      "id": "40539016f12b7cc4",
-      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe et D. Lisnard",
-      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, David Lisnard obtient 19 %, Jean-Luc Mélenchon obtient 18,5 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
-      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 18,5 %; Fabien Roussel 2 %; Raphaël Glucksmann 12 %; Edouard Philippe 9 %; Dominique de Villepin 3 %; David Lisnard 19 %; Nicolas Dupont-Aignan 1 %; Marine Le Pen 32 %; Éric Zemmour 3 %",
-      "resultats": [
-        {
-          "nom": "Nathalie Arthaud",
-          "pourcentage": 0.5
-        },
-        {
-          "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 18.5
-        },
-        {
-          "nom": "Fabien Roussel",
-          "pourcentage": 2
-        },
-        {
-          "nom": "Raphaël Glucksmann",
-          "pourcentage": 12
-        },
-        {
-          "nom": "Edouard Philippe",
-          "pourcentage": 9
-        },
-        {
-          "nom": "Dominique de Villepin",
-          "pourcentage": 3
-        },
-        {
-          "nom": "David Lisnard",
-          "pourcentage": 19
-        },
-        {
-          "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1
-        },
-        {
-          "nom": "Marine Le Pen",
-          "pourcentage": 32
-        },
-        {
-          "nom": "Éric Zemmour",
-          "pourcentage": 3
-        }
-      ],
-      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
-      "source": "Commission des sondages — notice Ifop-Fiducial",
-      "controle": "automatique",
-      "page": 4,
-      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
-    },
-    {
-      "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI et Sud Radio",
-      "terrain": "7 au 9 décembre 2026",
-      "date_fin": "2026-12-09",
-      "echantillon": "1 884 personnes inscrites sur les listes électorales",
-      "methode": "Quotas",
-      "id": "ede4661c645e46c9",
-      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe candidat unique de la droite et du centre",
-      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 35 %, Jean-Luc Mélenchon obtient 20 %, Edouard Philippe obtient 17 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
-      "description": "Nathalie Arthaud 1 %; Jean-Luc Mélenchon 20 %; Fabien Roussel 3,5 %; Raphaël Glucksmann 15,5 %; Edouard Philippe 17 %; Nicolas Dupont-Aignan 3 %; Marine Le Pen 35 %; Éric Zemmour 5 %",
-      "resultats": [
-        {
-          "nom": "Nathalie Arthaud",
-          "pourcentage": 1
-        },
-        {
-          "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 20
-        },
-        {
-          "nom": "Fabien Roussel",
-          "pourcentage": 3.5
-        },
-        {
-          "nom": "Raphaël Glucksmann",
-          "pourcentage": 15.5
-        },
-        {
-          "nom": "Edouard Philippe",
-          "pourcentage": 17
-        },
-        {
-          "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 3
-        },
-        {
-          "nom": "Marine Le Pen",
-          "pourcentage": 35
-        },
-        {
-          "nom": "Éric Zemmour",
-          "pourcentage": 5
-        }
-      ],
-      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
-      "source": "Commission des sondages — notice Ifop-Fiducial",
-      "controle": "automatique",
-      "page": 4,
-      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
-    },
-    {
-      "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI et Sud Radio",
-      "terrain": "7 au 9 décembre 2026",
-      "date_fin": "2026-12-09",
-      "echantillon": "1 884 personnes inscrites sur les listes électorales",
-      "methode": "Quotas",
-      "id": "a1f773842147e39b",
-      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse D. Lisnard candidat unique de la droite et du centre",
-      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, David Lisnard obtient 23 %, Jean-Luc Mélenchon obtient 21 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
-      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 21 %; Fabien Roussel 3 %; Raphaël Glucksmann 15 %; David Lisnard 23 %; Nicolas Dupont-Aignan 2 %; Marine Le Pen 32 %; Éric Zemmour 3,5 %",
-      "resultats": [
-        {
-          "nom": "Nathalie Arthaud",
-          "pourcentage": 0.5
-        },
-        {
-          "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 21
-        },
-        {
-          "nom": "Fabien Roussel",
-          "pourcentage": 3
-        },
-        {
-          "nom": "Raphaël Glucksmann",
-          "pourcentage": 15
-        },
-        {
-          "nom": "David Lisnard",
-          "pourcentage": 23
-        },
-        {
-          "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 2
-        },
-        {
-          "nom": "Marine Le Pen",
-          "pourcentage": 32
-        },
-        {
-          "nom": "Éric Zemmour",
-          "pourcentage": 3.5
-        }
-      ],
-      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=5",
-      "source": "Commission des sondages — notice Ifop-Fiducial",
-      "controle": "automatique",
-      "page": 5,
-      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
     }
   ],
   "programmes": [
