@@ -55,7 +55,11 @@ setImmediate(() => {
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Sources contrôlées le 11 décembre 2026'));
   vm.runInContext("themeActif = 'ecole'; afficherProgrammes()", context);
   assert(elements['programmes-grid'].innerHTML.includes('programme officiel de Nouvelle Énergie'));
-  assert(elements['programmes-grid'].innerHTML.includes('Sources de cette fiche contrôlées le 10 décembre 2026'));
+  const programmes = JSON.parse(fs.readFileSync(path.join(process.env.SITE_DATA_DIR || '.', 'data/programmes.json'), 'utf8'));
+  const datesControleEcole = programmes.pretendants
+    .map(personne => personne.themes?.ecole?.dernier_controle_sources)
+    .filter(Boolean);
+  assert(datesControleEcole.some(date => elements['programmes-grid'].innerHTML.includes(`Sources de cette fiche contrôlées le ${date}.`)));
   assert(elements['decision-grid'].innerHTML.includes('Mesures documentées'));
   assert(elements['decision-grid'].innerHTML.includes('Effets et limites documentés'));
   assert(!elements['decision-grid'].innerHTML.includes('score-candidat'));
