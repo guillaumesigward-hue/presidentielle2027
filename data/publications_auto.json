@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-12T20:44:30.134003+00:00",
+  "last_checked_utc": "2026-12-13T17:49:59.227909+00:00",
   "articles": [
     {
       "titre": "David Lisnard, une campagne sous influence israélienne ?",
@@ -20,13 +20,53 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_tente_utc": "2026-12-12T20:55:12.168508+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
       "resume": "Selon Blast, la campagne présidentielle de David Lisnard, maire de Cannes, est influencée par des groupes pro-israéliens. L'article souligne des liens avec Elnet, un lobby israélien, et des personnalités proches d'Israël. Lisnard a été invité à deux rassemblements d'Elnet, bien qu'il n'ait finalement pas participé à l'un d'eux. Son entourage inclut des individus ayant des positions proches de l'ancien gouvernement israélien.\n\nL'équipe de communication de David Lisnard n'a pas répondu aux questions de Blast au moment de la publication. Aucune information supplémentaire n'est disponible concernant les allégations de l'article.",
       "resume_empreinte": "e10d6f885a1aecf368c7ec4eab436aa1d10c3af74bfcfb45dd32469a8973a355",
       "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
+    },
+    {
+      "titre": "L’Heure de vérité : sortir des impasses, retrouver la maîtrise de notre destin | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-11T10:54:51.484000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "David Lisnard dans LEGEND : les confidences et les ambitions d’un candidat qui veut redresser la France | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-10T10:18:30.774000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
     {
       "titre": "Lisnard : est-ce qu'il se passe vraiment quelque chose ?",
@@ -42,7 +82,27 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "À Salon-de-Provence, David Lisnard ouvre une nouvelle étape de sa campagne présidentielle | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-04T17:08:29.946000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -60,7 +120,67 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-04T15:20:32.236000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-04T15:19:55.727000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "« Je ne cherche pas à faire carrière. Je cherche à faire le ménage au sommet de l’État » | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-04T15:18:31.701000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -88,7 +208,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_tente_utc": "2026-11-28T22:59:50.090559+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -110,7 +230,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -135,7 +255,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_tente_utc": "2026-11-21T22:27:44.974867+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -160,7 +280,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-12T20:44:30.134003+00:00",
+      "derniere_verification_utc": "2026-12-13T17:49:59.227909+00:00",
       "resume_tente_utc": "2026-11-19T23:54:24.406650+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",

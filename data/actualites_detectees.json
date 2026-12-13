@@ -3418,5 +3418,271 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10430 Pres Les Français et l'élection présidentielle ELABE 12 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2459",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10428 Pres Les Occitans et la laïcité IFOP Le Midi Libre 11 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2458",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10426 Pres Baromètre des personnalités politiques CLUSTER17 Le Point 8 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2457",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10425 Pres Baromètre stature présidentielle vague 8 VERIAN 10 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2456",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10424 Pres Presitrack Vague 5 OPINIONWAY 10 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10423 Pres IV IFOP LCI 10 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10420 Pres Potentiel électoral TOLUNA HARRIS INTERACTIVE 10 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2453",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10422 Pres rapports de force 2nd tour ODOXA 10 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2452",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10421 Pres Creches dans les espaces publics CSA Europe 1 10 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2451",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10418 Pres Les Français et la défense IFOP _ décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2450",
+    "date_detection": "13 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "L’Heure de vérité : sortir des impasses, retrouver la maîtrise de notre destin 11 décembre 2026 Invité de « L’Heure de vérité », jeudi 10 décembre sur France 2, David Lisnard a répondu aux questions de Caroline Roux et de cinq journalistes et intervenants. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+    "resume": "Actualités , Dans les médias David Lisnard dans LEGEND : les confidences et les ambitions d’un candidat qui veut redresser la France 10 décembre 2026 Invité de Guillaume Pley dans LEGEND, David Lisnard s’est livré au cours d’un entretien exceptionnel, entre confidences personnelles, anecdotes, convictions politiques et propositions pour l’avenir du pays. De son parcours de commerçant à son engagement présidentiel, en passant par son expérience de maire de Cannes et la forte dynamique de Nouvelle Énergie, il a détaillé les ressorts de sa candidature et sa volonté de provoquer un sursaut national.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "David Lisnard dans LEGEND : les confidences et les ambitions d’un candidat qui veut redresser la France 10 décembre 2026 Invité de Guillaume Pley dans LEGEND, David Lisnard s’est livré au cours d’un entretien exceptionnel, entre confidences personnelles, anecdotes, convictions politiques et propositions pour l’avenir du pays. De son parcours de commerçant à son engagement présidentiel, en passant par son expérience de maire de Cannes et la forte dynamique de Nouvelle Énergie, il a détaillé les ressorts de sa candidature et sa volonté de provoquer un sursaut national. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/",
+    "resume": "Actualités , Dans les médias L’Heure de vérité : sortir des impasses, retrouver la maîtrise de notre destin 11 décembre 2026 Invité de « L’Heure de vérité », jeudi 10 décembre sur France 2, David Lisnard a répondu aux questions de Caroline Roux et de cinq journalistes et intervenants.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Noël solidaire : 896 kilos de clémentines pour les plus fragiles 8 décembre 2026 À l’approche des fêtes de fin d’année, David Lisnard a réceptionné au Centre communal d’action sociale (CCAS) un don de 896 kilos de clémentines corses destinées aux personnes fragiles et isolées. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/noel-solidaire-896-kilos-de-clementines-pour-les-plus-fragiles/",
+    "resume": "Actualités Réutilisation des eaux usées : Cannes récompensée au niveau national 8 décembre 2026 À l’occasion du Congrès des maires de France, la Mairie de Cannes et l’Agglomération Cannes Lérins, présidées par David Lisnard, ont reçu le prix de l’Innovation écologique locale, décerné par le think tank « Écologie responsable », pour leur démarche pionnière en matière de réutilisation des eaux usées traitées.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Écologie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Réutilisation des eaux usées : Cannes récompensée au niveau national 8 décembre 2026 À l’occasion du Congrès des maires de France, la Mairie de Cannes et l’Agglomération Cannes Lérins, présidées par David Lisnard, ont reçu le prix de l’Innovation écologique locale, décerné par le think tank « Écologie responsable », pour leur démarche pionnière en matière de réutilisation des eaux usées traitées. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/reutilisation-des-eaux-usees-cannes-recompensee-au-niveau-national/",
+    "resume": "Actualités Noël solidaire : 896 kilos de clémentines pour les plus fragiles 8 décembre 2026 À l’approche des fêtes de fin d’année, David Lisnard a réceptionné au Centre communal d’action sociale (CCAS) un don de 896 kilos de clémentines corses destinées aux personnes fragiles et isolées.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Écologie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Cannes : le réseau d’énergie marine franchit une nouvelle étape 8 décembre 2026 Lundi 30 novembre, David Lisnard, maire de Cannes et président de l’Agglomération Cannes Lérins, a assisté, aux côtés des représentants d’Engie et de NGE, au baptême du microtunnelier destiné à relier la future centrale d’énergie marine de la Roseraie à la Méditerranée. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/cannes-le-reseau-denergie-marine-franchit-une-nouvelle-etape/",
+    "resume": "Actualités « Le centre du monde, c’est le marché Forville » 8 décembre 2026 Une quarantaine de commerçants ont pris place dans le carreau Ouest rénové du marché Forville, nouvelle étape d’un chantier de 35 millions d’euros qui s’achèvera en 2028.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "David Lisnard rend hommage aux morts pour la France en Afrique du Nord et aux familles de harkis 8 décembre 2026 Samedi 5 décembre, à Cannes, David Lisnard a présidé la cérémonie de la Journée nationale d’hommage aux morts pour la France pendant la guerre d’Algérie et les combats du Maroc et de la Tunisie. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-familles-de-harkis/",
+    "resume": "Actualités « Le centre du monde, c’est le marché Forville » 8 décembre 2026 Une quarantaine de commerçants ont pris place dans le carreau Ouest rénové du marché Forville, nouvelle étape d’un chantier de 35 millions d’euros qui s’achèvera en 2028.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "À Salon-de-Provence, David Lisnard ouvre une nouvelle étape de sa campagne présidentielle 4 décembre 2026 Jeudi 3 décembre, à l’invitation de Nicolas Isnard, maire de Salon-de-Provence et président de la métropole Aix-Marseille-Provence, David Lisnard a consacré une journée aux échanges avec les élus locaux et les Français. Annonce du soutien d’une quarantaine de maires et d’élus, séance de dédicaces et conférence à l’Espace Charles Trenet ont rythmé ce déplacement dans les Bouches-du-Rhône. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
+    "resume": "Actualités , Dans les médias Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+    "resume": "Actualités Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+    "resume": "Actualités , Dans les médias Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "« Je ne cherche pas à faire carrière. Je cherche à faire le ménage au sommet de l’État » 4 décembre 2026 Invité de Pascal Praud dans « L’Heure des Pros » sur CNEWS, mercredi 2 décembre, David Lisnard a exposé son ambition pour la France à l’approche de l’élection présidentielle de 2027. Rassemblement de la droite, rupture avec le macronisme, création de richesse, débureaucratisation, ambition culturelle et révolution technologique : le président de Nouvelle Énergie a défendu la cohérence de son projet et sa détermination à redresser le pays. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
+    "resume": "Actualités Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique.",
+    "date_detection": "13 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
   }
 ]
