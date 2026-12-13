@@ -13,8 +13,10 @@ ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 
 COMMISSION_URL = (
-    "https://www.commission-des-sondages.fr/notices/medias/"
-    "fichiers/bytag/14/2027-Presidentielle"
+    "https://www.commission-des-sondages.fr/notices/"
+)
+NOTICE_PDF_URL_RE = re.compile(
+    r'https://www\.commission-des-sondages\.fr/(?:notices/)?medias/fichiers/add/\d+'
 )
 
 VERIAN_URL = "https://www.veriangroup.com/fr/news-and-insights"
@@ -30,6 +32,17 @@ SOURCES_JOURNALISTIQUES = [
         "nom": "Disclose",
         "url": "https://disclose.ngo/fr",
         "type": "media_investigation",
+    },
+]
+
+SOURCES_ACTUALITES = SOURCES_JOURNALISTIQUES + [
+    {
+        "cle": "nouvelle_energie",
+        "nom": "Nouvelle Énergie",
+        "candidat": "David Lisnard",
+        "url": "https://www.unenouvelleenergie.fr/actualites/",
+        "type": "campagne_officielle",
+        "description": "Actualités publiées par le mouvement de David Lisnard. Il s’agit d’une source officielle de campagne, non d’une vérification indépendante.",
     },
 ]
 
@@ -103,7 +116,7 @@ def fetch(url):
     return lire_url(url, 8_000_000).decode("utf-8", "replace")
 
 def fetch_pdf(url):
-    if not re.fullmatch(r'https://www\.commission-des-sondages\.fr/notices/medias/fichiers/add/\d+',url):
+    if not NOTICE_PDF_URL_RE.fullmatch(url):
         raise ValueError('Notice officielle non autorisée')
     return lire_url(url, 20_000_000)
 
@@ -112,6 +125,32 @@ def clean_text(value):
     value = re.sub(r"<[^>]+>", " ", value)
     value = html.unescape(value)
     return re.sub(r"\s+", " ", value).strip()
+
+def extraire_notices_commission(body):
+    notices = []
+    for match in re.finditer(
+        r'href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',
+        body,
+        flags=re.IGNORECASE | re.DOTALL
+    ):
+        url = urljoin("https://www.commission-des-sondages.fr/", match.group(1))
+        if not NOTICE_PDF_URL_RE.fullmatch(url):
+            continue
+        titre = clean_text(match.group(2))
+        if not re.match(r'^\s*\d+\s+pres\b', titre, re.I):
+            continue
+        notice_id = int(url.rsplit("/", 1)[1])
+        notices.append({"id": notice_id, "titre": titre, "url": url})
+
+    notices_uniques = []
+    deja_vues = set()
+    for notice in notices:
+        cle = (notice["id"], notice["titre"])
+        if cle not in deja_vues:
+            deja_vues.add(cle)
+            notices_uniques.append(notice)
+    return notices_uniques
+
 def extraire_texte_article(url):
     try:
         return extraire_html(fetch(url))
@@ -239,6 +278,7 @@ candidats_recherches.update({
     'Raphaël Glucksmann': ['raphaël glucksmann', 'glucksmann'],
     'Marine Tondelier': ['marine tondelier', 'tondelier'],
     'Olivier Faure': ['olivier faure'],
+    'David Lisnard': ['david lisnard', 'lisnard'],
 })
 
 
@@ -324,58 +364,7 @@ def main():
 
     try:
         commission_body = fetch(COMMISSION_URL)
-
-        notices = []
-
-        for match in re.finditer(
-            r'href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',
-            commission_body,
-            flags=re.IGNORECASE | re.DOTALL
-        ):
-            url = match.group(1)
-            if url.startswith("/"):
-                url = "https://www.commission-des-sondages.fr" + url
-            titre = clean_text(match.group(2))
-
-            if not titre:
-                continue
-
-            if "pres" not in titre.lower() and "prés" not in titre.lower():
-                continue
-
-            id_match = re.search(r"(\d{4,})", url + " " + titre)
-
-            notice_id = (
-                int(id_match.group(1))
-                if id_match
-                else None
-            )
-
-            notices.append(
-                {
-                    "id": notice_id,
-                    "titre": titre,
-                    "url": url
-                }
-            )
-
-        # Déduplication.
-        notices_uniques = []
-        deja_vues = set()
-
-        for notice in notices:
-            cle = (
-                notice.get("id"),
-                notice.get("titre")
-            )
-
-            if cle in deja_vues:
-                continue
-
-            deja_vues.add(cle)
-            notices_uniques.append(notice)
-
-        notices = notices_uniques
+        notices = extraire_notices_commission(commission_body)
 
         ids = [
             notice["id"]
@@ -518,8 +507,9 @@ def main():
     # PERSONNES POLITIQUES RECHERCHEES DANS LES ARTICLES
     # --------------------------------------------------
 
-    for source in SOURCES_JOURNALISTIQUES:
-        status["sources"][source["nom"].lower().replace(" ", "_")] = surveiller_source(
+    for source in SOURCES_ACTUALITES:
+        cle = source.get("cle", source["nom"].lower().replace(" ", "_"))
+        status["sources"][cle] = surveiller_source(
             source, fetch, extraire_texte_article, creer_resume_article,
             candidats_recherches, date_fr, ajouter_detection, detections,
         )
@@ -544,7 +534,7 @@ def main():
     # On recharge la file existante afin de préserver
     # les décisions éditoriales prises manuellement.
     a_valider = construire_validation(
-        detections, validations_existantes, SOURCES_JOURNALISTIQUES
+        detections, validations_existantes, SOURCES_ACTUALITES
     )
 
     # Les pages déjà collectées sont réutilisées grâce au cache du passage courant.
@@ -557,7 +547,7 @@ def main():
     precedentes = paquet_precedent.get('articles', [])
     for article in precedentes:
         article.setdefault('derniere_verification_utc', paquet_precedent.get('last_checked_utc'))
-    articles = selectionner_articles(detections, SOURCES_JOURNALISTIQUES, fetch, now, exclusions, precedentes)
+    articles = selectionner_articles(detections, SOURCES_ACTUALITES, fetch, now, exclusions, precedentes)
     from discours_auto import actualiser_syntheses
     fichier_syntheses = DATA_DIR / 'syntheses_campagne.json'
     syntheses = charger_json(fichier_syntheses, []) if fichier_syntheses.exists() else []
@@ -565,7 +555,7 @@ def main():
     ecrire_json(fichier_syntheses, syntheses)
     status['resumes_automatiques'] = resumer_publications(articles, fetch, precedentes)
     ecrire_json(DATA_DIR / 'publications_auto.json', {'last_checked_utc': status['last_checked_utc'], 'articles': articles})
-    status['publications_par_media'] = {source['nom']: sum(x['source'] == source['nom'] for x in articles) for source in SOURCES_JOURNALISTIQUES}
+    status['publications_par_media'] = {source['nom']: sum(x['source'] == source['nom'] for x in articles) for source in SOURCES_ACTUALITES}
 
     from sondages_auto import actualiser_sondages, enrichir_personnes
     from officiel_auto import actualiser_officiel
@@ -574,7 +564,9 @@ def main():
         notices if status['sources'].get('commission_sondages',{}).get('ok') else [],
         election['sondages'], fetch_pdf)
     status['sondages_automatiques']['nouvelles_personnes_testees'] = enrichir_personnes(election, programmes)
+    status['sondages_automatiques']['date_verification_fr'] = date_fr
     status['campagnes_automatiques'] = actualiser_officiel(election,programmes,fetch,date_fr)
+    status['campagnes_automatiques']['date_verification_fr'] = date_fr
     ecrire_json(DATA_DIR / 'programmes.json', programmes)
 
     ecrire_json(

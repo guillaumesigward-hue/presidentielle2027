@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 import unittest
 import json
-from automatisation import controler_article, selectionner_articles
+from automatisation import controler_article, conserver_article, selectionner_articles
 
 class AutomatisationTests(unittest.TestCase):
     def setUp(self):
@@ -65,6 +65,50 @@ class AutomatisationTests(unittest.TestCase):
         self.assertTrue(result['enquete_anterieure'])
         self.assertIn('Écologie',result['themes'])
         self.assertIsNone(controler_article({'url':url},source,body.replace('2026-06-18','2025-06-18'),self.now))
+
+    def test_campaign_publication_is_attributed_and_not_treated_as_independent_press(self):
+        source = {'nom':'Nouvelle Énergie','candidat':'David Lisnard',
+                  'url':'https://www.unenouvelleenergie.fr/actualites/',
+                  'type':'campagne_officielle'}
+        url = ('https://www.unenouvelleenergie.fr/'
+               'david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/')
+        body = ('<meta property="og:title" content="David Lisnard dans LEGEND : propositions pour 2027">'
+                '<meta property="article:published_time" content="2026-12-10T10:00:00Z">'
+                '<article>David Lisnard présente sa candidature à la présidentielle de 2027 et ses propositions.</article>')
+        item = {'url':url,'source':'Nouvelle Énergie','candidats_mentions':['David Lisnard']}
+        now = datetime(2026,12,10,18,tzinfo=timezone.utc)
+        result = controler_article(item,source,body,now)
+        self.assertIsNotNone(result)
+        self.assertEqual(result['nature'],'Publication officielle de campagne — contrôle automatique')
+        self.assertIn('site officiel',result['description'])
+        other_candidate = body.replace(
+            'David Lisnard dans LEGEND : propositions pour 2027',
+            'Gabriel Attal présente ses propositions pour 2027',
+        ).replace(
+            'David Lisnard présente sa candidature',
+            'Gabriel Attal présente sa candidature',
+        )
+        self.assertIsNone(controler_article(item,source,other_candidate,now))
+        local_event = body.replace(
+            'présente sa candidature à la présidentielle de 2027 et ses propositions',
+            'présente les réalisations municipales de Cannes',
+        )
+        self.assertIsNone(controler_article(item,source,local_event,now))
+
+    def test_campaign_article_fallback_preserves_official_source_label(self):
+        source = {'nom':'Nouvelle Énergie','candidat':'David Lisnard',
+                  'url':'https://www.unenouvelleenergie.fr/actualites/',
+                  'type':'campagne_officielle'}
+        now = datetime(2026,12,10,18,tzinfo=timezone.utc)
+        item = {'titre':'David Lisnard présente ses propositions pour 2027',
+                'url':'https://www.unenouvelleenergie.fr/david-lisnard-propositions-2027/',
+                'source':'Nouvelle Énergie','controle':'automatique',
+                'candidats_mentions':['David Lisnard'],
+                'date_publication':'2026-12-10T10:00:00+00:00',
+                'derniere_verification_utc':'2026-12-10T11:00:00+00:00'}
+        result = conserver_article(item,source,now)
+        self.assertIn('site officiel de campagne',result['description'])
+        self.assertNotIn('média cité',result['description'])
 
     def test_one_source_cannot_exclude_other_sources(self):
         blast = {'nom':'Blast','url':'https://www.blast-info.fr/'}

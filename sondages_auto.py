@@ -10,20 +10,35 @@ def normaliser(texte):
     return ''.join(c for c in unicodedata.normalize('NFD', texte.lower()) if unicodedata.category(c) != 'Mn')
 
 def tableau_resultats(table):
-    if not table or any(len(row) != 2 for row in table):
+    if not table:
         return None
-    header = normaliser(' '.join(str(c or '') for row in table[:2] for c in row))
-    if 'publie' not in header or 'brut' in header or 'redress' in header:
+    width = len(table[0])
+    if width not in (2, 3) or any(len(row) != width for row in table):
         return None
+    headers = [
+        normaliser(' '.join(str(row[index] or '') for row in table[:2]))
+        for index in range(width)
+    ]
+    result_columns = [index for index, header in enumerate(headers)
+                      if 'resultat' in header and 'publie' in header]
+    if (len(result_columns) != 1 or result_columns[0] == 0
+            or any('brut' in header or 'redress' in header for header in headers)):
+        return None
+    result_column = result_columns[0]
     results, total = [], None
     for row in table[2:]:
-        nom, value = [re.sub(r'\s+', ' ', str(x or '')).strip() for x in row]
+        nom = re.sub(r'\s+', ' ', str(row[0] or '')).strip()
+        value = re.sub(r'\s+', ' ', str(row[result_column] or '')).strip()
+        if normaliser(nom) == 'total':
+            if not re.fullmatch(r'\d{1,3}(?:[,.]\d+)?\s*%?', value):
+                return None
+            total = float(value.rstrip('% ').replace(',', '.'))
+            break
+        if value in ('-', '—', '–'):
+            continue
         if not re.fullmatch(r'\d{1,3}(?:[,.]\d+)?\s*%?', value):
             return None
         score = float(value.rstrip('% ').replace(',', '.'))
-        if normaliser(nom) == 'total':
-            total = score
-            continue
         if len(nom.split()) < 2 or not 0 <= score <= 100 or any(x['nom']==nom for x in results):
             return None
         results.append({'nom': nom, 'pourcentage': score})
@@ -53,6 +68,21 @@ def methodologie(texte):
             'echantillon':f'{n:,}'.replace(',',' ')+' personnes inscrites sur les listes électorales',
             'methode':'Quotas' if 'quotas' in normaliser(flat) else 'Voir notice officielle'}
 
+def intitules_scenarios(texte):
+    flat = re.sub(r'\s+', ' ', texte)
+    pattern = re.compile(
+        r'((?:Les|L[’\']|L)\s*intentions? de vote.{0,350}?)\s+Question\s*:',
+        re.I
+    )
+    return [
+        heading.group(1).strip()
+        for heading in pattern.finditer(flat)
+        if re.search(r'premier tour', flat[heading.start():heading.end()+500], re.I)
+    ]
+
+def intitule_scenario(texte):
+    return next(iter(intitules_scenarios(texte)), None)
+
 def extraire_notice(raw, notice):
     import pdfplumber
     if not raw.startswith(b'%PDF') or len(raw)>20_000_000:
@@ -66,21 +96,27 @@ def extraire_notice(raw, notice):
             return []
         for index,page in enumerate(pdf.pages):
             text = re.sub(r'\s+',' ',page.extract_text() or '')
-            heading = re.search(r'(L.intention de vote au premier tour de l.[ée]lection pr[ée]sidentielle.{0,350}?)\s+Question\s*:',text,re.I)
-            if not heading or 'suffrages exprim' not in normaliser(text):
+            titles = intitules_scenarios(text)
+            if not titles or 'suffrages exprim' not in normaliser(text):
                 continue
-            for table in page.extract_tables():
+            tables = []
+            for table_index, table in enumerate(page.extract_tables()):
                 rows = tableau_resultats(table)
-                if not rows:
-                    continue
-                ident = hashlib.sha256((notice['url']+'#'+str(index)).encode()).hexdigest()[:16]
+                if rows:
+                    tables.append((table_index, rows))
+            if len(titles) != len(tables):
+                continue
+            for (table_index, rows), title in zip(tables, titles):
+                ident = hashlib.sha256(
+                    (notice['url']+'#'+str(index)+'#'+str(table_index)).encode()
+                ).hexdigest()[:16]
                 premiers = sorted(rows, key=lambda x: x['pourcentage'], reverse=True)[:3]
                 def pourcentage(value):
                     return str(value).replace('.', ',').removesuffix(',0') + ' %'
                 synthese = 'Dans ce scénario de premier tour, ' + ', '.join(x['nom']+' obtient '+pourcentage(x['pourcentage']) for x in premiers) + '. '
                 synthese += 'Enquête de '+metadata['institut']+', menée du '+metadata['terrain']+' auprès de '+metadata['echantillon']+'. '
                 synthese += 'Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.'
-                results.append(dict(metadata, id=ident, titre=metadata['institut']+' — '+heading.group(1),
+                results.append(dict(metadata, id=ident, titre=metadata['institut']+' — '+title,
                     resume=synthese,
                     description='; '.join(x['nom']+' '+str(x['pourcentage']).replace('.',',').removesuffix(',0')+' %' for x in rows),
                     resultats=rows, url=notice['url']+'#page='+str(index+1), source='Commission des sondages — notice '+metadata['institut'],

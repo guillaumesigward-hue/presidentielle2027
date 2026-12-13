@@ -189,6 +189,11 @@ def surveiller_source(source, fetch, extraire, resume, candidats, date_fr, ajout
             titre = unescape(titre)
             if not url or not titre or url in vus:
                 continue
+            if source.get('type') == 'campagne_officielle':
+                chemin = urlsplit(url).path.casefold()
+                if (len(titre) < 24 or chemin.startswith(
+                        ('/actualites/', '/notre-programme/', '/questions/', '/https-'))):
+                    continue
             vus.add(url)
             if examines >= MAX_ARTICLES_PAR_SOURCE:
                 break
@@ -206,6 +211,11 @@ def surveiller_source(source, fetch, extraire, resume, candidats, date_fr, ajout
             institutions = any(contient_expression(analyse, mot) for mot in
                                ['gouvernement', 'ministre', 'matignon', 'bercy', 'argent public', 'politique publique'])
             mentions = candidats_centraux(titre, texte)
+            if source.get('type') == 'campagne_officielle':
+                candidat_officiel = source.get('candidat')
+                if not candidat_officiel or candidat_officiel not in mentions:
+                    continue
+                mentions = [candidat_officiel]
             if not mentions:
                 continue
             detection = {

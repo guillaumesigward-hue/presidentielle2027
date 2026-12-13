@@ -1,4 +1,4 @@
-"""Contrôles de provenance et de fraîcheur pour des liens de presse attribués."""
+"""Contrôles de provenance et de fraîcheur pour la presse et les sources de campagne."""
 from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor
@@ -96,16 +96,26 @@ def controler_article(item, source, body, now=None):
         'politique publique', 'police', 'justice', 'parlement',
         'assemblée nationale', 'sénat', 'préfecture', 'service public',
     ))
+    campagne_officielle = source.get('type') == 'campagne_officielle'
+    if campagne_officielle:
+        candidat_officiel = source.get('candidat')
+        if not candidat_officiel or candidat_officiel not in centraux or not contexte:
+            return None
     if not contexte and not mentions and not (themes and institutions):
         return None
-    # Aucun résumé factuel synthétisé : le titre reste attribué au média.
+    if campagne_officielle:
+        description = 'Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.'
+        nature = 'Publication officielle de campagne — contrôle automatique'
+    else:
+        description = 'Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.'
+        nature = 'Lien de presse — contrôle automatique'
     return {'titre': titre, 'source': source['nom'], 'url': url,
-            'description': 'Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.',
+            'description': description,
             'date_publication': date.isoformat(), 'controle': 'automatique',
-            'themes': themes, 'candidats_mentions': centraux,
+            'themes': themes, 'candidats_mentions': [candidat_officiel] if campagne_officielle else centraux,
             'perimetre': 'candidats-v1',
             'enquete_anterieure': date < now - timedelta(days=30),
-            'nature': 'Lien de presse — contrôle automatique',
+            'nature': nature,
             'derniere_verification_utc': now.isoformat()}
 
 def conserver_article(item, source, now):
@@ -123,9 +133,13 @@ def conserver_article(item, source, now):
     resultat = dict(item)
     resultat['verification_differee'] = True
     resultat['enquete_anterieure'] = date < now - timedelta(days=30)
+    attribution = ('Les informations restent attribuées au site officiel de campagne ; '
+                   'ce contrôle ne constitue pas une vérification indépendante.'
+                   if source.get('type') == 'campagne_officielle'
+                   else 'Les informations restent attribuées au média cité.')
     resultat['description'] = ('Article conservé après une indisponibilité de la source. Dernière vérification réussie : '
                                + verification.strftime('%d/%m/%Y à %H:%M UTC')
-                               + '. Les informations restent attribuées au média cité.')
+                               + '. ' + attribution)
     return resultat
 
 

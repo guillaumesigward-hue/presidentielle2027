@@ -87,6 +87,109 @@
         "nombre": 0,
         "articles": []
       }
+    },
+    "nouvelle_energie": {
+      "ok": true,
+      "url": "https://www.unenouvelleenergie.fr/actualites/",
+      "publication_automatique": false,
+      "raison": "Détections soumises aux contrôles automatiques de publication.",
+      "detections": 10,
+      "liens_examines": 13,
+      "extractions_vides": 1,
+      "liens_trouves": 170,
+      "etat_extraction": "partielle",
+      "mise_a_jour": {
+        "nombre": 10,
+        "articles": [
+          {
+            "type": "campagne_officielle",
+            "source": "Nouvelle Énergie",
+            "titre": "David Lisnard rend hommage aux morts pour la France en Afrique du Nord et aux familles de harkis 8 décembre 2026 Samedi 5 décembre, à Cannes, David Lisnard a présidé la cérémonie de la Journée nationale d’hommage aux morts pour la France pendant la guerre d’Algérie et les combats du Maroc et de la Tunisie. Lire l’article →",
+            "url": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-familles-de-harkis/",
+            "resume": "Actualités « Le centre du monde, c’est le marché Forville » 8 décembre 2026 Une quarantaine de commerçants ont pris place dans le carreau Ouest rénové du marché Forville, nouvelle étape d’un chantier de 35 millions d’euros qui s’achèvera en 2028.",
+            "date_detection": "11 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
+          {
+            "type": "campagne_officielle",
+            "source": "Nouvelle Énergie",
+            "titre": "À Salon-de-Provence, David Lisnard ouvre une nouvelle étape de sa campagne présidentielle 4 décembre 2026 Jeudi 3 décembre, à l’invitation de Nicolas Isnard, maire de Salon-de-Provence et président de la métropole Aix-Marseille-Provence, David Lisnard a consacré une journée aux échanges avec les élus locaux et les Français. Annonce du soutien d’une quarantaine de maires et d’élus, séance de dédicaces et conférence à l’Espace Charles Trenet ont rythmé ce déplacement dans les Bouches-du-Rhône. Lire l’article →",
+            "url": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
+            "resume": "Actualités , Dans les médias Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur.",
+            "date_detection": "11 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
+          {
+            "type": "campagne_officielle",
+            "source": "Nouvelle Énergie",
+            "titre": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur. Lire l’article →",
+            "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+            "resume": "Actualités Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique.",
+            "date_detection": "11 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [
+              "Énergie"
+            ],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
+          {
+            "type": "campagne_officielle",
+            "source": "Nouvelle Énergie",
+            "titre": "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique. Lire l’article →",
+            "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+            "resume": "Actualités , Dans les médias Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur.",
+            "date_detection": "11 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [
+              "Énergie"
+            ],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
+          {
+            "type": "campagne_officielle",
+            "source": "Nouvelle Énergie",
+            "titre": "« Je ne cherche pas à faire carrière. Je cherche à faire le ménage au sommet de l’État » 4 décembre 2026 Invité de Pascal Praud dans « L’Heure des Pros » sur CNEWS, mercredi 2 décembre, David Lisnard a exposé son ambition pour la France à l’approche de l’élection présidentielle de 2027. Rassemblement de la droite, rupture avec le macronisme, création de richesse, débureaucratisation, ambition culturelle et révolution technologique : le président de Nouvelle Énergie a défendu la cohérence de son projet et sa détermination à redresser le pays. Lire l’article →",
+            "url": "https://www.unenouvelleenergie.fr/je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
+            "resume": "Actualités Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique.",
+            "date_detection": "11 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [
+              "Énergie"
+            ],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          }
+        ]
+      },
+      "date_verification_fr": "11 décembre 2026"
     }
   },
   "syntheses_campagne": {
@@ -122,10 +225,11 @@
     "nouvelles_personnes_testees": 0
   },
   "campagnes_automatiques": {
-    "pages_examinees": 59,
-    "pages_accessibles": 47,
+    "pages_examinees": 69,
+    "pages_accessibles": 57,
     "propositions_extraites": 3,
     "statuts_actualises": 0,
+    "date_verification_fr": "12 décembre 2026; David Lisnard : 11 décembre 2026",
     "sources": {
       "Gabriel Attal": {
         "examinees": 10,
@@ -158,6 +262,10 @@
       "Éric Zemmour": {
         "examinees": 3,
         "accessibles": 0
+      },
+      "David Lisnard": {
+        "examinees": 10,
+        "accessibles": 10
       }
     }
   }

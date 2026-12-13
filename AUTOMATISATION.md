@@ -1,7 +1,10 @@
 # Mise à jour autonome des informations, sondages et programmes
 
 Activée à la demande de l'utilisateur. La veille à 05:17 et 17:17 UTC
-publie jusqu'à sept liens par média (21 au total), en plus des contenus éditoriaux existants.
+publie jusqu'à sept liens par source (21 au total), en plus des contenus éditoriaux existants.
+La veille couvre deux médias (Blast et Disclose) et une source officielle de campagne,
+Nouvelle Énergie. Les publications de campagne sont explicitement distinguées des
+médias et ne valent pas vérification indépendante.
 Les contrôles portent sur le domaine autorisé, le chemin de l'article, le titre
 fourni par le média, la date de publication, la pertinence
 électorale et les doublons. Sans date exploitable, le lien est exclu. Une panne
@@ -58,17 +61,31 @@ le caractère automatique. Le contrôle technique ne constitue pas une
 vérification indépendante de la véracité des articles.
 
 Les sources primaires de campagne sont surveillées sur les domaines autorisés.
-Une proposition explicite liée à 2027 peut enrichir la fiche par un extrait court
-attribué et sourcé ; la fiche détaillée existante reste affichée et conserve
-sa date de vérification. Un extrait bref ne remplace pas les explications
-déjà documentées. Aucune notation
-politique, estimation budgétaire ou population bénéficiaire n'est extrapolée.
+Seule une proposition formulée explicitement au nom du candidat, de son projet
+ou de son programme et liée à 2027 peut enrichir la fiche par un extrait court
+attribué et sourcé. Une source déjà citée dans la fiche n'est pas ajoutée une
+seconde fois comme extrait. La fiche détaillée existante reste affichée et
+conserve sa date de vérification ; un extrait bref ne remplace pas les
+explications déjà documentées. Si les pages de campagne sont accessibles mais
+qu'aucun nouvel extrait fiable n'est trouvé, les anciens extraits automatiques
+sont retirés. Si toutes les pages sont indisponibles ou vides, les extraits et
+dates antérieurs sont conservés sans être présentés comme une nouvelle
+vérification. Aucune notation politique, estimation budgétaire ou population
+bénéficiaire n'est extrapolée.
 Les statuts ne changent que pour une déclaration personnelle explicite de
 candidature ou de retrait pour 2027. Les pages de programmes 2022 sont écartées.
 Les nouvelles personnes figurant dans les tableaux de sondages sont ajoutées
 automatiquement comme « personnes testées », sans leur attribuer une candidature
 déclarée ni un programme. Les domaines de nouvelles campagnes doivent être
 ajoutés à la liste autorisée avant de pouvoir extraire leurs propositions.
+Le domaine officiel de Nouvelle Énergie est autorisé pour David Lisnard. Les sources
+des cinq thèmes comparés et de la synthèse des axes généraux, y compris les pages
+dédiées à la sécurité, l'immigration et l'agriculture, sont contrôlées comme sources
+de campagne ; les actualités de la campagne sont également suivies. Les sources
+explicitement citées ne sont pas écartées par le plafond de découverte : les liens
+supplémentaires trouvés depuis la racine restent bornés à dix URL distinctes au total,
+ou au nombre de sources explicitement citées si celui-ci est supérieur. Les publications
+locales sans lien explicite avec la présidentielle sont écartées.
 
 Les fichiers de détections et d'archives ne sont pas exposés dans le site public.
 Le champ global `publication_automatique` du suivi indique le mode actif ; les

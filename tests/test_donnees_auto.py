@@ -6,7 +6,7 @@ import tempfile
 from pathlib import Path
 from unittest.mock import patch
 from officiel_auto import analyser_publication, lien_officiel, actualiser_officiel
-from sondages_auto import tableau_resultats, methodologie, actualiser_sondages, enrichir_personnes
+from sondages_auto import tableau_resultats, methodologie, intitule_scenario, intitules_scenarios, actualiser_sondages, enrichir_personnes
 from resumes_auto import resumer_publications, VERSION, sortie_coherente, titre_coherent, extrait_pertinent
 from veille import extraire_html
 from preparer_resumes import telecharger
@@ -27,6 +27,18 @@ class DonneesAutomatiques(unittest.TestCase):
         table = [['', 'Résultats publiés'], ['', '(%)'],
                  ['Anne Martin', '42'], ['Paul Durand', '33,5'], ['Marie Dupont', '24,5'], ['TOTAL', '100']]
         self.assertEqual([x['pourcentage'] for x in tableau_resultats(table)], [42, 33.5, 24.5])
+        table_marge = [
+            ['Base', 'Résultats publiés', "Marge d'erreur"],
+            ['', '(%)', '(± X,X points)'],
+            ['Nathalie Arthaud', '-', '-'],
+            ['Anne Martin', '42', '3,0'],
+            ['Paul Durand', '33,5', '2,5'],
+            ['Marie Dupont', '24,5', '2,2'],
+            ['TOTAL', '100', None],
+            ['Ne sait pas', '15', None],
+        ]
+        self.assertEqual([x['nom'] for x in tableau_resultats(table_marge)],
+                         ['Anne Martin', 'Paul Durand', 'Marie Dupont'])
         brut = copy.deepcopy(table); brut[0][1] = 'Résultats bruts'
         self.assertIsNone(tableau_resultats(brut))
         mauvais = copy.deepcopy(table); mauvais[2][1] = '142'
@@ -45,6 +57,28 @@ class DonneesAutomatiques(unittest.TestCase):
         self.assertEqual(result, existant)
         self.assertEqual(report['scenarios_extraits'], 0)
 
+    def test_titre_sondage_ne_reprend_pas_le_texte_qui_le_precede(self):
+        titre = intitule_scenario(
+            "100 100 Les intentions de vote au premier tour de l'élection présidentielle. "
+            "Question : pour qui voteriez-vous ?"
+        )
+        self.assertEqual(titre, "Les intentions de vote au premier tour de l'élection présidentielle.")
+        titre_apostrophe = intitule_scenario(
+            "L’intention de vote au premier tour de l’élection présidentielle. Question : ..."
+        )
+        self.assertEqual(titre_apostrophe, "L’intention de vote au premier tour de l’élection présidentielle.")
+        self.assertIsNone(intitule_scenario("Les intentions de vote au second tour. Question : ..."))
+
+    def test_sondages_multiples_sur_une_page_gardent_leurs_intitules(self):
+        texte = (
+            "Les intentions de vote au premier tour - hypothèse A. Question : premier tour. "
+            "Les intentions de vote au premier tour - hypothèse B. Question : premier tour."
+        )
+        self.assertEqual(intitules_scenarios(texte), [
+            "Les intentions de vote au premier tour - hypothèse A.",
+            "Les intentions de vote au premier tour - hypothèse B.",
+        ])
+
     def test_programme_date_et_provenance(self):
         url = 'https://www.edouardphilippe.fr/projet'
         body = '<article>Présidentielle 2027. Je propose de renforcer les moyens de l’école publique.</article>'
@@ -55,10 +89,73 @@ class DonneesAutomatiques(unittest.TestCase):
         old = '<meta property="article:published_time" content="2022-01-01">' + body
         self.assertIsNone(analyser_publication('Édouard Philippe', url, old))
 
+    def test_sources_des_axes_generaux_sont_suivies(self):
+        root = 'https://www.unenouvelleenergie.fr/'
+        sources = [
+            {'url': root + 'notre-programme/axe-' + str(index) + '/'}
+            for index in range(12)
+        ]
+        axes = {
+            'axes': [{'sources': sources[:1]}],
+            'dossiers': [{'sources': sources[1:]}],
+        }
+        programmes = {'pretendants': [{
+            'nom': 'David Lisnard',
+            'themes': {},
+            'axes_generaux': axes,
+        }]}
+        visitees = []
+
+        def fetch(url):
+            visitees.append(url)
+            return '<html></html>'
+
+        actualiser_officiel({'candidatures': []}, programmes, fetch, '11 décembre 2026')
+
+        self.assertTrue(set(source['url'] for source in sources).issubset(visitees))
+        self.assertEqual(axes['dernier_controle_sources'], '11 décembre 2026')
+
+    def test_extrait_automatique_exige_une_proposition_attribuable(self):
+        body = ('<article>Élection présidentielle 2027. '
+                'L’UE veut nous imposer l’identité numérique et le carnet de santé numérique. Résistons ! '
+                'La France disposait d’une technologie nucléaire qui aurait garanti son indépendance énergétique.</article>')
+        result = analyser_publication('Nicolas Dupont-Aignan', 'https://www.dupontaignan.fr/', body)
+        self.assertEqual(result['propositions'], [])
+
     def test_campagne_ne_devine_pas_candidature(self):
         result = analyser_publication('Édouard Philippe', 'https://www.edouardphilippe.fr/',
                     '<article>Élection 2027. Certains disent que je pourrais être candidat.</article>')
         self.assertIsNone(result['statut'])
+
+    def test_extraits_integrés_au_programme_ne_sont_pas_dupliqués_et_stales_sont_nettoyés(self):
+        url = 'https://www.edouardphilippe.fr/projet'
+        stale = {'texte': 'Ancien extrait', 'url': 'https://www.edouardphilippe.fr/ancien'}
+        theme = {'resume': 'Explication éditoriale', 'sources': [{'url': url}],
+                 'propositions_automatiques': [stale]}
+        programmes = {'pretendants': [{'nom': 'Édouard Philippe', 'themes': {'ecole': theme}}]}
+        body = '<article>Présidentielle 2027. Je propose de renforcer les moyens de l’école publique.</article>'
+
+        def fetch(address):
+            if address == 'https://www.edouardphilippe.fr/':
+                return '<html></html>'
+            if address == url:
+                return body
+            return ''
+
+        actualiser_officiel({'candidatures': []}, programmes, fetch, '11 décembre 2026')
+        self.assertNotIn('propositions_automatiques', theme)
+
+    def test_extraits_existants_sont_conservés_si_toutes_les_sources_sont_indisponibles(self):
+        stale = {'texte': 'Extrait précédemment contrôlé'}
+        theme = {'propositions_automatiques': [stale]}
+        programmes = {'pretendants': [{'nom': 'Édouard Philippe', 'themes': {'ecole': theme}}]}
+
+        def fetch(_):
+            raise OSError('source indisponible')
+
+        bilan = actualiser_officiel({'candidatures': []}, programmes, fetch, '11 décembre 2026')
+        self.assertEqual(theme['propositions_automatiques'], [stale])
+        self.assertEqual(bilan['sources']['Édouard Philippe']['accessibles'], 0)
 
     def test_extrait_enrichit_sans_remplacer_la_fiche_detaillee(self):
         theme = {'resume': 'Explication détaillée existante', 'financement': 'Budget documenté',

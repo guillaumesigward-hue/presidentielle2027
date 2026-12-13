@@ -17,6 +17,7 @@ CAMPAGNES = {
  'Nicolas Dupont-Aignan':'https://www.dupontaignan.fr/',
  'Marine Le Pen':'https://www.rassemblementnational.fr/',
  'Éric Zemmour':'https://programme.ericzemmour.fr/',
+ 'David Lisnard':'https://www.unenouvelleenergie.fr/',
 }
 THEME_KEYS = {'École':'ecole','Santé':'sante','Énergie':'energie','Fiscalité':'fiscalite','Écologie':'ecologie'}
 
@@ -44,6 +45,17 @@ def lien_officiel(url, root):
         return None
     return parsed._replace(fragment='',query='').geturl()
 
+def proposition_attribuee(sentence, nom):
+    sujet = (r'(?:je|nous|on|notre\s+(?:programme|projet|mouvement)|'
+             r'(?:le|la)\s+(?:programme|projet|mouvement|campagne)|'
+             + re.escape(nom) + r')')
+    action = (r'(?:propos(?:e|ons|ent|er|era|eront)|souhait(?:e|ons|ent)|'
+              r'voul(?:ons|ez|ent)|veut|cr[ée]er|garantir|r[ée]duire|'
+              r'augmenter|r[ée]tablir|supprimer|financer|renforcer|'
+              r'instaurer|mettr(?:ai|as|a|ons|ez|ont))')
+    return bool(re.search(r'\b' + sujet + r'(?:\s+\w+){0,8}\s+' + action + r'\b',
+                          sentence, re.I))
+
 def analyser_publication(nom,url,body):
     root = CAMPAGNES[nom]
     if not lien_officiel(url,root): return None
@@ -64,7 +76,7 @@ def analyser_publication(nom,url,body):
     claims=[]
     for sentence in sentences:
         if not 5<=len(sentence.split())<=25 or not 35<=len(sentence)<=230: continue
-        if not re.search(r'\b(propose|proposons|proposer|proposera|proposent|souhaite|souhaitons|voulons|veut|cr[ée]er|garantir|r[ée]duire|augmenter|r[ée]tablir|supprimer|financer|renforcer|instaurer)\b',sentence,re.I): continue
+        if not proposition_attribuee(sentence, nom): continue
         themes=[key for theme,key in THEME_KEYS.items() if any(contient_expression(sentence,mot) for mot in THEMES[theme])]
         if themes:
             claims=[{'texte':sentence,'themes':themes}]
@@ -91,6 +103,11 @@ def actualiser_officiel(election,programmes,fetch,date_fr):
             for source in theme.get('sources',[]):
                 url=lien_officiel(source.get('url',''),CAMPAGNES[nom])
                 if url: urls[nom].add(url)
+        synthese=personne.get('axes_generaux',{})
+        for volet in synthese.get('axes',[])+synthese.get('dossiers',[]):
+            for source in volet.get('sources',[]):
+                url=lien_officiel(source.get('url',''),CAMPAGNES[nom])
+                if url: urls[nom].add(url)
     bilan={'pages_examinees':0,'pages_accessibles':0,'propositions_extraites':0,'statuts_actualises':0,'sources':{}}
     # La découverte commence sur les racines officielles, pas sur des sites tiers.
     def decouvrir(item):
@@ -99,20 +116,25 @@ def actualiser_officiel(election,programmes,fetch,date_fr):
         try:
             body=fetch(root)
             links=re.findall(r'href=["\']([^"\']+)["\']',body,re.I)
+            limite=max(10,len(decouvertes))
             for href in links:
                 url=lien_officiel(href,root)
                 if url and re.search(r'projet|priorit|proposition|programme|actualit|2027|mesure',url,re.I):
+                    if url in decouvertes: continue
+                    if len(decouvertes)>=limite: break
                     decouvertes.add(url)
-                    if len(decouvertes)>=10: break
         except Exception: pass
         return nom,decouvertes
     with ThreadPoolExecutor(max_workers=6) as pool:
         for nom,decouvertes in pool.map(decouvrir,CAMPAGNES.items()):
             urls[nom] = decouvertes
-    jobs=[(nom,url) for nom,links in urls.items() for url in sorted(links)[:10]]
+    jobs=[(nom,url) for nom,links in urls.items() for url in sorted(links)]
     def lire(job):
         nom,url=job
-        try: return nom,analyser_publication(nom,url,fetch(url)),True
+        try:
+            body=fetch(url)
+            if not body.strip(): return nom,None,False
+            return nom,analyser_publication(nom,url,body),True
         except Exception: return nom,None,False
     records=[]
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -129,19 +151,30 @@ def actualiser_officiel(election,programmes,fetch,date_fr):
             candidat.update(description=preuve['statut']['description'],preuve_automatique=preuve['statut']['preuve'],
                 url=preuve['url'],source='Source de campagne — contrôle automatique',verification_automatique=date_fr)
             bilan['statuts_actualises']+=1
-        if candidat['nom'] in CAMPAGNES:
+        if bilan['sources'].get(candidat['nom'], {}).get('accessibles', 0):
             candidat['dernier_controle_sources']=date_fr
     for personne in programmes['pretendants']:
         for key,theme in personne.get('themes',{}).items():
             if personne['nom'] not in CAMPAGNES:
                 continue
+            sources_detaillees = {
+                lien_officiel(source.get('url', ''), CAMPAGNES[personne['nom']])
+                for source in theme.get('sources', [])
+            }
             claims=[dict(claim,url=record['url'],date_publication=record['date_publication']) for record in records
-                    if record['nom']==personne['nom'] for claim in record['propositions'] if key in claim['themes']][:3]
+                    if record['nom']==personne['nom'] and record['url'] not in sources_detaillees
+                    for claim in record['propositions'] if key in claim['themes']][:3]
             if claims:
                 # Un extrait bref ne remplace pas une fiche détaillée déjà sourcée.
                 # La section automatique enrichit la fiche, sans masquer ses détails.
                 theme['propositions_automatiques']=claims
                 bilan['propositions_extraites']+=len(claims)
-            theme['dernier_controle_sources']=date_fr
+            elif bilan['sources'].get(personne['nom'], {}).get('accessibles', 0):
+                theme.pop('propositions_automatiques', None)
+            if bilan['sources'].get(personne['nom'], {}).get('accessibles', 0):
+                theme['dernier_controle_sources']=date_fr
+        axes=personne.get('axes_generaux')
+        if isinstance(axes,dict) and bilan['sources'].get(personne['nom'], {}).get('accessibles', 0):
+            axes['dernier_controle_sources']=date_fr
     programmes['dernier_controle_automatique']=date_fr
     return bilan

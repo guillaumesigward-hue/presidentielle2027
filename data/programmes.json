@@ -1397,6 +1397,211 @@
       "nom": "David Lisnard",
       "themes": {
         "ecole": {
+          "statut": "Propositions publiées par le programme officiel de Nouvelle Énergie",
+          "resume": "Nouvelle Énergie propose de supprimer la carte scolaire et d'instaurer progressivement un chèque-éducation correspondant à un financement public par élève, quel que soit le choix entre établissement public et privé. Le compte rendu de L’Heure de vérité du 11 décembre précise que ce crédit serait majoré pour les enfants de milieux modestes, avec des établissements agréés par l'État et tenus à des exigences d'accueil, notamment pour le handicap. Le mouvement veut recentrer l'école sur les fondamentaux et créer un certificat de fin de primaire conditionnant l'entrée au collège. Il propose également des internats d'excellence et une plus grande autonomie des établissements. Pour les enseignants, le programme prévoit une hausse de 20 % des rémunérations en cinq ans conditionnée à une réorganisation; le compte rendu ajoute le choix entre statut de fonctionnaire et statut contractuel.",
+          "solidite_documentaire": null,
+          "sources": [
+            {
+              "nom": "Nouvelle Énergie — programme Éducation",
+              "url": "https://www.unenouvelleenergie.fr/notre-programme/education/"
+            },
+            {
+              "nom": "Nouvelle Énergie — compte rendu de L’Heure de vérité, 11 décembre 2026",
+              "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+            }
+          ],
+          "solidite_explication": "Indice non calculé faute de recoupement suffisant : résumé établi à partir de la page officielle du programme. Il ne constitue pas une évaluation indépendante de la faisabilité des propositions.",
+          "financement": "Le programme décrit le chèque-éducation comme un financement public par élève, et le compte rendu du 11 décembre indique une majoration pour les familles modestes. Ni le montant de cette majoration ni le coût global de la mesure ne sont chiffrés. La hausse de 20 % des rémunérations enseignantes est conditionnée à une réorganisation; son coût total et son financement ne sont pas détaillés dans les sources consultées.",
+          "population_concernee": "Élèves et familles, enseignants, chefs d'établissement, établissements publics et privés, lycées professionnels, CFA et entreprises accueillant des apprentis."
+        },
+        "sante": {
+          "statut": "Propositions publiées par le programme officiel de Nouvelle Énergie",
+          "resume": "Nouvelle Énergie propose un conventionnement différencié, avec un meilleur remboursement des actes dans les zones sous-dotées que dans les zones saturées, ainsi que des maisons de santé pluridisciplinaires dans chaque canton et un accès direct à certains professionnels paramédicaux. Le mouvement veut supprimer les agences régionales de santé et transférer des responsabilités aux préfets et aux élus, avec une place renforcée pour les maires dans la gouvernance hospitalière. Le compte rendu de L’Heure de vérité du 11 décembre ajoute une liberté de choix entre le système d’assurance maladie actuel et un assureur couvrant un panier de soins garanti dès le premier euro; David Lisnard y écarte explicitement les franchises et propose de réduire les frais de gestion. Il propose aussi de doubler le nombre d'étudiants en médecine d'ici 2030 et d'organiser localement des communautés de soins.",
+          "solidite_documentaire": null,
+          "sources": [
+            {
+              "nom": "Nouvelle Énergie — programme Santé",
+              "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/"
+            },
+            {
+              "nom": "Nouvelle Énergie — compte rendu de L’Heure de vérité, 11 décembre 2026",
+              "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+            }
+          ],
+          "solidite_explication": "Indice non calculé faute de recoupement suffisant : résumé établi à partir de la page officielle du programme. Il ne constitue pas une évaluation indépendante de la faisabilité des propositions.",
+          "financement": "Les pages de programme et le compte rendu ne chiffrent pas le coût global de ces mesures ni les modalités financières détaillées du panier de soins garanti et de la réduction des frais de gestion.",
+          "population_concernee": "Patients, habitants des territoires sous-dotés, professionnels de santé, étudiants en médecine, hôpitaux et acteurs de la recherche et de l'industrie pharmaceutiques."
+        },
+        "energie": {
+          "statut": "Orientations énergétiques présentées dans les propositions industrielles de décembre 2026",
+          "resume": "Dans ses propositions industrielles du 2 décembre 2026, publiées le 4 décembre, David Lisnard défend une stratégie énergétique donnant la priorité au nucléaire et à l'hydroélectricité, complétée par des énergies renouvelables dans une logique d'autoconsommation. Il propose de sortir le nucléaire des contraintes européennes affectant sa tarification et de permettre aux industriels de bénéficier de contrats énergétiques de trois à cinq ans. Ces orientations sont rapportées par le site officiel de Nouvelle Énergie.",
+          "solidite_documentaire": null,
+          "sources": [
+            {
+              "nom": "Nouvelle Énergie — propositions industrielles de David Lisnard, 4 décembre 2026",
+              "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+            }
+          ],
+          "solidite_explication": "Indice non calculé faute de recoupement suffisant : résumé attribué à la publication officielle de campagne du 4 décembre 2026, sans vérification indépendante des propositions.",
+          "financement": "La publication ne chiffre pas le coût ni le financement de la stratégie énergétique ou des contrats proposés.",
+          "population_concernee": "Industries et entreprises consommatrices d'énergie, secteurs nucléaire et hydroélectrique, et acteurs des énergies renouvelables."
+        },
+        "fiscalite": {
+          "statut": "Orientations fiscales présentées dans les propositions de campagne de décembre 2026",
+          "resume": "Dans ses propositions industrielles, David Lisnard défend la suppression de la C3S et l'aboutissement de la réforme de la CVAE. Le site de campagne estime que ces mesures représenteraient 11,5 milliards d'euros, en plus de la baisse de 10 milliards déjà prévue par le gouvernement, et diviseraient par deux les impôts de production, de 2 % à 1 % du PIB. Il évoque aussi la capitalisation obligatoire pour les retraites, un marché européen des capitaux et l'amortissement accéléré des investissements. Dans le compte rendu de LEGEND du 10 décembre, la campagne rapporte un objectif de 200 milliards d'euros d'économies. Celui de L’Heure de vérité, publié le 11 décembre, rapporte un autre objectif de 80 milliards la première année, dont près de 30 milliards en année pleine issus de la réorganisation de l'État. Le même texte évoque 750 000 postes bureaucratiques supprimés, 300 000 agents réaffectés au terrain et une baisse nette de 450 000 postes dans la fonction publique. Les publications ne précisent pas comment ces objectifs se recoupent. La TVA dite « compétitivité / relocalisation » reste une piste à l'étude dans le programme fiscal.",
+          "solidite_documentaire": null,
+          "sources": [
+            {
+              "nom": "Nouvelle Énergie — propositions industrielles de David Lisnard, 4 décembre 2026",
+              "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+            },
+            {
+              "nom": "Nouvelle Énergie — entretien de David Lisnard dans LEGEND, 10 décembre 2026",
+              "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/"
+            },
+            {
+              "nom": "Nouvelle Énergie — compte rendu de L’Heure de vérité, 11 décembre 2026",
+              "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+            },
+            {
+              "nom": "Nouvelle Énergie — programme économique et fiscal",
+              "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+            }
+          ],
+          "solidite_explication": "Indice non calculé faute de recoupement suffisant : les chiffres ci-dessous proviennent des publications officielles de Nouvelle Énergie et ne sont pas vérifiés indépendamment. Les objectifs de 80 et 200 milliards d'euros ne sont pas réconciliés dans les comptes rendus consultés et ne doivent pas être additionnés.",
+          "financement": "Les objectifs de 80 milliards d'euros la première année et de 200 milliards d'euros d'économies sont rapportés dans deux comptes rendus distincts (11 et 10 décembre). Leur périmètre, leur calendrier détaillé et leur éventuel recoupement ne sont pas précisés; ils ne sont donc pas additionnés. Les pertes de recettes liées à la baisse des impôts de production et leur compensation ne sont pas chiffrées dans les sources citées.",
+          "population_concernee": "Entreprises assujetties aux impôts de production et aux cotisations, salariés et actifs concernés par les propositions relatives au coût du travail, épargnants et futurs retraités concernés par la capitalisation."
+        },
+        "ecologie": {
+          "statut": "Orientations écologiques publiées par le programme de Nouvelle Énergie",
+          "resume": "Le programme de Nouvelle Énergie affiche l'objectif de faire de la France un pays leader « bas carbone » du G20 et défend le nucléaire comme source d'énergie décarbonée, avec la prolongation des réacteurs, de nouveaux EPR et le développement de petits réacteurs. Il propose une fiscalité fondée sur le principe pollueur-payeur, à taxation totale constante, avec redistribution aux ménages et acteurs affectés et protection de la compétitivité des entreprises. Il préconise aussi une action internationale sur les grandes sources de pollution et le développement de filières telles que le captage du CO₂, l'hydrogène et les piles à combustible au méthanol. La page ne date pas individuellement ces mesures.",
+          "solidite_documentaire": null,
+          "sources": [
+            {
+              "nom": "Nouvelle Énergie — programme pour un renouveau civique et écologique",
+              "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/"
+            }
+          ],
+          "solidite_explication": "Indice non calculé faute de recoupement suffisant : résumé établi à partir de la page officielle consacrée au renouveau civique. Cette page ne date pas individuellement chaque proposition ; leur actualisation pour 2027 reste à confirmer par la campagne.",
+          "financement": "Le programme indique que la fiscalité environnementale devrait se faire à taxation totale constante et que ses recettes seraient redistribuées aux personnes affectées et aux acteurs vertueux. Le coût des autres mesures et les budgets associés ne sont pas précisés dans la page consultée.",
+          "population_concernee": "Ménages et entreprises concernés par la fiscalité environnementale, secteurs de l'énergie et des technologies bas carbone, et acteurs de la recherche et de la coopération internationale."
+        }
+      },
+      "axes_generaux": {
+        "titre": "Vue d’ensemble et autres volets du programme officiel de David Lisnard",
+        "statut": "Synthèse des propositions publiées par Nouvelle Énergie — source de campagne, non indépendante",
+        "resume": "Le programme de Nouvelle Énergie est organisé en trois axes. Les cinq thèmes comparés ci-dessous n’en couvrent qu’une partie ; cette synthèse rend aussi visibles les propositions institutionnelles, sociales, agricoles, sécuritaires et migratoires. Les pages officielles ne datent pas individuellement toutes les mesures.",
+        "axes": [
+          {
+            "titre": "1. Être maître de notre destin",
+            "resume": "Nouvelle Énergie propose une règle d’or limitant les déficits de fonctionnement sans bloquer l’investissement, un plan de cinq ans contre les gaspillages et doublons, puis l’équilibre structurel et la baisse de la dette. Le même axe prévoit une réforme de l’État et des normes, davantage de compétences et de pouvoir réglementaire local, une organisation territoriale en trois niveaux (État, provinces, bloc communal) et une réforme des institutions européennes avec possibilité de référendum sur les questions de souveraineté.",
+            "sources": [
+              {
+                "nom": "Nouvelle Énergie — Être maître de notre destin",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+              }
+            ]
+          },
+          {
+            "titre": "2. Réussir une nouvelle ambition française",
+            "resume": "Le programme associe baisse des impôts de production, soutien à l’investissement et réindustrialisation à des changements du marché du travail, dont un contrat unique pour les nouveaux emplois. Pour les retraites, il propose un socle par répartition à partir de 65 ans, complété par un minimum vieillesse annoncé à 1 000 euros par mois, et une transition vers la capitalisation en huit tranches environ ; le montant de 116 milliards d’euros est une estimation de la campagne. Il prévoit aussi des mesures familiales, notamment le déplafonnement du quotient familial.",
+            "sources": [
+              {
+                "nom": "Nouvelle Énergie — Réussir une nouvelle ambition française",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+              }
+            ]
+          },
+          {
+            "titre": "3. Générer un renouveau civique",
+            "resume": "Cet axe rassemble une réforme de l’école, une décentralisation autour d’environ 40 à 50 provinces remplaçant départements et régions, et un transfert important de compétences aux collectivités. Sur l’écologie, le programme privilégie le nucléaire et les technologies bas carbone ; il propose notamment de prolonger certains réacteurs jusqu’à 60 ans et de développer de nouveaux réacteurs. Les objectifs, coûts et calendriers ne sont pas tous précisés.",
+            "sources": [
+              {
+                "nom": "Nouvelle Énergie — Générer un renouveau civique",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/"
+              }
+            ]
+          }
+        ],
+        "dossiers": [
+          {
+            "titre": "Sécurité et justice",
+            "resume": "La page dédiée propose de réorganiser la sécurité publique, de donner davantage de moyens de commandement aux préfets et de viser 50 % de présence des forces sur le terrain (contre 37 % selon la campagne). Elle prévoit de renforcer, sur une base volontaire, les pouvoirs et moyens des polices municipales, de lutter contre les narcotrafics, et de durcir les sanctions et la réponse judiciaire. Parmi les propositions figurent la majorité pénale à 16 ans et une modification de l’excuse de minorité dès 13 ans. Les chiffres de départ et les effets attendus ne sont pas vérifiés indépendamment ici.",
+            "sources": [
+              {
+                "nom": "Nouvelle Énergie — programme Sécurité",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/"
+              }
+            ]
+          },
+          {
+            "titre": "Immigration",
+            "resume": "La campagne propose notamment de diviser par huit la délivrance de titres de séjour, de fixer des quotas, de mettre fin à l’automaticité du droit du sol, d’allonger jusqu’à 24 mois la rétention administrative et d’inscrire la primauté du droit national dans la Constitution. Elle propose aussi de remplacer l’AME par une aide d’urgence et avance 700 millions d’euros d’économies : ce montant est une estimation de campagne, non vérifiée indépendamment. Les mesures touchant aux traités et aux juridictions européennes sont rapportées comme des propositions, sans évaluation de leur faisabilité juridique.",
+            "sources": [
+              {
+                "nom": "Nouvelle Énergie — programme Immigration",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+              }
+            ]
+          },
+          {
+            "titre": "Agriculture et souveraineté alimentaire",
+            "resume": "Le programme défend des clauses miroirs pour les importations, une PAC recentrée sur la production, l’autorisation des nouvelles techniques génomiques, une meilleure rémunération des agriculteurs et davantage de transformation agroalimentaire en France. Il propose aussi de simplifier le statut des exploitations, d’utiliser davantage les outils numériques et l’agriculture de précision, et de soutenir des réserves d’eau lorsqu’elles sont jugées techniquement justifiées et décidées localement. Les effets économiques et environnementaux annoncés ne sont pas évalués ici.",
+            "sources": [
+              {
+                "nom": "Nouvelle Énergie — programme Agriculture",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/"
+              },
+              {
+                "nom": "Nouvelle Énergie — livret Agriculture (février 2026)",
+                "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/02/livret-agriculture.pdf"
+              }
+            ]
+          }
+        ],
+        "limites": "Les propositions et estimations sont attribuées à Nouvelle Énergie ; leur faisabilité, leur coût réel et leurs effets ne sont pas validés par cette synthèse. Les pages officielles ne sont pas toujours datées mesure par mesure. Écart de présentation sur l’emploi public à noter : la page générale sur l’État décrit le transfert de 450 000 agents des bureaux vers le terrain, tandis que le compte rendu du 11 décembre évoque 750 000 postes bureaucratiques supprimés et 300 000 agents réaffectés, soit une baisse nette annoncée de 450 000 postes. Les publications ne réconcilient pas ces formulations, qui ne sont pas assimilées ici.",
+        "dernier_controle_sources": "11 décembre 2026"
+      }
+    },
+    {
+      "nom": "Natacha Polony",
+      "themes": {
+        "ecole": {
+          "statut": "Personne testée dans un sondage — programme non identifié par le dispositif",
+          "resume": "Aucune proposition 2027 attribuable à cette personne n’a été extraite d’une source de campagne autorisée. Cela ne signifie pas qu’aucun programme n’existe.",
+          "solidite_documentaire": null,
+          "sources": []
+        },
+        "sante": {
+          "statut": "Personne testée dans un sondage — programme non identifié par le dispositif",
+          "resume": "Aucune proposition 2027 attribuable à cette personne n’a été extraite d’une source de campagne autorisée. Cela ne signifie pas qu’aucun programme n’existe.",
+          "solidite_documentaire": null,
+          "sources": []
+        },
+        "energie": {
+          "statut": "Personne testée dans un sondage — programme non identifié par le dispositif",
+          "resume": "Aucune proposition 2027 attribuable à cette personne n’a été extraite d’une source de campagne autorisée. Cela ne signifie pas qu’aucun programme n’existe.",
+          "solidite_documentaire": null,
+          "sources": []
+        },
+        "fiscalite": {
+          "statut": "Personne testée dans un sondage — programme non identifié par le dispositif",
+          "resume": "Aucune proposition 2027 attribuable à cette personne n’a été extraite d’une source de campagne autorisée. Cela ne signifie pas qu’aucun programme n’existe.",
+          "solidite_documentaire": null,
+          "sources": []
+        },
+        "ecologie": {
+          "statut": "Personne testée dans un sondage — programme non identifié par le dispositif",
+          "resume": "Aucune proposition 2027 attribuable à cette personne n’a été extraite d’une source de campagne autorisée. Cela ne signifie pas qu’aucun programme n’existe.",
+          "solidite_documentaire": null,
+          "sources": []
+        }
+      }
+    },
+    {
+      "nom": "Teddy Riner",
+      "themes": {
+        "ecole": {
           "statut": "Personne testée dans un sondage — programme non identifié par le dispositif",
           "resume": "Aucune proposition 2027 attribuable à cette personne n’a été extraite d’une source de campagne autorisée. Cela ne signifie pas qu’aucun programme n’existe.",
           "solidite_documentaire": null,

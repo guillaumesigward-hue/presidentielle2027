@@ -56,6 +56,30 @@ class VeilleTests(unittest.TestCase):
         self.assertEqual(len(result), 1)
         self.assertEqual(result[0]['resume'], 'Texte corrigé humainement')
 
+    def test_lisnard_articles_are_detected_from_official_campaign_source(self):
+        source = update.SOURCES_ACTUALITES[-1]
+        page = ('<a href="/notre-programme/education/">Éducation</a>'
+                '<a href="/autre-candidature/">Gabriel Attal : une candidature présidentielle</a>'
+                '<a href="/https-docs-google-com-sharing/">'
+                'L’Heure de vérité : sortir des impasses et retrouver la maîtrise</a>'
+                '<a href="/david-lisnard-dans-legend/">'
+                'David Lisnard dans LEGEND : propositions pour 2027</a>')
+        def extraire(url):
+            if 'autre-candidature' in url:
+                return 'Gabriel Attal présente ses propositions pour la présidentielle de 2027.'
+            return 'David Lisnard présente ses propositions pour la présidentielle de 2027.'
+        detections = []
+        result = surveiller_source(
+            source, lambda url: page, extraire, lambda text: text,
+            update.candidats_recherches, '10 décembre 2026',
+            update.ajouter_detection, detections,
+        )
+        self.assertTrue(result['ok'])
+        self.assertEqual(result['detections'], 1)
+        self.assertEqual(result['liens_examines'], 2)
+        self.assertEqual(detections[0]['candidats_mentions'], ['David Lisnard'])
+        self.assertEqual(detections[0]['type'], 'campagne_officielle')
+
     def test_bad_json_is_never_replaced_by_empty_data(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'bad.json'
@@ -63,6 +87,26 @@ class VeilleTests(unittest.TestCase):
             with self.assertRaises(json.JSONDecodeError):
                 update.charger_json(path, [])
             self.assertEqual(path.read_text(), '{broken')
+
+    def test_commission_index_accepts_current_notices_and_only_pdf_links(self):
+        body = (
+            '<a href="/medias/fichiers/add/2454">10423 Pres IV IFOP LCI 10 décembre</a>'
+            '<a href="/notices/medias/fichiers/add/2453">10422 Pres IV ODOXA</a>'
+            '<a href="/medias/fichiers/add/2452">Enquête thématique hors présidentielle</a>'
+            '<a href="https://example.test/medias/fichiers/add/2451">Présidentielle</a>'
+        )
+        notices = update.extraire_notices_commission(body)
+        self.assertEqual([item['id'] for item in notices], [2454, 2453])
+        self.assertTrue(all(update.NOTICE_PDF_URL_RE.fullmatch(item['url']) for item in notices))
+
+    def test_commission_pdf_fetch_allows_current_and_legacy_urls(self):
+        with patch.object(update, 'lire_url', return_value=b'%PDF'):
+            self.assertEqual(update.fetch_pdf(
+                'https://www.commission-des-sondages.fr/medias/fichiers/add/2454'), b'%PDF')
+            self.assertEqual(update.fetch_pdf(
+                'https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2453'), b'%PDF')
+        with self.assertRaises(ValueError):
+            update.fetch_pdf('https://example.test/medias/fichiers/add/2454')
 
     def test_complete_run_preserves_editorial_content(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -89,9 +133,17 @@ class VeilleTests(unittest.TestCase):
                         theme.pop('dernier_controle_sources', None)
             self.assertEqual(programmes_actualises, programmes)
             status = json.loads((data / 'status.json').read_text(encoding='utf-8'))
-            self.assertEqual(len(status['sources']), 4)
+            self.assertEqual(len(status['sources']), 5)
             self.assertTrue(status['publication_automatique'])
             self.assertTrue(all(not item['publication_automatique'] for item in status['sources'].values()))
+            self.assertEqual(
+                status['sondages_automatiques']['date_verification_fr'],
+                status['last_checked_fr'],
+            )
+            self.assertEqual(
+                status['campagnes_automatiques']['date_verification_fr'],
+                status['last_checked_fr'],
+            )
 
     def test_repository_json(self):
         for path in update.DATA_DIR.glob('*.json'):

@@ -5,7 +5,7 @@ from pathlib import Path
 import shutil
 from automatisation import selectionner_articles
 from resumes_auto import titre_coherent
-from update import SOURCES_JOURNALISTIQUES, fetch
+from update import SOURCES_ACTUALITES, NOTICE_PDF_URL_RE, fetch
 from urllib.parse import urlsplit
 from pertinence import actualite_candidat, candidats_centraux
 from analyse_actualites import enrichir_actualites, enrichir_syntheses
@@ -60,7 +60,7 @@ def preparer_site(output, data_dir=None):
             articles = selection['articles']
         else:
             # Compatibilité avec les archives antérieures au paquet reproductible.
-            articles = selectionner_articles(detections, SOURCES_JOURNALISTIQUES, fetch, exclusions=exclusions)
+            articles = selectionner_articles(detections, SOURCES_ACTUALITES, fetch, exclusions=exclusions)
         uniques, vus = [], set()
         for item in articles:
             url = item.get('url')
@@ -78,23 +78,22 @@ def preparer_site(output, data_dir=None):
             indisponibles=indisponibles)
         election['actualites'] = [item for item in articles if item['url'] not in existantes] + election['actualites']
         suivi['articles_automatiques'] = len(articles)
-        suivi['publications_par_media'] = {source['nom']: sum(x['source'] == source['nom'] for x in articles) for source in SOURCES_JOURNALISTIQUES}
+        suivi['publications_par_media'] = {source['nom']: sum(x['source'] == source['nom'] for x in articles) for source in SOURCES_ACTUALITES}
         election['eclairages_automatiques'] = articles
-        import re
         election['notices_automatiques'] = [
             {'titre': item['titre'], 'url': item['url'], 'date_detection': item.get('date_detection', '')}
             for item in reversed(detections)
             if item.get('type') == 'commission_sondages' and item.get('titre') and
-            re.fullmatch(r'https://www\.commission-des-sondages\.fr/notices/medias/fichiers/add/\d+', item.get('url', ''))
+            NOTICE_PDF_URL_RE.fullmatch(item.get('url', ''))
         ][:12]
     enrichir_actualites(election['actualites'], programmes)
     enrichir_actualites(election.get('eclairages_automatiques', []), programmes)
     enrichir_syntheses(election['syntheses_campagne'], programmes)
     urls = {item.get('url') for item in election['sources']}
-    for source in SOURCES_JOURNALISTIQUES:
+    for source in SOURCES_ACTUALITES:
         if source['url'] not in urls:
             election['sources'].append({'nom': source['nom'], 'url': source['url'],
-                'description': source.get('description', 'Média suivi automatiquement ; articles attribués à leur source.')})
+                'description': source.get('description', 'Source suivie automatiquement ; les publications restent attribuées à leur source.')})
     if status['publication_automatique']:
         for source in election['sources']:
             if source.get('nom') == 'Commission des sondages':

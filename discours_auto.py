@@ -17,6 +17,9 @@ SUPPORTS = [
     ('Jean-Luc Mélenchon', 'https://melenchon.fr/2026/11/07/grand-meeting-du-bourget-notre-programme-de-gouvernement/'),
     ('Édouard Philippe', 'https://www.edouardphilippe.fr/programme/retraites'),
     ('Bruno Retailleau', 'https://www.avecretailleau.fr/projet/theme/logement'),
+    ('David Lisnard', 'https://www.unenouvelleenergie.fr/notre-programme/education/'),
+    ('David Lisnard', 'https://www.unenouvelleenergie.fr/notre-programme/sante/'),
+    ('David Lisnard', 'https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/'),
 ]
 
 def lire_support(nom, url, body):

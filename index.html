@@ -163,6 +163,28 @@
       padding: 21px;
     }
 
+    .programme-general {
+      margin: 20px 0;
+    }
+
+    .programme-axes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .programme-axe {
+      padding: 14px;
+      border: 1px solid #e1e7f0;
+      border-radius: 10px;
+      background: #fbfcfe;
+    }
+
+    .programme-axe h4 {
+      margin-top: 0;
+    }
+
     .programme-card h3 {
       margin: 0 0 8px;
       color: #071d49;
@@ -484,7 +506,7 @@
     <a href="#candidatures">Candidatures</a>
     <a href="#sondages">Sondages</a>
     <a href="#programmes">Programmes</a>
-    <a href="#reperes-decision">Repères de décision</a>
+    <a href="#reperes-decision">Votre foyer</a>
     <a href="#actualites">Actualités</a>
     <a href="#methodologie">Méthodologie</a>
     <a href="#sources">Sources</a>
@@ -525,7 +547,8 @@
     <p class="section-intro">
       Les cinq thèmes prioritaires sont présentés directement sur le site :
       mesures, chiffrage ou financement lorsqu'ils sont disponibles,
-      populations concernées et sources.
+      populations concernées et sources. Une synthèse distincte présente
+      également les axes généraux et les dossiers spécifiques du programme de David Lisnard.
     </p>
 
     <div class="methodology">
@@ -537,6 +560,8 @@
       Lorsqu'aucune proposition 2027 suffisamment documentée n'est intégrée,
       la fiche est indiquée comme <strong>non évaluée</strong>.
     </div>
+
+    <div id="programme-lisnard-axes" class="programme-general"></div>
 
     <div class="theme-buttons">
       <button class="theme-button active" aria-pressed="true" data-theme="ecole">École</button>
@@ -550,17 +575,26 @@
   </section>
 
   <section id="reperes-decision">
-    <h2>Repères factuels pour vos priorités</h2>
+    <h2>Comparer les politiques qui concernent votre foyer</h2>
     <p class="section-intro">
-      Comparaison documentaire sans score ni recommandation. Aucune donnée personnelle ou médicale n’est enregistrée ou publiée.
+      Choisissez un sujet pour comparer les propositions documentées sur l’école inclusive et les AESH,
+      la santé et l’accès aux soins, le choix de l’établissement, ou les impôts et le patrimoine.
+      Les fiches et leurs sources sont affichées sans score ni recommandation de candidat.
+      Elles ne permettent pas de conclure à l’éligibilité individuelle à une aide ni au maintien
+      d’un remboursement ou d’un accompagnement.
+      Les profils sont affichés par ordre alphabétique; certaines personnes peuvent avoir été
+      testées dans des sondages sans être candidates déclarées. Une proposition non documentée
+      ne signifie pas qu’une personne y est opposée. La veille actualise les sources retenues,
+      sans pouvoir garantir une couverture exhaustive à 100 %.
+      Aucun renseignement sur votre foyer n’est demandé, transmis ou enregistré.
     </p>
     <div class="decision-controls">
-      <label for="decision-axe"><strong>Sujet à comparer</strong></label>
+      <label for="decision-axe"><strong>Priorité à consulter</strong></label>
       <select id="decision-axe" onchange="afficherAideDecision()">
-        <option value="inclusion">TDAH, TSA, handicap, AESH et école inclusive</option>
-        <option value="patrimoine">Finances publiques, fiscalité, patrimoine et transmission</option>
-        <option value="ecole">École et jeunesse</option>
-        <option value="sante">Santé et protection sociale</option>
+        <option value="inclusion">Handicap, TDAH/TSA, AESH et école inclusive</option>
+        <option value="sante">Santé, ALD, accès aux soins et protection sociale</option>
+        <option value="ecole">École, choix de l’établissement public ou privé sous contrat</option>
+        <option value="patrimoine">Impôts, revenus, patrimoine, logement et transmission</option>
         <option value="energie">Énergie et industrie</option>
         <option value="ecologie">Écologie et climat</option>
       </select>
@@ -581,7 +615,7 @@
     <h3>Propositions : ce qui est publié et ce qui reste à préciser</h3>
     <p>Une nouvelle publication ne prouve pas qu’une proposition est nouvelle. Sans comparaison documentée, cette nouveauté reste non établie. Les sources de campagne décrivent les engagements ; les médias indépendants apportent un regard distinct.</p>
     <div class="grid" id="syntheses-grid"></div>
-    <h3>La presse sur les candidats</h3>
+    <h3>Presse et actualités officielles de campagne</h3>
     <div class="grid" id="actualites-grid"></div>
   </section>
 
@@ -730,13 +764,18 @@ ecologie: "Écologie"
 
     const programmesDate =
       programmesData?.derniere_verification || "non disponible";
+    const campagnesDate =
+      programmesData?.dernier_controle_automatique || "non disponible";
 
     document.getElementById("dates").innerHTML = `
       <strong>Dernière vérification automatique :</strong>
       ${escapeHtml(electionDate)}
       &nbsp; — &nbsp;
-      <strong>Programmes vérifiés :</strong>
+      <strong>Dernière vérification éditoriale des fiches :</strong>
       ${escapeHtml(programmesDate)}
+      &nbsp; — &nbsp;
+      <strong>Sources de campagne contrôlées automatiquement :</strong>
+      ${escapeHtml(campagnesDate)}
     `;
   }
 
@@ -747,11 +786,12 @@ ecologie: "Écologie"
       return;
     }
     const noms = { commission_sondages: "Commission des sondages", verian: "Verian",
-      mediapart: "Mediapart", blast: "Blast", disclose: "Disclose" };
+      mediapart: "Mediapart", blast: "Blast", disclose: "Disclose",
+      nouvelle_energie: "Nouvelle Énergie" };
     const controle = Date.parse(suiviData.last_checked_utc);
     const ancien = !Number.isFinite(controle) || Date.now() - controle > 48 * 60 * 60 * 1000;
     container.innerHTML = `<strong>Veille quotidienne des sources</strong>
-      <p>Les liens de presse passent des contrôles automatiques de source, de date et de pertinence avant publication. Les faits rapportés restent attribués au média cité.</p>
+      <p>Les liens de presse et les publications de campagne passent des contrôles automatiques de source, de date et de pertinence avant publication. Les contenus officiels sont distingués des médias et ne constituent pas une vérification indépendante.</p>
       ${ancien ? "<p><strong>Le dernier contrôle est ancien ou sa date est indisponible.</strong></p>" : ""}
       <ul>${Object.entries(suiviData.sources).map(([nom, source]) => {
         let etat = source.ok === true ? "Source accessible" : "Source indisponible au dernier contrôle";
@@ -768,9 +808,9 @@ ecologie: "Écologie"
     const resumes = suiviData.resumes_automatiques;
     if (resumes) container.innerHTML += `<p><strong>Résumés des articles :</strong> ${(Number(resumes.resumes)||0)+(Number(resumes.reutilises)||0)} disponibles ; ${Number(resumes.indisponibles)||0} indisponibles ou écartés.</p>`;
     const polls = suiviData.sondages_automatiques;
-    if (polls) container.innerHTML += `<p><strong>Sondages :</strong> ${Number(polls.notices_examinees)||0} notices examinées ; ${Number(polls.scenarios_extraits)||0} scénarios extraits lors du dernier passage ; ${(polls.non_exploitables || []).length} notice(s) sans tableau compatible. Les résultats précédents sont conservés en cas de panne.</p>`;
+    if (polls) container.innerHTML += `<p><strong>Sondages${polls.date_verification_fr ? ` (contrôle du ${escapeHtml(polls.date_verification_fr)})` : ""} :</strong> ${Number(polls.notices_examinees)||0} notices examinées ; ${Number(polls.scenarios_extraits)||0} scénarios extraits ; ${(polls.non_exploitables || []).length} notice(s) sans tableau compatible. Les résultats précédents sont conservés en cas de panne.</p>`;
     const campagnes = suiviData.campagnes_automatiques;
-    if (campagnes) container.innerHTML += `<p><strong>Sources de campagne :</strong> ${Number(campagnes.pages_accessibles)||0} pages accessibles sur ${Number(campagnes.pages_examinees)||0} examinées ; ${Number(campagnes.propositions_extraites)||0} extraits de propositions retenus. Une absence d’extraction ne signifie pas une absence de programme.</p>`;
+    if (campagnes) container.innerHTML += `<p><strong>Sources de campagne${campagnes.date_verification_fr ? ` (contrôle du ${escapeHtml(campagnes.date_verification_fr)})` : ""} :</strong> ${Number(campagnes.pages_accessibles)||0} pages accessibles sur ${Number(campagnes.pages_examinees)||0} examinées ; ${Number(campagnes.propositions_extraites)||0} extraits de propositions retenus. Une absence d’extraction ne signifie pas une absence de programme.</p>`;
   }
 
   function afficherCandidatures() {
@@ -1098,6 +1138,8 @@ ecologie: "Écologie"
       return;
     }
 
+    afficherAxesProgrammeLisnard();
+
     container.innerHTML = personnes.map(personne => {
       const theme =
         personne?.themes?.[themeActif];
@@ -1157,6 +1199,7 @@ ecologie: "Écologie"
           <p>${escapeHtml(
             theme.population_concernee || "Non précisée."
           )}</p>
+          ${theme.dernier_controle_sources ? `<p class="source-meta">Sources de cette fiche contrôlées le ${escapeHtml(theme.dernier_controle_sources)}.</p>` : ""}
      ${
   themeActif === "ecole" && theme.handicap_aesh
     ? `
@@ -1209,6 +1252,59 @@ ecologie: "Écologie"
     }).join("") + eclairagesAutomatiques(themeActif, null);
   }
 
+  function afficherAxesProgrammeLisnard() {
+    const container = document.getElementById("programme-lisnard-axes");
+    const personne = programmesData?.pretendants?.find(
+      candidat => candidat.nom === "David Lisnard"
+    );
+    const synthese = personne?.axes_generaux;
+
+    if (!container) return;
+    if (!synthese) {
+      container.innerHTML = "";
+      return;
+    }
+
+    const afficherVolet = volet => {
+      const sources = Array.isArray(volet.sources) ? volet.sources : [];
+      const sourcesHtml = sources.length
+        ? `<ul class="sources-list">${sources.map(source => `
+            <li>${lienSource(source.url, source.nom || "Source")}</li>
+          `).join("")}</ul>`
+        : "";
+
+      return `
+        <section class="programme-axe">
+          <h4>${escapeHtml(volet.titre || "Volet du programme")}</h4>
+          <p>${escapeHtml(volet.resume || "")}</p>
+          ${sourcesHtml}
+        </section>
+      `;
+    };
+
+    const axes = Array.isArray(synthese.axes) ? synthese.axes : [];
+    const dossiers = Array.isArray(synthese.dossiers) ? synthese.dossiers : [];
+
+    container.innerHTML = `
+      <article class="programme-card">
+        <h3>${escapeHtml(synthese.titre || "Programme général de David Lisnard")}</h3>
+        <div class="status">${escapeHtml(synthese.statut || "Synthèse de campagne")}</div>
+        <p>${escapeHtml(synthese.resume || "")}</p>
+        <div class="programme-axes-grid">
+          ${axes.map(afficherVolet).join("")}
+        </div>
+        <h4>Dossiers thématiques complémentaires</h4>
+        <div class="programme-axes-grid">
+          ${dossiers.map(afficherVolet).join("")}
+        </div>
+        <p class="methodology">${escapeHtml(synthese.limites || "")}</p>
+        ${synthese.dernier_controle_sources
+          ? `<p class="source-meta">Sources contrôlées le ${escapeHtml(synthese.dernier_controle_sources)}.</p>`
+          : ""}
+      </article>
+    `;
+  }
+
   function afficherActualites() {
     const container =
       document.getElementById("actualites-grid");
@@ -1242,7 +1338,7 @@ ecologie: "Écologie"
     container.innerHTML = actualites.map(item => `
       <article class="card news-card">
         <h3>${escapeHtml(item.titre || item.nom || "Actualité")}</h3>
-        ${item.controle === "automatique" ? `<p><strong>${item.enquete_anterieure ? "Publication antérieure — sélection automatique" : "Lien sélectionné automatiquement"}</strong> — ${escapeHtml(item.date_publication?.slice(0, 10) || "")}</p>` : ""}
+        ${item.date_publication ? `<p class="source-meta"><strong>${escapeHtml(item.nature || (item.controle === "automatique" ? "Lien sélectionné automatiquement" : "Publication"))}</strong> — ${escapeHtml(item.date_publication.slice(0, 10))}</p>` : ""}
         <p>${escapeHtml(item.description || "")}</p>
         ${afficherResume(item)}
         ${afficherPointReflexion(item)}

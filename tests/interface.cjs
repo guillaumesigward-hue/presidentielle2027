@@ -5,6 +5,10 @@ const assert = require('node:assert/strict');
 const path = require('node:path');
 const html = fs.readFileSync('index.html', 'utf8');
 const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+assert(html.includes('Comparer les politiques qui concernent votre foyer'));
+assert(html.includes('Santé, ALD, accès aux soins et protection sociale'));
+assert(html.includes('Aucun renseignement sur votre foyer n’est demandé, transmis ou enregistré.'));
+assert(html.includes('sans pouvoir garantir une couverture exhaustive à 100 %'));
 const elements = {};
 const buttons = ['ecole', 'sante', 'energie', 'fiscalite', 'ecologie'].map(theme => ({
   dataset: { theme }, classList: { add() {}, remove() {} },
@@ -36,10 +40,22 @@ setImmediate(() => {
     assert(elements[id].innerHTML.includes('<article'), id);
     assert(!elements[id].innerHTML.includes('undefined'), id);
   }
+  assert(elements['actualites-grid'].innerHTML.includes('David Lisnard dans LEGEND'));
+  assert(elements['actualites-grid'].innerHTML.includes('source non indépendante'));
+  assert(elements['actualites-candidat'].innerHTML.includes('David Lisnard'));
+  assert(elements.dates.innerHTML.includes('Dernière vérification éditoriale des fiches'));
   for (const button of buttons) {
     button.click();
     assert(elements['programmes-grid'].innerHTML.includes('<article'));
   }
+  assert(elements['programme-lisnard-axes'].innerHTML.includes('Vue d’ensemble et autres volets du programme officiel'));
+  assert(elements['programme-lisnard-axes'].innerHTML.includes('Sécurité et justice'));
+  assert(elements['programme-lisnard-axes'].innerHTML.includes('Immigration'));
+  assert(elements['programme-lisnard-axes'].innerHTML.includes('Agriculture et souveraineté alimentaire'));
+  assert(elements['programme-lisnard-axes'].innerHTML.includes('Sources contrôlées le 11 décembre 2026'));
+  vm.runInContext("themeActif = 'ecole'; afficherProgrammes()", context);
+  assert(elements['programmes-grid'].innerHTML.includes('programme officiel de Nouvelle Énergie'));
+  assert(elements['programmes-grid'].innerHTML.includes('Sources de cette fiche contrôlées le 10 décembre 2026'));
   assert(elements['decision-grid'].innerHTML.includes('Mesures documentées'));
   assert(elements['decision-grid'].innerHTML.includes('Effets et limites documentés'));
   assert(!elements['decision-grid'].innerHTML.includes('score-candidat'));
@@ -80,7 +96,7 @@ setImmediate(() => {
   assert(!elements['syntheses-grid'].innerHTML.includes('Retraites'));
   elements['actualites-candidat'].value = '';
   vm.runInContext(`electionData.eclairages_automatiques = [{source:"Disclose",titre:"Gouvernement et pollution",url:"https://disclose.ngo/fr/article/test",date_publication:"2026-06-18",themes:["Écologie"],candidats_mentions:[]}];
-    electionData.notices_automatiques = [{titre:"Notice officielle",url:"https://www.commission-des-sondages.fr/notices/medias/fichiers/add/1",date_detection:"10 octobre 2026"}];
+    electionData.notices_automatiques = [{titre:"Notice officielle",url:"https://www.commission-des-sondages.fr/medias/fichiers/add/1",date_detection:"10 octobre 2026"}];
     themeActif = "ecologie"; afficherProgrammes(); afficherSondages();`, context);
   assert(elements['programmes-grid'].innerHTML.includes('Disclose'));
   assert(elements['notices-automatiques'].innerHTML.includes('Notice officielle'));

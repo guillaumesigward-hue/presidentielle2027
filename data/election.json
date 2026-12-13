@@ -145,6 +145,22 @@
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=18",
       "nature": "personne_testee",
       "controle": "automatique"
+    },
+    {
+      "nom": "Natacha Polony",
+      "description": "Personne testée dans un scénario de sondage. Cette présence n’établit pas une déclaration de candidature à la présidentielle de 2027.",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=2",
+      "nature": "personne_testee",
+      "controle": "automatique"
+    },
+    {
+      "nom": "Teddy Riner",
+      "description": "Personne testée dans un scénario de sondage. Cette présence n’établit pas une déclaration de candidature à la présidentielle de 2027.",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=2",
+      "nature": "personne_testee",
+      "controle": "automatique"
     }
   ],
   "sondages": [
@@ -166,7 +182,7 @@
         },
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 15.0
+          "pourcentage": 15
         },
         {
           "nom": "Fabien Roussel",
@@ -174,35 +190,35 @@
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 11.0
+          "pourcentage": 11
         },
         {
           "nom": "Gabriel Attal",
-          "pourcentage": 8.0
+          "pourcentage": 8
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 16.0
+          "pourcentage": 16
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 7.0
+          "pourcentage": 7
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1.0
+          "pourcentage": 1
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 32.0
+          "pourcentage": 32
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 4.0
+          "pourcentage": 4
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=9",
@@ -229,7 +245,7 @@
         },
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 16.0
+          "pourcentage": 16
         },
         {
           "nom": "Fabien Roussel",
@@ -237,19 +253,19 @@
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 11.0
+          "pourcentage": 11
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 21.0
+          "pourcentage": 21
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 8.0
+          "pourcentage": 8
         },
         {
           "nom": "Nicolas Dupont-Aignan",
@@ -257,7 +273,7 @@
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 33.0
+          "pourcentage": 33
         },
         {
           "nom": "Éric Zemmour",
@@ -284,7 +300,7 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 15.0
+          "pourcentage": 15
         },
         {
           "nom": "Fabien Roussel",
@@ -292,27 +308,27 @@
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 4.0
+          "pourcentage": 4
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 13.0
+          "pourcentage": 13
         },
         {
           "nom": "Gabriel Attal",
-          "pourcentage": 15.0
+          "pourcentage": 15
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 10.0
+          "pourcentage": 10
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 2.0
+          "pourcentage": 2
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 34.0
+          "pourcentage": 34
         },
         {
           "nom": "Éric Zemmour",
@@ -339,7 +355,7 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 16.0
+          "pourcentage": 16
         },
         {
           "nom": "Fabien Roussel",
@@ -347,19 +363,19 @@
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 5.0
+          "pourcentage": 5
         },
         {
           "nom": "Olivier Faure",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 23.0
+          "pourcentage": 23
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 8.0
+          "pourcentage": 8
         },
         {
           "nom": "Nicolas Dupont-Aignan",
@@ -367,11 +383,11 @@
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 35.0
+          "pourcentage": 35
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 4.0
+          "pourcentage": 4
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=12",
@@ -394,11 +410,11 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 17.0
+          "pourcentage": 17
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Marine Tondelier",
@@ -406,23 +422,23 @@
         },
         {
           "nom": "Olivier Faure",
-          "pourcentage": 4.0
+          "pourcentage": 4
         },
         {
           "nom": "Gabriel Attal",
-          "pourcentage": 17.0
+          "pourcentage": 17
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 11.0
+          "pourcentage": 11
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1.0
+          "pourcentage": 1
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 36.0
+          "pourcentage": 36
         },
         {
           "nom": "Éric Zemmour",
@@ -449,27 +465,27 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 15.0
+          "pourcentage": 15
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 6.0
+          "pourcentage": 6
         },
         {
           "nom": "Ségolène Royal",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 24.0
+          "pourcentage": 24
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 8.0
+          "pourcentage": 8
         },
         {
           "nom": "Nicolas Dupont-Aignan",
@@ -477,11 +493,11 @@
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 35.0
+          "pourcentage": 35
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 4.0
+          "pourcentage": 4
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=14",
@@ -504,7 +520,7 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 17.0
+          "pourcentage": 17
         },
         {
           "nom": "Fabien Roussel",
@@ -516,27 +532,27 @@
         },
         {
           "nom": "Jérôme Guedj",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 23.0
+          "pourcentage": 23
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 8.0
+          "pourcentage": 8
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1.0
+          "pourcentage": 1
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 35.0
+          "pourcentage": 35
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 3.0
+          "pourcentage": 3
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=15",
@@ -559,7 +575,7 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 17.0
+          "pourcentage": 17
         },
         {
           "nom": "Fabien Roussel",
@@ -567,19 +583,19 @@
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 6.0
+          "pourcentage": 6
         },
         {
           "nom": "Emmanuel Maurel",
-          "pourcentage": 1.0
+          "pourcentage": 1
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 23.0
+          "pourcentage": 23
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 9.0
+          "pourcentage": 9
         },
         {
           "nom": "Nicolas Dupont-Aignan",
@@ -587,11 +603,11 @@
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 35.0
+          "pourcentage": 35
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 3.0
+          "pourcentage": 3
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=16",
@@ -614,7 +630,7 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 16.0
+          "pourcentage": 16
         },
         {
           "nom": "Fabien Roussel",
@@ -622,31 +638,31 @@
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 5.0
+          "pourcentage": 5
         },
         {
           "nom": "François Hollande",
-          "pourcentage": 8.0
+          "pourcentage": 8
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 22.0
+          "pourcentage": 22
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 7.0
+          "pourcentage": 7
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1.0
+          "pourcentage": 1
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 34.0
+          "pourcentage": 34
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 4.0
+          "pourcentage": 4
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=17",
@@ -669,35 +685,35 @@
       "resultats": [
         {
           "nom": "Jean-Luc Mélenchon",
-          "pourcentage": 14.0
+          "pourcentage": 14
         },
         {
           "nom": "Fabien Roussel",
-          "pourcentage": 2.0
+          "pourcentage": 2
         },
         {
           "nom": "François Ruffin",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Marine Tondelier",
-          "pourcentage": 3.0
+          "pourcentage": 3
         },
         {
           "nom": "Raphaël Glucksmann",
-          "pourcentage": 9.0
+          "pourcentage": 9
         },
         {
           "nom": "Gabriel Attal",
-          "pourcentage": 7.0
+          "pourcentage": 7
         },
         {
           "nom": "Edouard Philippe",
-          "pourcentage": 15.0
+          "pourcentage": 15
         },
         {
           "nom": "Dominique de Villepin",
-          "pourcentage": 2.0
+          "pourcentage": 2
         },
         {
           "nom": "David Lisnard",
@@ -705,19 +721,19 @@
         },
         {
           "nom": "Bruno Retailleau",
-          "pourcentage": 5.0
+          "pourcentage": 5
         },
         {
           "nom": "Nicolas Dupont-Aignan",
-          "pourcentage": 1.0
+          "pourcentage": 1
         },
         {
           "nom": "Marine Le Pen",
-          "pourcentage": 31.0
+          "pourcentage": 31
         },
         {
           "nom": "Éric Zemmour",
-          "pourcentage": 4.0
+          "pourcentage": 4
         }
       ],
       "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2308#page=18",
@@ -779,6 +795,309 @@
       "terrain": "31 août au 2 septembre 2026",
       "echantillon": "1 500 personnes inscrites sur les listes électorales ; échantillon général de l’enquête",
       "url": "https://www.ipsos.com/fr-fr/presidentielle-2027-marine-le-pen-conserve-une-avance-nette-dans-les-intentions-de-vote"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "6dd4a437797da72a",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse offre élargie",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 31 %, Jean-Luc Mélenchon obtient 18 %, David Lisnard obtient 17 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Jean-Luc Mélenchon 18 %; Fabien Roussel 2 %; Marine Tondelier 1,5 %; Raphaël Glucksmann 10 %; Gabriel Attal 3 %; Edouard Philippe 7 %; Dominique de Villepin 1,5 %; Bruno Retailleau 2 %; David Lisnard 17 %; Nicolas Dupont-Aignan 1,5 %; Marine Le Pen 31 %; Éric Zemmour 3 %; Natacha Polony 1 %; Teddy Riner 1,5 %",
+      "resultats": [
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 18
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Marine Tondelier",
+          "pourcentage": 1.5
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 10
+        },
+        {
+          "nom": "Gabriel Attal",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 7
+        },
+        {
+          "nom": "Dominique de Villepin",
+          "pourcentage": 1.5
+        },
+        {
+          "nom": "Bruno Retailleau",
+          "pourcentage": 2
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 17
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 1.5
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 31
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Natacha Polony",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Teddy Riner",
+          "pourcentage": 1.5
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=2",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 2,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "56a0de9251ef2a67",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse avec quatre candidats de la droite et du centre",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, Jean-Luc Mélenchon obtient 18,5 %, David Lisnard obtient 18 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 18,5 %; Fabien Roussel 2 %; Raphaël Glucksmann 11 %; Gabriel Attal 3 %; Edouard Philippe 7 %; Dominique de Villepin 2 %; Bruno Retailleau 2 %; David Lisnard 18 %; Nicolas Dupont-Aignan 1 %; Marine Le Pen 32 %; Éric Zemmour 3 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 0.5
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 18.5
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 11
+        },
+        {
+          "nom": "Gabriel Attal",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 7
+        },
+        {
+          "nom": "Dominique de Villepin",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Bruno Retailleau",
+          "pourcentage": 2
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 18
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 32
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=3",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 3,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "40539016f12b7cc4",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe et D. Lisnard",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, David Lisnard obtient 19 %, Jean-Luc Mélenchon obtient 18,5 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 18,5 %; Fabien Roussel 2 %; Raphaël Glucksmann 12 %; Edouard Philippe 9 %; Dominique de Villepin 3 %; David Lisnard 19 %; Nicolas Dupont-Aignan 1 %; Marine Le Pen 32 %; Éric Zemmour 3 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 0.5
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 18.5
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 12
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 9
+        },
+        {
+          "nom": "Dominique de Villepin",
+          "pourcentage": 3
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 19
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 32
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 4,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "ede4661c645e46c9",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse E. Philippe candidat unique de la droite et du centre",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 35 %, Jean-Luc Mélenchon obtient 20 %, Edouard Philippe obtient 17 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 1 %; Jean-Luc Mélenchon 20 %; Fabien Roussel 3,5 %; Raphaël Glucksmann 15,5 %; Edouard Philippe 17 %; Nicolas Dupont-Aignan 3 %; Marine Le Pen 35 %; Éric Zemmour 5 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 1
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 20
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 3.5
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 15.5
+        },
+        {
+          "nom": "Edouard Philippe",
+          "pourcentage": 17
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 35
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 5
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=4",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 4,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain": "7 au 9 décembre 2026",
+      "date_fin": "2026-12-09",
+      "echantillon": "1 884 personnes inscrites sur les listes électorales",
+      "methode": "Quotas",
+      "id": "a1f773842147e39b",
+      "titre": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle – Hypothèse D. Lisnard candidat unique de la droite et du centre",
+      "resume": "Dans ce scénario de premier tour, Marine Le Pen obtient 32 %, David Lisnard obtient 23 %, Jean-Luc Mélenchon obtient 21 %. Enquête de Ifop-Fiducial, menée du 7 au 9 décembre 2026 auprès de 1 884 personnes inscrites sur les listes électorales. Ces résultats dépendent des candidatures testées et de la période du terrain. Les petits écarts ne permettent pas de conclure à une différence certaine ; ce sondage ne prédit pas le résultat de 2027.",
+      "description": "Nathalie Arthaud 0,5 %; Jean-Luc Mélenchon 21 %; Fabien Roussel 3 %; Raphaël Glucksmann 15 %; David Lisnard 23 %; Nicolas Dupont-Aignan 2 %; Marine Le Pen 32 %; Éric Zemmour 3,5 %",
+      "resultats": [
+        {
+          "nom": "Nathalie Arthaud",
+          "pourcentage": 0.5
+        },
+        {
+          "nom": "Jean-Luc Mélenchon",
+          "pourcentage": 21
+        },
+        {
+          "nom": "Fabien Roussel",
+          "pourcentage": 3
+        },
+        {
+          "nom": "Raphaël Glucksmann",
+          "pourcentage": 15
+        },
+        {
+          "nom": "David Lisnard",
+          "pourcentage": 23
+        },
+        {
+          "nom": "Nicolas Dupont-Aignan",
+          "pourcentage": 2
+        },
+        {
+          "nom": "Marine Le Pen",
+          "pourcentage": 32
+        },
+        {
+          "nom": "Éric Zemmour",
+          "pourcentage": 3.5
+        }
+      ],
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454#page=5",
+      "source": "Commission des sondages — notice Ifop-Fiducial",
+      "controle": "automatique",
+      "page": 5,
+      "document_sha256": "12c1e7158759bf6b9fd4cee89bf3488d2736d4dabf74884420207d23b699405b"
     }
   ],
   "programmes": [
@@ -832,6 +1151,61 @@
     }
   ],
   "actualites": [
+    {
+      "titre": "L’Heure de vérité : sortir des impasses, retrouver la maîtrise de notre destin",
+      "description": "Dans son compte rendu publié le 11 décembre 2026, Nouvelle Énergie rapporte les propositions présentées par David Lisnard sur le droit du travail, l’immigration, la santé, l’éducation et l’autorité de l’État. Le texte mentionne notamment un objectif de 80 milliards d’euros d’économies la première année, une réorganisation de la fonction publique et 20 000 places de prison supplémentaires. Ce sont les annonces et chiffrages de la campagne; le compte rendu ne les vérifie pas indépendamment.",
+      "source": "Nouvelle Énergie",
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "nature": "Actualité officielle de campagne — source non indépendante",
+      "date_publication": "2026-12-11",
+      "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
+    },
+    {
+      "titre": "David Lisnard dans LEGEND : les confidences et les ambitions d’un candidat qui veut redresser la France",
+      "description": "Dans son compte rendu de l’entretien du 10 décembre 2026, Nouvelle Énergie rapporte les propositions de David Lisnard sur un gouvernement resserré agissant durant les 200 premiers jours, un objectif de 200 milliards d’euros d’économies, l’immigration, l’éducation et le recours au référendum. Ces propositions et objectifs sont attribués à David Lisnard et à sa campagne.",
+      "source": "Nouvelle Énergie",
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "nature": "Actualité officielle de campagne — source non indépendante",
+      "date_publication": "2026-12-10",
+      "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/"
+    },
+    {
+      "titre": "David Lisnard rend hommage aux morts pour la France en Afrique du Nord et aux familles de harkis",
+      "description": "Dans une publication du 8 décembre 2026, Nouvelle Énergie rapporte que David Lisnard a présidé à Cannes, le 5 décembre, la cérémonie nationale d’hommage aux morts pour la France pendant la guerre d’Algérie et les combats du Maroc et de la Tunisie. Il s’agit du compte rendu de la campagne, non d’une vérification indépendante.",
+      "source": "Nouvelle Énergie",
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "nature": "Actualité officielle de campagne — source non indépendante",
+      "date_publication": "2026-12-08",
+      "url": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-familles-de-harkis/"
+    },
+    {
+      "titre": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+      "description": "Le compte rendu officiel du 4 décembre 2026 présente les propositions défendues par David Lisnard devant France Industrie : objectif de porter la part de l’industrie à 15 ou 16 % du PIB en cinq à dix ans, baisse de certains impôts de production, contrats énergétiques pluriannuels et soutien à l’investissement industriel. Les objectifs et chiffrages sont ceux rapportés par Nouvelle Énergie.",
+      "source": "Nouvelle Énergie",
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "nature": "Actualité officielle de campagne — source non indépendante",
+      "date_publication": "2026-12-04",
+      "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+    },
+    {
+      "titre": "À Salon-de-Provence, David Lisnard ouvre une nouvelle étape de sa campagne présidentielle",
+      "description": "Dans son compte rendu du 4 décembre 2026, Nouvelle Énergie rapporte qu’une quarantaine de maires et d’élus locaux ont annoncé leur soutien à David Lisnard. La publication présente aussi les prochaines étapes annoncées de la campagne et les thèmes abordés lors du déplacement.",
+      "source": "Nouvelle Énergie",
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "nature": "Actualité officielle de campagne — source non indépendante",
+      "date_publication": "2026-12-04",
+      "url": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/"
+    },
     {
       "titre": "Gabriel Attal — proposition de régulation internationale de l'intelligence artificielle",
       "description": "Le 24 septembre 2026, Gabriel Attal a défendu la création d'une organisation internationale consacrée à la régulation de l'intelligence artificielle. Cette proposition est présentée dans le cadre de son programme présidentiel.",
@@ -891,6 +1265,11 @@
       "nom": "Verian",
       "description": "Publications et études de Verian. Les nouvelles études détectées sont placées en attente de vérification.",
       "url": "https://www.veriangroup.com/fr/news-and-insights"
+    },
+    {
+      "nom": "Nouvelle Énergie",
+      "description": "Actualités publiées par le mouvement de David Lisnard. Source officielle de campagne, distincte des médias et ne constituant pas une vérification indépendante.",
+      "url": "https://www.unenouvelleenergie.fr/actualites/"
     }
   ]
 }
