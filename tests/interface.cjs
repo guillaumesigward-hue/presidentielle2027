@@ -48,14 +48,16 @@ setImmediate(() => {
     button.click();
     assert(elements['programmes-grid'].innerHTML.includes('<article'));
   }
+  const programmes = JSON.parse(fs.readFileSync(path.join(process.env.SITE_DATA_DIR || '.', 'data/programmes.json'), 'utf8'));
+  const lisnard = programmes.pretendants.find(personne => personne.nom === 'David Lisnard');
+  assert(lisnard.axes_generaux.dernier_controle_sources);
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Vue d’ensemble et autres volets du programme officiel'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Sécurité et justice'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Immigration'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Agriculture et souveraineté alimentaire'));
-  assert(elements['programme-lisnard-axes'].innerHTML.includes('Sources contrôlées le 11 décembre 2026'));
+  assert(elements['programme-lisnard-axes'].innerHTML.includes(`Sources contrôlées le ${lisnard.axes_generaux.dernier_controle_sources}`));
   vm.runInContext("themeActif = 'ecole'; afficherProgrammes()", context);
   assert(elements['programmes-grid'].innerHTML.includes('programme officiel de Nouvelle Énergie'));
-  const programmes = JSON.parse(fs.readFileSync(path.join(process.env.SITE_DATA_DIR || '.', 'data/programmes.json'), 'utf8'));
   const datesControleEcole = programmes.pretendants
     .map(personne => personne.themes?.ecole?.dernier_controle_sources)
     .filter(Boolean);
