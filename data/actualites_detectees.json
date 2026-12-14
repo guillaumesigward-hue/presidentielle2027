@@ -3374,9 +3374,9 @@
   {
     "type": "media_independant_investigation",
     "source": "Blast",
-    "titre": "David Lisnard, une campagne sous influence israélienne ?",
+    "titre": "David Lisnard, une campagne sous influence israélienne",
     "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
-    "resume": "Edit du 12 décembre 2026 : Nous avons précisé que David Lisnard n’a pas participé aux meetings du 17 septembre 2025 ni du 12 février 2026, quand bien même son nom figure dans les communiqués de presse d’Elnet. Des liens vers les communiqués de l’organisation ont été ajoutés. Un lien vers l’enquête du Canard enchaîné a été ajouté, ainsi qu’un lien vers deux tweets, du 27 novembre et du 6 décembre.",
+    "resume": "Pour David Lisnard, Emmanuel Macron a « commis une faute lourde » en reconnaissant l'État de Palestine. Invité de « L'Heure de vérité » sur France 2, jeudi 10 décembre, le candidat à l'Élysée a réaffirmé son soutien à Israël. Le maire de Cannes, favori de la droite selon les sondages, a estimé que cette reconnaissance relevait « soit d’une immense naïveté, soit d’une grande hypocrisie.",
     "date_detection": "11 décembre 2026",
     "nature": "actualité à qualifier",
     "themes": [
@@ -3680,6 +3680,38 @@
     ],
     "candidats_mentions": [
       "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "media_independant_investigation",
+    "source": "Blast",
+    "titre": "Marine Le Pen éligible en 2027 ? Sa dangereuse stratégie pour l'État de droit",
+    "url": "https://www.blast-info.fr/emissions/2026/marine-le-pen-eligible-en-2027-sa-dangereuse-strategie-pour-l-etat-de-droit-DRfmi9wNQIKb0xenU4MlMg",
+    "resume": "Elle se dit « immaculée » et victime d’un système judiciaire corrompu qui chercherait à l’empêcher d’accéder à l’Élysée. Le 16 décembre prochain, la Cour de cassation doit examiner les questions prioritaires de constitutionnalité soulevées dans le cadre du pourvoi de Marine Le Pen. Une étape de plus dans la longue bataille judiciaire autour de son éligibilité pour 2027.",
+    "date_detection": "14 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "Marine Le Pen"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "media_independant_investigation",
+    "source": "Blast",
+    "titre": "2027 : pour les médias, c’est tout sauf Mélenchon",
+    "url": "https://www.blast-info.fr/emissions/2026/2027-pour-les-medias-cest-tout-sauf-melenchon-bxIuS2erSgC0SGMWOoSv9g",
+    "resume": "Pour les deux dernière numéros de l’année 2026, Propaganda fait le point sur la campagne : où elle en est, comment elle se passe et ce qui se dessine. Dans l’épisode de cette semaine on va s’intéresser au terrain médiatique et à l’influence qu’il exerce sur la campagne : qu'est-ce que les débats, grands oraux et autres dispositifs permettent de révéler sur le positionnement mutuel de la presse mainstream et des candidats. Pour cela, on a écouté le Grand Oral tenu par l'association de la presse présidentielle le lundi 7 décembre, pour esquisser des perspectives critiques après 4 mois de campagne.",
+    "date_detection": "14 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "Jean-Luc Mélenchon"
     ],
     "statut": "À vérifier manuellement",
     "publication_automatique": false,

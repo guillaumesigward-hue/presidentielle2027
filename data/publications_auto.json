@@ -1,8 +1,50 @@
 {
-  "last_checked_utc": "2026-12-13T19:58:42.807808+00:00",
+  "last_checked_utc": "2026-12-14T22:36:50.200127+00:00",
   "articles": [
     {
-      "titre": "David Lisnard, une campagne sous influence israélienne ?",
+      "titre": "Marine Le Pen éligible en 2027 ? Sa dangereuse stratégie pour l'État de droit",
+      "source": "Blast",
+      "url": "https://www.blast-info.fr/emissions/2026/marine-le-pen-eligible-en-2027-sa-dangereuse-strategie-pour-l-etat-de-droit-DRfmi9wNQIKb0xenU4MlMg",
+      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
+      "date_publication": "2026-12-13T17:00:12.097000+00:00",
+      "controle": "automatique",
+      "themes": [],
+      "candidats_mentions": [
+        "Marine Le Pen"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Lien de presse — contrôle automatique",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "resume_statut": "disponible",
+      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
+      "resume_tente_utc": "2026-12-14T22:51:58.276926+00:00",
+      "resume": "Selon Blast, Marine Le Pen mène une stratégie juridique complexe pour rester éligible à la présidence en 2027. Condamnée dans l'affaire des assistants parlementaires européens, elle a déposé des questions prioritaires de constitutionnalité devant la Cour de cassation, qui examinera ces questions le 16 décembre prochain.\n\nLa Cour de cassation examinera les questions prioritaires de constitutionnalité le 16 décembre. Aucune réponse officielle n'est encore disponible concernant l'issue de cette procédure.",
+      "resume_empreinte": "d313e0f3c291d9aa6765cdebe6fbeca7a98af2f13b462f26e6fa172de8ed8e35",
+      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
+    },
+    {
+      "titre": "2027 : pour les médias, c’est tout sauf Mélenchon",
+      "source": "Blast",
+      "url": "https://www.blast-info.fr/emissions/2026/2027-pour-les-medias-cest-tout-sauf-melenchon-bxIuS2erSgC0SGMWOoSv9g",
+      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
+      "date_publication": "2026-12-11T18:21:10.389000+00:00",
+      "controle": "automatique",
+      "themes": [],
+      "candidats_mentions": [
+        "Jean-Luc Mélenchon"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Lien de presse — contrôle automatique",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
+      "resume_tente_utc": "2026-12-14T22:53:18.978287+00:00",
+      "resume_erreur": "ValueError"
+    },
+    {
+      "titre": "David Lisnard, une campagne sous influence israélienne",
       "source": "Blast",
       "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
       "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
@@ -20,12 +62,12 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
-      "resume_tente_utc": "2026-12-12T20:55:12.168508+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "resume_tente_utc": "2026-12-14T22:46:26.946413+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
-      "resume": "Selon Blast, la campagne présidentielle de David Lisnard, maire de Cannes, est influencée par des groupes pro-israéliens. L'article souligne des liens avec Elnet, un lobby israélien, et des personnalités proches d'Israël. Lisnard a été invité à deux rassemblements d'Elnet, bien qu'il n'ait finalement pas participé à l'un d'eux. Son entourage inclut des individus ayant des positions proches de l'ancien gouvernement israélien.\n\nL'équipe de communication de David Lisnard n'a pas répondu aux questions de Blast au moment de la publication. Aucune information supplémentaire n'est disponible concernant les allégations de l'article.",
-      "resume_empreinte": "e10d6f885a1aecf368c7ec4eab436aa1d10c3af74bfcfb45dd32469a8973a355",
+      "resume": "Selon Blast, la campagne présidentielle de David Lisnard, maire de Cannes et favori de la droite, est influencée par des groupes pro-israéliens comme Elnet. L'enquête révèle des liens étroits entre Lisnard et Elnet, ainsi que des rassemblements auxquels il aurait été invité sans y participer. De plus, des conseillers proches de Lisnard, comme Boris Janicek-Fima et Franck Tapiro, défendent des positions pro-israéliennes.\n\nL'équipe de communication de David Lisnard n'a pas répondu aux questions de Blast au moment de la publication. Des rectifications ont été apportées à l'article pour préciser que Lisnard n'a pas participé aux rassemblements mentionnés et que Franck Tapiro conseille officieusement la campagne numérique de Lisnard.",
+      "resume_empreinte": "74c2b4b040a153e05922d5540b80ca9ef89378a7be4b314189233c015e499e3a",
       "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
     },
     {
@@ -44,7 +86,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -64,7 +106,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -82,7 +124,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -102,7 +144,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -120,7 +162,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -140,7 +182,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -160,7 +202,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -180,7 +222,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -208,7 +250,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_tente_utc": "2026-11-28T22:59:50.090559+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
@@ -230,63 +272,9 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
+      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
-    },
-    {
-      "titre": "Cher Frank Tapiro – Boxing Day #103",
-      "source": "Blast",
-      "url": "https://www.blast-info.fr/articles/2026/cher-frank-tapiro-boxing-day-103-bvW5l3cGTyOxyRWYq3uhBg",
-      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
-      "date_publication": "2026-11-21T16:00:00+00:00",
-      "controle": "automatique",
-      "themes": [
-        "École",
-        "Énergie",
-        "Finances publiques",
-        "Institutions / libertés publiques",
-        "Immigration"
-      ],
-      "candidats_mentions": [
-        "Jean-Luc Mélenchon",
-        "Marine Le Pen"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
-      "resume_tente_utc": "2026-11-21T22:27:44.974867+00:00",
-      "resume_statut": "disponible",
-      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
-      "resume": "Selon Blast, Frank Tapiro, un publicitaire et conseiller en communication, a été invité sur Franceinfo TV pour commenter la candidature présidentielle de Teddy Riner. Tapiro est également un soutien affiché du candidat ultra-libéral David Lisnard, dont il multiplie les posts de soutien sur X. Ses déclarations sur les réseaux sociaux et les médias sont souvent controversées et accusées de partialité politique.\n\nAucune réponse officielle n'est rapportée dans l'article. La publication critique les interventions de Frank Tapiro dans les médias et sur les réseaux sociaux, sans mentionner de réponses formelles de sa part ou de ses soutiens.",
-      "resume_empreinte": "d1e2c5f8230054e6382bd7b6f666851d7e51a02d0a9e5cad5cd5dbc80c0fc2c7",
-      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
-    },
-    {
-      "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
-      "source": "Blast",
-      "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
-      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
-      "date_publication": "2026-11-19T18:39:00+00:00",
-      "controle": "automatique",
-      "themes": [
-        "Institutions / libertés publiques",
-        "Travail"
-      ],
-      "candidats_mentions": [
-        "Édouard Philippe"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-13T19:58:42.807808+00:00",
-      "resume_tente_utc": "2026-11-19T23:54:24.406650+00:00",
-      "resume_statut": "disponible",
-      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
-      "resume": "Selon Blast, Christian Estrosi, maire de Nice, a été impliqué dans une opération controversée visant à déstabiliser son adversaire Eric Ciotti lors de la campagne municipale de 2026. Cette opération a consisté à déposer une tête de porc et une affiche antisémite devant la maison d'Estrosi, qui est marié à une femme juive. L'enquête révèle que deux hommes, Sevan Bolikian et Mohamed Slama, ont été mis en examen pour cette affaire.\n\nChristian Estrosi et Laura Tenoudji n'ont pas souhaité commenter cette affaire. Les avocats de Sevan Bolikian et Mohamed Slama ont invoqué le secret de l'instruction, empêchant toute communication sur l'enquête en cours.",
-      "resume_empreinte": "386f4cf4716c0d2db86352a54e5f0da77ac5cd11572a12809bfaadce121cb073",
-      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
     }
   ]
 }

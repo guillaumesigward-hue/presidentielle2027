@@ -1,6 +1,6 @@
 {
-  "last_checked_utc": "2026-12-13T19:58:42.807808+00:00",
-  "last_checked_fr": "13 décembre 2026",
+  "last_checked_utc": "2026-12-14T22:36:50.200127+00:00",
+  "last_checked_fr": "14 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
@@ -22,21 +22,21 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 2,
-      "liens_examines": 19,
+      "detections": 3,
+      "liens_examines": 16,
       "extractions_vides": 4,
-      "liens_trouves": 132,
+      "liens_trouves": 116,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 2,
+        "nombre": 3,
         "articles": [
           {
             "type": "media_independant_investigation",
             "source": "Blast",
-            "titre": "David Lisnard, une campagne sous influence israélienne ?",
+            "titre": "David Lisnard, une campagne sous influence israélienne",
             "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
-            "resume": "Edit du 12 décembre 2026 : Nous avons précisé que David Lisnard n’a pas participé aux meetings du 17 septembre 2025 ni du 12 février 2026, quand bien même son nom figure dans les communiqués de presse d’Elnet. Des liens vers les communiqués de l’organisation ont été ajoutés. Un lien vers l’enquête du Canard enchaîné a été ajouté, ainsi qu’un lien vers deux tweets, du 27 novembre et du 6 décembre.",
-            "date_detection": "13 décembre 2026",
+            "resume": "Pour David Lisnard, Emmanuel Macron a « commis une faute lourde » en reconnaissant l'État de Palestine. Invité de « L'Heure de vérité » sur France 2, jeudi 10 décembre, le candidat à l'Élysée a réaffirmé son soutien à Israël. Le maire de Cannes, favori de la droite selon les sondages, a estimé que cette reconnaissance relevait « soit d’une immense naïveté, soit d’une grande hypocrisie.",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Énergie",
@@ -54,17 +54,30 @@
           {
             "type": "media_independant_investigation",
             "source": "Blast",
-            "titre": "Nice, baie des cochons (épisode 2) : Les mystères de l’opération tête de porc",
-            "url": "https://www.blast-info.fr/articles/2026/nice-baie-des-cochons-episode-2-les-mysteres-de-loperation-tete-de-porc-b0ZNMAUtQ2iRntriY6fTsA",
-            "resume": "Fin février 2026, Christian Estrosi, vice-président du parti Horizons d'Édouard Philippe, voit se matérialiser son pire cauchemar : son meilleur ennemi Eric Ciotti le devance largement dans la campagne des municipales de Nice. Devant la défaite qui se dessine, l’homme aux abois, recourt à une stratégie baroque. Depuis le 20 février 2026, une équipe secrète travaillé à le sauver, en parallèle de l’équipe officielle .",
-            "date_detection": "13 décembre 2026",
+            "titre": "Marine Le Pen éligible en 2027 ? Sa dangereuse stratégie pour l'État de droit",
+            "url": "https://www.blast-info.fr/emissions/2026/marine-le-pen-eligible-en-2027-sa-dangereuse-strategie-pour-l-etat-de-droit-DRfmi9wNQIKb0xenU4MlMg",
+            "resume": "Elle se dit « immaculée » et victime d’un système judiciaire corrompu qui chercherait à l’empêcher d’accéder à l’Élysée. Le 16 décembre prochain, la Cour de cassation doit examiner les questions prioritaires de constitutionnalité soulevées dans le cadre du pourvoi de Marine Le Pen. Une étape de plus dans la longue bataille judiciaire autour de son éligibilité pour 2027.",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
-            "themes": [
-              "Institutions / libertés publiques",
-              "Travail"
-            ],
+            "themes": [],
             "candidats_mentions": [
-              "Édouard Philippe"
+              "Marine Le Pen"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
+          {
+            "type": "media_independant_investigation",
+            "source": "Blast",
+            "titre": "2027 : pour les médias, c’est tout sauf Mélenchon",
+            "url": "https://www.blast-info.fr/emissions/2026/2027-pour-les-medias-cest-tout-sauf-melenchon-bxIuS2erSgC0SGMWOoSv9g",
+            "resume": "Pour les deux dernière numéros de l’année 2026, Propaganda fait le point sur la campagne : où elle en est, comment elle se passe et ce qui se dessine. Dans l’épisode de cette semaine on va s’intéresser au terrain médiatique et à l’influence qu’il exerce sur la campagne : qu'est-ce que les débats, grands oraux et autres dispositifs permettent de révéler sur le positionnement mutuel de la presse mainstream et des candidats. Pour cela, on a écouté le Grand Oral tenu par l'association de la presse présidentielle le lundi 7 décembre, pour esquisser des perspectives critiques après 4 mois de campagne.",
+            "date_detection": "14 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [],
+            "candidats_mentions": [
+              "Jean-Luc Mélenchon"
             ],
             "statut": "À vérifier manuellement",
             "publication_automatique": false,
@@ -107,7 +120,7 @@
             "titre": "David Lisnard rend hommage aux morts pour la France en Afrique du Nord et aux familles de harkis 8 décembre 2026 Samedi 5 décembre, à Cannes, David Lisnard a présidé la cérémonie de la Journée nationale d’hommage aux morts pour la France pendant la guerre d’Algérie et les combats du Maroc et de la Tunisie. Lire l’article",
             "url": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-familles-de-harkis/",
             "resume": "Actualités « Le centre du monde, c’est le marché Forville » 8 décembre 2026 Une quarantaine de commerçants ont pris place dans le carreau Ouest rénové du marché Forville, nouvelle étape d’un chantier de 35 millions d’euros qui s’achèvera en 2028.",
-            "date_detection": "13 décembre 2026",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [],
             "candidats_mentions": [
@@ -123,7 +136,7 @@
             "titre": "À Salon-de-Provence, David Lisnard ouvre une nouvelle étape de sa campagne présidentielle 4 décembre 2026 Jeudi 3 décembre, à l’invitation de Nicolas Isnard, maire de Salon-de-Provence et président de la métropole Aix-Marseille-Provence, David Lisnard a consacré une journée aux échanges avec les élus locaux et les Français. Annonce du soutien d’une quarantaine de maires et d’élus, séance de dédicaces et conférence à l’Espace Charles Trenet ont rythmé ce déplacement dans les Bouches-du-Rhône. Lire l’article",
             "url": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
             "resume": "Actualités , Dans les médias Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur.",
-            "date_detection": "13 décembre 2026",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [],
             "candidats_mentions": [
@@ -139,7 +152,7 @@
             "titre": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur. Lire l’article",
             "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
             "resume": "Actualités Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique.",
-            "date_detection": "13 décembre 2026",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Énergie"
@@ -157,7 +170,7 @@
             "titre": "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique. Lire l’article",
             "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
             "resume": "Actualités , Dans les médias Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle 4 décembre 2026 À l’invitation de France Industrie, qui donne la parole aux candidats à l’élection présidentielle de 2027 pour échanger sur l’avenir de l’industrie française, David Lisnard a présenté, mercredi 2 décembre, sa vision et ses propositions devant les représentants du secteur.",
-            "date_detection": "13 décembre 2026",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Énergie"
@@ -175,7 +188,7 @@
             "titre": "« Je ne cherche pas à faire carrière. Je cherche à faire le ménage au sommet de l’État » 4 décembre 2026 Invité de Pascal Praud dans « L’Heure des Pros » sur CNEWS, mercredi 2 décembre, David Lisnard a exposé son ambition pour la France à l’approche de l’élection présidentielle de 2027. Rassemblement de la droite, rupture avec le macronisme, création de richesse, débureaucratisation, ambition culturelle et révolution technologique : le président de Nouvelle Énergie a défendu la cohérence de son projet et sa détermination à redresser le pays. Lire l’article",
             "url": "https://www.unenouvelleenergie.fr/je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
             "resume": "Actualités Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France 4 décembre 2026 Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle de 2027, mardi 1er décembre, David Lisnard a présenté sa vision et ses propositions devant les professionnels du secteur. Fort de son expérience à Cannes, devenue une référence internationale du tourisme de loisirs et d’affaires, le président de Nouvelle Énergie a défendu une stratégie fondée sur la liberté entrepreneuriale, la compétitivité, la simplification administrative et la performance de l’action publique.",
-            "date_detection": "13 décembre 2026",
+            "date_detection": "14 décembre 2026",
             "nature": "actualité à qualifier",
             "themes": [
               "Énergie"
@@ -192,62 +205,31 @@
     }
   },
   "syntheses_campagne": {
-    "documents_examines": 13,
-    "accessibles": 10,
+    "documents_examines": 2,
+    "accessibles": 2,
     "syntheses": 6,
-    "reportes": 4,
+    "reportes": 1,
     "sources": {
       "https://melenchon.fr/2026/11/07/grand-meeting-du-bourget-notre-programme-de-gouvernement/": {
         "ok": true
       },
       "https://www.edouardphilippe.fr/programme/retraites": {
         "ok": true
-      },
-      "https://www.avecretailleau.fr/projet/theme/logement": {
-        "ok": true
-      },
-      "https://www.unenouvelleenergie.fr/notre-programme/education/": {
-        "ok": true
-      },
-      "https://www.unenouvelleenergie.fr/notre-programme/sante/": {
-        "ok": true
-      },
-      "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/": {
-        "ok": false,
-        "erreur": "ValueError"
-      },
-      "https://melenchon2027.fr/programme/decouvrir/": {
-        "ok": true
-      },
-      "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/": {
-        "ok": true
-      },
-      "https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/": {
-        "ok": true
-      },
-      "https://www.avecretailleau.fr/projet/mesure/d": {
-        "ok": true
-      },
-      "https://attalpresident.fr/programme": {
-        "ok": false,
-        "erreur": "ValueError"
-      },
-      "https://www.avecretailleau.fr/projet": {
-        "ok": false,
-        "erreur": "ValueError"
-      },
-      "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers": {
-        "ok": true
       }
     }
   },
   "resumes_automatiques": {
-    "resumes": 0,
-    "reutilises": 4,
-    "indisponibles": 9,
+    "resumes": 2,
+    "reutilises": 1,
+    "indisponibles": 10,
     "modele": "Qwen/Qwen2.5-14B-Instruct-GGUF",
     "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
-    "rejets": {}
+    "rejets": {
+      "noms": 1
+    },
+    "erreurs": {
+      "ValueError": 1
+    }
   },
   "publications_par_media": {
     "Blast": 7,
@@ -256,8 +238,9 @@
   },
   "sondages_automatiques": {
     "notices_examinees": 8,
-    "scenarios_extraits": 5,
+    "scenarios_extraits": 0,
     "non_exploitables": [
+      "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2432",
@@ -267,7 +250,7 @@
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2417"
     ],
     "nouvelles_personnes_testees": 0,
-    "date_verification_fr": "13 décembre 2026"
+    "date_verification_fr": "14 décembre 2026"
   },
   "campagnes_automatiques": {
     "pages_examinees": 71,
@@ -312,6 +295,6 @@
         "accessibles": 12
       }
     },
-    "date_verification_fr": "13 décembre 2026"
+    "date_verification_fr": "14 décembre 2026"
   }
 }
