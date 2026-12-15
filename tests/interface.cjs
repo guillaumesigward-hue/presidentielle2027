@@ -9,6 +9,8 @@ assert(html.includes('Comparer les politiques qui concernent votre foyer'));
 assert(html.includes('Santé, ALD, accès aux soins et protection sociale'));
 assert(html.includes('Aucun renseignement sur votre foyer n’est demandé, transmis ou enregistré.'));
 assert(html.includes('sans pouvoir garantir une couverture exhaustive à 100 %'));
+assert(html.indexOf('href="#actualites"') < html.indexOf('href="#reperes-decision"'));
+assert(html.indexOf('<section id="actualites">') < html.indexOf('<section id="reperes-decision">'));
 const elements = {};
 const buttons = ['ecole', 'sante', 'energie', 'fiscalite', 'ecologie'].map(theme => ({
   dataset: { theme }, classList: { add() {}, remove() {} },
@@ -26,7 +28,13 @@ const context = vm.createContext({
       return { ok: true, json: async () => ({
         last_checked_utc: new Date().toISOString(), last_checked_fr: '10 octobre 2026',
         sources: { blast: { ok: true, etat_extraction: 'partielle', extractions_vides: 6 },
-          disclose: { ok: false } }
+          disclose: { ok: false } },
+        syntheses_campagne: {
+          sources_radio_television: 1, interventions_media_detectees: 2,
+          interventions_media_accessibles: 1, syntheses_media: 1,
+          documents_examines: 4, accessibles: 3, reportes: 1,
+          medias_surveilles: [{ nom: 'Franceinfo', url: 'https://www.franceinfo.fr/politique/', ok: true }]
+        }
       }) };
     }
     return { ok: true, json: async () => JSON.parse(fs.readFileSync(path.join(process.env.SITE_DATA_DIR || '.', chemin), 'utf8')) };
@@ -85,17 +93,26 @@ setImmediate(() => {
   assert(vm.runInContext('afficherSolidite({solidite_documentaire:"bad"})', context).includes('Non évaluée'));
   assert(elements.suivi.innerHTML.includes('extraction partielle'));
   assert(elements.suivi.innerHTML.includes('Source indisponible'));
+  assert(elements['interventions-bilan'].innerHTML.includes('Franceinfo'));
+  assert(elements['interventions-bilan'].innerHTML.includes('interventions repérées'));
+  assert(elements['interventions-bilan'].innerHTML.includes('3 accessibles sur 4 examinés'));
   vm.runInContext('electionData.actualites = [{titre:"Lien sans texte",date_publication:"2026-11-01",controle:"automatique",resume_statut:"indisponible"},{titre:"Enquête résumée",date_publication:"2026-11-16",controle:"automatique",resume_statut:"disponible",resume:"Résumé attribué",source:"Disclose"}]; afficherActualites()', context);
   assert(elements['actualites-grid'].innerHTML.indexOf('Enquête résumée') < elements['actualites-grid'].innerHTML.indexOf('Lien sans texte'));
   vm.runInContext(`electionData.syntheses_campagne = [
     {candidat:"Jean-Luc Mélenchon",titre:"Bourget",date_evenement:"2026-11-07",paragraphes:[{titre:"Mesures",texte:"<iframe src='x'>"}],url:"https://melenchon.fr/texte",point_reflexion:{version:"lecture-thematique-v2",analyse_par_sujet:[{theme:"École",statut:"aborde",elements:["École publique"]},{theme:"Santé",statut:"non_aborde",elements:[]}]}},
-    {candidat:"Édouard Philippe",titre:"Retraites",date_evenement:"2026-11-12",paragraphes:[],url:"https://www.edouardphilippe.fr/programme/retraites"}];
+    {candidat:"Édouard Philippe",titre:"Retraites",date_evenement:"2026-11-12",paragraphes:[],url:"https://www.edouardphilippe.fr/programme/retraites"},
+    {candidat:"Marine Le Pen",titre:"Interview Franceinfo",date_publication:"2026-11-18",nature:"Interview radio — résumé du texte publié par le média",type_source:"media",type_intervention:"interview",source_nom:"Franceinfo",paragraphes:[{titre:"Propos et réponses",texte:"Réponses documentées dans le texte."},{titre:"Nuances, contexte et limites",texte:"Financement non précisé."}],evolution:"Résumé actualisé à partir du texte accessible.",limite:"Ce compte rendu n’est pas nécessairement une transcription intégrale.",dernier_controle_utc:"2026-11-18T12:00:00Z",url:"https://www.franceinfo.fr/politique/interview"}];
     afficherActualites()`,context);
   assert(elements['syntheses-grid'].innerHTML.includes('Bourget'));
   assert(elements['syntheses-grid'].innerHTML.includes('&lt;iframe'));
   assert(!elements['syntheses-grid'].innerHTML.includes('<iframe'));
   assert(elements['syntheses-grid'].innerHTML.includes('Sujets et éléments correspondants'));
   assert(elements['syntheses-grid'].innerHTML.includes('École publique'));
+  assert(elements['syntheses-grid'].innerHTML.includes('Consulter l’article de Franceinfo'));
+  assert(elements['syntheses-grid'].innerHTML.includes('Nuances, contexte et limites'));
+  assert(elements['syntheses-grid'].innerHTML.includes('État et évolution du document'));
+  assert(elements['syntheses-grid'].innerHTML.includes('Ce compte rendu n’est pas nécessairement une transcription intégrale.'));
+  assert(elements['syntheses-grid'].innerHTML.includes('2026-11-18'));
   elements['actualites-candidat'].value = 'Jean-Luc Mélenchon';
   vm.runInContext('afficherActualites()',context);
   assert(elements['syntheses-grid'].innerHTML.includes('Bourget'));
@@ -108,7 +125,11 @@ setImmediate(() => {
   assert(elements['notices-automatiques'].innerHTML.includes('Notice officielle'));
   vm.runInContext('suiviData = null; afficherSuivi()', context);
   assert(elements.suivi.innerHTML.includes('restent consultables'));
-  vm.runInContext('suiviData = {last_checked_utc:"2000-01-01",sources:{}}; afficherSuivi()', context);
+  vm.runInContext('suiviData = {last_checked_utc:"2000-01-01",sources:{},syntheses_campagne:{sources_radio_television:10,interventions_media_detectees:4,interventions_media_accessibles:2,syntheses_media:2,documents_examines:4,accessibles:2,reportes:2,medias_surveilles:[]}}; afficherSuivi()', context);
   assert(elements.suivi.innerHTML.includes('dernier contrôle est ancien'));
+  assert(elements.suivi.innerHTML.includes('2 résumés médias publiés'));
+  vm.runInContext('suiviData = {last_checked_utc:"2000-01-01",sources:{},syntheses_campagne:{documents_examines:2,accessibles:1,reportes:1}}; afficherSuivi()', context);
+  assert(elements['interventions-bilan'].innerHTML.includes('compteurs médias'));
+  assert(elements['interventions-bilan'].innerHTML.includes('—'));
   console.log('Interface : sections, cinq thèmes, publication et liens vérifiés.');
 });

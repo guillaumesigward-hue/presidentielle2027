@@ -6,7 +6,7 @@ from unittest.mock import patch
 from contextlib import nullcontext
 from pertinence import candidats_centraux, actualite_candidat
 from automatisation import controler_article, conserver_article
-from discours_auto import lire_support, actualiser_syntheses
+from discours_auto import lire_support, actualiser_syntheses, decouvrir_liens_media
 
 class PerimetreCandidats(unittest.TestCase):
     def test_general_institutions_and_incidental_mentions_rejected(self):
@@ -46,6 +46,93 @@ class SupportsPrimaires(unittest.TestCase):
         with self.assertRaises(ValueError):
             lire_support('Jean-Luc Mélenchon','https://melenchon.fr/2026/11/07/meeting/',
                          '<meta property="og:description" content="Jean-Luc Mélenchon au Bourget en 2027"><iframe src="https://youtube.com/embed/abc"></iframe>')
+
+    def test_media_interview_needs_accessible_text_and_is_attributed(self):
+        source = {'nom': 'Franceinfo', 'url': 'https://www.franceinfo.fr/politique/',
+                  'type': 'radio/television'}
+        date = datetime.now(timezone.utc).isoformat()
+        body = (
+            '<meta property="og:title" content="Interview de Jean-Luc Mélenchon sur Franceinfo">'
+            f'<meta property="article:published_time" content="{date}"><article>'
+            + ('Jean-Luc Mélenchon détaille ses propositions de politique publique. ' * 45)
+            + '</article>'
+        )
+        url = 'https://www.franceinfo.fr/politique/interview-jean-luc-melenchon'
+        support = lire_support('Jean-Luc Mélenchon', url, body)
+        self.assertEqual(support['source_nom'], source['nom'])
+        self.assertEqual(support['type_source'], 'media')
+        self.assertEqual(support['type_intervention'], 'interview')
+        self.assertIn('Interview radio/television', support['nature'])
+
+        sans_entretien = body.replace('Interview de Jean-Luc Mélenchon', 'Jean-Luc Mélenchon')
+        with self.assertRaisesRegex(ValueError, 'Interview ou intervention non établie'):
+            lire_support(
+                'Jean-Luc Mélenchon',
+                'https://www.franceinfo.fr/politique/jean-luc-melenchon',
+                sans_entretien,
+            )
+        sans_date = body.replace(
+            f'<meta property="article:published_time" content="{date}">', ''
+        )
+        with self.assertRaisesRegex(ValueError, 'Date de publication du média non établie'):
+            lire_support('Jean-Luc Mélenchon', url, sans_date)
+
+    def test_media_discovery_requires_a_tracked_speaker_and_intervention_title(self):
+        source = {'nom': 'Franceinfo', 'url': 'https://www.franceinfo.fr/politique/',
+                  'type': 'radio/television'}
+        body = (
+            '<a href="/politique/interview-jean-luc-melenchon">Interview de Jean-Luc Mélenchon</a>'
+            '<a href="/politique/annonce-marine-le-pen">Marine Le Pen présente une mesure</a>'
+            '<a href="https://example.test/interview">Interview de Jean-Luc Mélenchon</a>'
+        )
+        liens = decouvrir_liens_media(body, source, ['Jean-Luc Mélenchon', 'Marine Le Pen'])
+        self.assertEqual(liens, [
+            ('https://www.franceinfo.fr/politique/interview-jean-luc-melenchon',
+             'Jean-Luc Mélenchon')
+        ])
+
+    def test_media_interviews_are_discovered_and_summarized(self):
+        source = {'nom': 'Radio test', 'url': 'https://radio.example/politique',
+                  'type': 'radio'}
+        url = 'https://radio.example/politique/interview-jean-luc-melenchon'
+        date = datetime.now(timezone.utc).isoformat()
+        listing = '<a href="/politique/interview-jean-luc-melenchon">Interview de Jean-Luc Mélenchon</a>'
+        article = (
+            '<meta property="og:title" content="Interview de Jean-Luc Mélenchon">'
+            f'<meta property="article:published_time" content="{date}"><article>'
+            + ('Jean-Luc Mélenchon présente ses propositions et ses priorités publiques. ' * 45)
+            + ' Jean-Luc Mélenchon ne détaille pas le financement ni les modalités de mise en œuvre. '
+            + 'Le compte rendu ne précise pas ces points.'
+            + '</article>'
+        )
+
+        def fetch(requested):
+            if requested == source['url']:
+                return listing
+            if requested == url:
+                return article
+            return ''
+
+        resume = (
+            'Jean-Luc Mélenchon expose des propositions sur les services publics et les politiques sociales. '
+            'Cette synthèse résume ses réponses dans l’entretien à partir du texte accessible.'
+            '\n\n'
+            'Jean-Luc Mélenchon ne détaille pas le financement ni les modalités de mise en œuvre. '
+            'Le compte rendu ne précise pas ces points.'
+        )
+        with patch('discours_auto.SOURCES_RADIO_TV', [source]), \
+                patch('discours_auto.CAMPAGNES', {}), patch('discours_auto.SUPPORTS', []), \
+                patch('discours_auto.delai_reel', lambda _: nullcontext()):
+            result, bilan = actualiser_syntheses(
+                [], fetch, generate=lambda _: resume, personnes=['Jean-Luc Mélenchon']
+            )
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]['source_nom'], 'Radio test')
+        self.assertEqual(result[0]['type_source'], 'media')
+        self.assertEqual(result[0]['paragraphes'][0]['titre'], 'Propos et réponses')
+        self.assertEqual(result[0]['paragraphes'][1]['titre'], 'Nuances, contexte et limites')
+        self.assertEqual(bilan['interventions_media_detectees'], 1)
+        self.assertEqual(bilan['syntheses_media'], 1)
 
     def test_curated_sources_have_no_embedded_video_or_unsourced_status(self):
         p=Path(__file__).resolve().parents[1]/'data/syntheses_campagne.json'

@@ -129,23 +129,40 @@ aux replis après panne, aux anciennes actualités et au paquet public hors rés
 Les personnes suivies peuvent être déclarées ou seulement envisagées : leur
 présence dans la veille ne change jamais leur statut de candidature.
 
-Les synthèses de campagne apparaissent séparément de la presse, avec un filtre
-par personne, le document de référence, les propositions, l'état d'avancement,
-les limites et la date de contrôle. Aucun lecteur vidéo ni transcription brute
-n'est publié. Le Bourget du 7 novembre est traité à partir de sa transcription
-officielle ; des fiches des programmes Philippe et Retailleau complètent ce
-premier lot. Leur sélection n'est ni un classement ni une couverture exhaustive.
+Les synthèses de campagne et les résumés d'interventions apparaissent avec un
+filtre par personne, le document source, la date, les limites et l'état
+d'avancement. Les sources officielles et les médias sont identifiés séparément.
+Chaque fiche distingue les principaux propos ou propositions des nuances,
+conditions et points que le document ne précise pas. Une vue d'ensemble indique
+la date du dernier cycle, le nombre de documents examinés et accessibles, les
+résumés publiés et l'état d'accès de chaque radio ou télévision surveillée.
+Pour les médias, seuls les articles avec une date et au moins 200 mots de texte
+exploitable sont admissibles ; la découverte exige aussi un titre identifiant
+une seule personne suivie et un titre ou une URL indiquant un format de meeting
+ou d'entretien/interview. La veille ne transforme pas les personnes testées dans
+les sondages en candidatures déclarées. Aucun lecteur vidéo ni transcription
+brute n'est publié. Un article de compte rendu peut résumer une intervention
+sans en constituer la transcription intégrale ; les propos sont attribués à la
+personne identifiée par la source.
 
 `discours_auto.py` découvre aussi des supports sur les domaines de campagne
-autorisés, suivant une règle identique pour chacun. Il exige un texte suffisant,
-un auteur établi et un rattachement à la campagne. Une vidéo sans transcription
-accessible n'est pas résumée. Les pages sans date non encore identifiées sont
-écartées. Le moteur local, sans clé API, peut résumer de nouveaux documents ;
-son budget est borné à dix minutes pour ce suivi. Les documents inchangés
-réutilisent leur synthèse. Si le texte change, l'ancienne synthèse n'est pas
-présentée comme celle du nouveau document. Une panne conserve la version datée
-avec avertissement. La découverte est bornée à 32 documents et trois liens par
-racine ; ce suivi ne promet donc pas de couvrir tous les discours ni YouTube.
+autorisés, et recherche des interventions sur Franceinfo, France Inter, RTL,
+Europe 1, RMC, Sud Radio, TF1 Info, BFMTV, Public Sénat et LCP. La liste de
+domaines est explicitement bornée et peut évoluer ; elle ne représente pas
+l'ensemble des médias français. La découverte est limitée à quatre liens
+d'interventions par source média, trois liens par racine de campagne et
+72 documents par cycle. L'ordre des pages, leur accessibilité et la présence
+d'un texte exploitable conditionnent les résultats : cette veille ne garantit
+pas de retrouver tous les meetings, émissions, interviews ou prises de parole.
+
+Les pages doivent fournir un texte suffisant, un auteur établi et, pour les
+médias, un format identifiable ainsi qu'une date de publication. Les pages sans
+date requise, les vidéos sans transcription accessible et les fichiers audio ou
+vidéo seuls sont écartés. Le moteur local, sans clé API, peut résumer de nouveaux
+documents ; son budget est borné à dix minutes pour ce suivi. Les documents
+inchangés réutilisent leur synthèse. Si le texte change, l'ancienne synthèse
+n'est pas présentée comme celle du nouveau document. Une panne conserve la
+version datée avec avertissement.
 
 Une modification de page est distinguée d'une nouvelle proposition politique.
 Sans ancienne version comparable, la nouveauté d'une mesure reste non établie.

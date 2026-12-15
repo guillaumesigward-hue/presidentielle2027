@@ -551,7 +551,13 @@ def main():
     from discours_auto import actualiser_syntheses
     fichier_syntheses = DATA_DIR / 'syntheses_campagne.json'
     syntheses = charger_json(fichier_syntheses, []) if fichier_syntheses.exists() else []
-    syntheses, status['syntheses_campagne'] = actualiser_syntheses(syntheses, fetch)
+    personnes_suivies = [
+        item['nom'] for item in election['candidatures']
+        if item.get('nature') != 'personne_testee'
+    ]
+    syntheses, status['syntheses_campagne'] = actualiser_syntheses(
+        syntheses, fetch, personnes=personnes_suivies
+    )
     ecrire_json(fichier_syntheses, syntheses)
     status['resumes_automatiques'] = resumer_publications(articles, fetch, precedentes)
     ecrire_json(DATA_DIR / 'publications_auto.json', {'last_checked_utc': status['last_checked_utc'], 'articles': articles})

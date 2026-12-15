@@ -74,7 +74,13 @@
 
     section {
       margin-bottom: 46px;
-      scroll-margin-top: 70px;
+      scroll-margin-top: 72px;
+    }
+
+    @media (max-width: 1100px) {
+      section {
+        scroll-margin-top: 135px;
+      }
     }
 
     h2 {
@@ -308,6 +314,85 @@
       border-top: 3px solid #d7e4f6;
     }
 
+    #syntheses-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .interventions-bilan {
+      margin: 18px 0 28px;
+    }
+
+    .interventions-overview {
+      border-left: 5px solid #1266d4;
+    }
+
+    .coverage-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .coverage-stat {
+      min-height: 92px;
+      padding: 14px;
+      border: 1px solid #dce5f1;
+      border-radius: 9px;
+      background: #f7faff;
+    }
+
+    .coverage-stat strong {
+      display: block;
+      color: #075bc8;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .coverage-stat span {
+      display: block;
+      margin-top: 5px;
+      color: #46546a;
+    }
+
+    .coverage-sources {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 24px;
+      padding-left: 20px;
+    }
+
+    .summary-meta {
+      margin: 0 0 10px;
+      color: #536176;
+    }
+
+    .summary-section + .summary-section {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid #e5eaf2;
+    }
+
+    .summary-section h5 {
+      margin: 0 0 6px;
+      color: #24354f;
+      font-size: 1rem;
+    }
+
+    .summary-section p {
+      margin: 5px 0;
+    }
+
+    .summary-update {
+      margin: 16px 0;
+      padding: 13px 15px;
+      border-left: 4px solid #1266d4;
+      background: #f7faff;
+    }
+
+    .summary-update p {
+      margin: 5px 0 0;
+    }
+
     .reflection-box {
       margin: 18px 0 8px;
       padding: 15px;
@@ -465,6 +550,10 @@
     }
 
     @media (max-width: 650px) {
+      section {
+        scroll-margin-top: 190px;
+      }
+
       header {
         padding-top: 32px;
       }
@@ -491,7 +580,7 @@
   <div class="header-inner">
     <h1>Présidentielle française 2027</h1>
     <p>
-      Suivi factuel des candidatures, sondages, programmes et actualités
+      Suivi factuel des candidatures, sondages, programmes, actualités et interventions publiques
       à partir de sources identifiées.
     </p>
     <p>
@@ -506,8 +595,8 @@
     <a href="#candidatures">Candidatures</a>
     <a href="#sondages">Sondages</a>
     <a href="#programmes">Programmes</a>
-    <a href="#reperes-decision">Votre foyer</a>
     <a href="#actualites">Actualités</a>
+    <a href="#reperes-decision">Votre foyer</a>
     <a href="#methodologie">Méthodologie</a>
     <a href="#sources">Sources</a>
   </div>
@@ -574,6 +663,27 @@
     <div class="programme-grid" id="programmes-grid"></div>
   </section>
 
+  <section id="actualites">
+    <h2>Interventions et actualités des personnes suivies</h2>
+    <p class="section-intro">
+      Les documents de campagne et les résumés médias sont présentés séparément et reliés à leur source.
+      La veille des entretiens et interventions ne retient que les textes accessibles et datés.
+      Un article de compte rendu n'est pas nécessairement une transcription intégrale ; les liens audio ou vidéo
+      seuls ne sont pas résumés. La liste des sources et le dernier bilan sont affichés ci-dessous.
+    </p>
+    <div id="interventions-bilan" class="interventions-bilan" aria-live="polite"></div>
+    <label for="actualites-candidat"><strong>Filtrer les fiches par personne</strong></label>
+    <select id="actualites-candidat" onchange="afficherActualites()" style="display:block;max-width:100%;padding:.65rem;margin:.5rem 0 1.5rem">
+      <option value="">Toutes les personnes suivies</option>
+    </select>
+    <h3>Discours, programmes, meetings et entretiens</h3>
+    <p>Les résumés distinguent les propos documentés, les propositions, les conditions énoncées et ce que la source ne précise pas. Une modification de texte ou sa présence en ligne ne suffit pas à établir une nouvelle position politique, une mesure adoptée, son financement ou son efficacité.</p>
+    <div class="grid" id="syntheses-grid" aria-live="polite"></div>
+    <h3>Articles de presse et actualités de campagne</h3>
+    <p>Les articles retenus sont datés et attribués à leur source. Les affirmations et réponses restent celles du média ou de la personne citée ; elles ne sont pas vérifiées indépendamment par cette veille.</p>
+    <div class="grid" id="actualites-grid"></div>
+  </section>
+
   <section id="reperes-decision">
     <h2>Comparer les politiques qui concernent votre foyer</h2>
     <p class="section-intro">
@@ -600,23 +710,6 @@
       </select>
     </div>
     <div class="decision-grid" id="decision-grid"></div>
-  </section>
-
-  <section id="actualites">
-    <h2>Actualités des candidats et suivi des propositions</h2>
-    <p class="section-intro">
-      Uniquement les publications directement liées aux personnes suivies pour la présidentielle.
-      Les discours, conventions et programmes sont synthétisés à partir de leurs textes vérifiables, sans vidéo intégrée.
-      Les annonces sont attribuées aux candidats ; leur efficacité et leur financement ne sont pas tenus pour acquis.
-      Chaque actualité présente les sujets suivis et les éléments correspondants disponibles dans l’information.
-    </p>
-    <label for="actualites-candidat">Filtrer par personne</label>
-    <select id="actualites-candidat" onchange="afficherActualites()" style="max-width:100%;padding:.65rem;margin:0 0 1.25rem .5rem"><option value="">Toutes les personnes suivies</option></select>
-    <h3>Propositions : ce qui est publié et ce qui reste à préciser</h3>
-    <p>Une nouvelle publication ne prouve pas qu’une proposition est nouvelle. Sans comparaison documentée, cette nouveauté reste non établie. Les sources de campagne décrivent les engagements ; les médias indépendants apportent un regard distinct.</p>
-    <div class="grid" id="syntheses-grid"></div>
-    <h3>Presse et actualités officielles de campagne</h3>
-    <div class="grid" id="actualites-grid"></div>
   </section>
 
   <section id="methodologie">
@@ -783,6 +876,7 @@ ecologie: "Écologie"
     const container = document.getElementById("suivi");
     if (!suiviData || !suiviData.sources || typeof suiviData.sources !== "object") {
       container.innerHTML = "Suivi de la veille momentanément indisponible. Les données éditoriales restent consultables.";
+      afficherBilanInterventions();
       return;
     }
     const noms = { commission_sondages: "Commission des sondages", verian: "Verian",
@@ -811,6 +905,48 @@ ecologie: "Écologie"
     if (polls) container.innerHTML += `<p><strong>Sondages${polls.date_verification_fr ? ` (contrôle du ${escapeHtml(polls.date_verification_fr)})` : ""} :</strong> ${Number(polls.notices_examinees)||0} notices examinées ; ${Number(polls.scenarios_extraits)||0} scénarios extraits ; ${(polls.non_exploitables || []).length} notice(s) sans tableau compatible. Les résultats précédents sont conservés en cas de panne.</p>`;
     const campagnes = suiviData.campagnes_automatiques;
     if (campagnes) container.innerHTML += `<p><strong>Sources de campagne${campagnes.date_verification_fr ? ` (contrôle du ${escapeHtml(campagnes.date_verification_fr)})` : ""} :</strong> ${Number(campagnes.pages_accessibles)||0} pages accessibles sur ${Number(campagnes.pages_examinees)||0} examinées ; ${Number(campagnes.propositions_extraites)||0} extraits de propositions retenus. Une absence d’extraction ne signifie pas une absence de programme.</p>`;
+    const interventions = suiviData.syntheses_campagne;
+    if (interventions && Object.prototype.hasOwnProperty.call(interventions, "sources_radio_television")) {
+    container.innerHTML += `<p><strong>Meetings, interviews et médias :</strong> ${Number(interventions.sources_radio_television)||0} sources radio/télévision surveillées ; ${Number(interventions.interventions_media_detectees)||0} interventions détectées, ${Number(interventions.interventions_media_accessibles)||0} textes accessibles et ${Number(interventions.syntheses_media)||0} résumés médias publiés. Les transcriptions ou textes accessibles peuvent être partiels ; audio et vidéo sans texte exploitable sont exclus. Cette veille n'est pas exhaustive.</p>`;
+    }
+    afficherBilanInterventions();
+  }
+
+  function afficherBilanInterventions() {
+    const container = document.getElementById("interventions-bilan");
+    const bilan = suiviData?.syntheses_campagne;
+    if (!bilan) {
+      container.innerHTML = `<article class="card interventions-overview">
+        <h3>Bilan de la veille des interventions</h3>
+        <p>Les compteurs et l’état des sources apparaîtront dès que le dernier bilan automatique sera disponible. Les résumés déjà publiés restent consultables ci-dessous.</p>
+      </article>`;
+      return;
+    }
+    const medias = bilan.medias_surveilles || [];
+    const bilanMediaDisponible = Object.prototype.hasOwnProperty.call(bilan, "sources_radio_television");
+    const mediaMetric = (key, fallback) => Object.prototype.hasOwnProperty.call(bilan, key)
+      ? Number(bilan[key]) || 0
+      : fallback || "—";
+    const dernierControle = suiviData.last_checked_fr || "date du dernier cycle indisponible";
+    container.innerHTML = `<article class="card interventions-overview">
+      <h3>Bilan de la veille des interventions</h3>
+      <p><strong>Dernier cycle automatique :</strong> ${escapeHtml(dernierControle)}. Les nombres décrivent les documents examinés pendant le cycle, pas la totalité des interventions qui ont eu lieu.</p>
+      <div class="coverage-stats" aria-label="Résultats du dernier cycle de veille">
+        <div class="coverage-stat"><strong>${mediaMetric('sources_radio_television', medias.length)}</strong><span>médias radio et télévision surveillés</span></div>
+        <div class="coverage-stat"><strong>${mediaMetric('interventions_media_detectees')}</strong><span>interventions repérées dans leurs pages</span></div>
+        <div class="coverage-stat"><strong>${mediaMetric('interventions_media_accessibles')}</strong><span>textes d’intervention accessibles et datés</span></div>
+        <div class="coverage-stat"><strong>${mediaMetric('syntheses_media')}</strong><span>résumés médias actuellement publiés</span></div>
+      </div>
+      ${bilanMediaDisponible ? '' : '<p class="methodology">Le dernier bilan archivé ne contient pas encore ces compteurs médias. Ils seront renseignés au prochain cycle automatique.</p>'}
+      <p><strong>Documents tous types confondus :</strong> ${Number(bilan.accessibles) || 0} accessibles sur ${Number(bilan.documents_examines) || 0} examinés ; ${Number(bilan.reportes) || 0} résumés reportés, notamment si le texte ou le moteur de résumé manque. Les fiches conservées après une indisponibilité sont signalées sur leur carte.</p>
+      <h4>Médias suivis et état de leur page lors du dernier cycle</h4>
+      ${medias.length ? `<ul class="coverage-sources">${medias.map(source => `
+        <li>${lienSource(source.url, source.nom || "Média")} — ${source.ok
+          ? "page accessible"
+          : `page indisponible${source.erreur ? ` (${escapeHtml(source.erreur)})` : ""}`}</li>
+      `).join("")}</ul>` : '<p>La liste détaillée des sources n’est pas présente dans ce bilan.</p>'}
+      <p class="methodology">Le suivi est borné aux sources listées, à un nombre limité de liens par média et au texte effectivement accessible. Un compte rendu médiatique peut être partiel ; un audio ou une vidéo sans texte exploitable n’est pas résumé. L’absence de résultat ne prouve pas l’absence d’intervention ou de proposition.</p>
+    </article>`;
   }
 
   function afficherCandidatures() {
@@ -1070,7 +1206,9 @@ ecologie: "Écologie"
 
   function actualitesPourDecision(nom, axe) {
     const contenus = [
-      ...(electionData?.syntheses_campagne || []).map(x => ({...x, personnes: [x.candidat], date: x.date_evenement})),
+      ...(electionData?.syntheses_campagne || []).map(x => ({
+        ...x, personnes: [x.candidat], date: x.date_evenement || x.date_publication
+      })),
       ...(electionData?.actualites || []).map(x => ({...x, personnes: x.candidats_mentions || [], date: x.date_publication}))
     ];
     return contenus.filter(x => x.personnes.includes(nom)).map(x => {
@@ -1314,18 +1452,42 @@ ecologie: "Écologie"
     const syntheses = electionData?.syntheses_campagne || [];
     const personnes = [...new Set(syntheses.map(x => x.candidat).concat((electionData?.actualites || []).flatMap(x => x.candidats_mentions || [])))].sort((a,b) => a.localeCompare(b, 'fr'));
     select.innerHTML = '<option value="">Toutes les personnes suivies</option>' + personnes.map(nom => `<option value="${escapeHtml(nom)}" ${nom === choisi ? 'selected' : ''}>${escapeHtml(nom)}</option>`).join('');
-    const retenues = syntheses.filter(x => !choisi || x.candidat === choisi).sort((a,b) => String(b.date_evenement || '').localeCompare(String(a.date_evenement || '')));
-    document.getElementById("syntheses-grid").innerHTML = retenues.length ? retenues.map(x => `<article class="card news-card">
-      <p class="source-meta">${escapeHtml(x.candidat)} · ${escapeHtml(x.nature || 'Synthèse sourcée')} · ${escapeHtml(x.date_evenement?.slice(0,10) || 'Date de publication non établie')}</p>
-      <h3>${escapeHtml(x.titre)}</h3>
-      ${(x.paragraphes || []).map(p => `<h4>${escapeHtml(p.titre)}</h4><p>${escapeHtml(p.texte).replace(/\n\n/g, '</p><p>')}</p>`).join('')}
-      <p><strong>État d’avancement</strong> — ${escapeHtml(x.evolution || 'Nouveauté non établie.')}</p>
-      <p class="source-meta">${escapeHtml(x.limite || '')}</p>
-      ${x.verification_differee ? '<p class="source-meta">Source non revérifiée lors du dernier passage : la synthèse conserve sa date de contrôle antérieure.</p>' : ''}
-      ${afficherPointReflexion(x)}
-      <p>${lienSource(x.url, 'Texte de référence — source de campagne')}</p>
-      <p class="source-meta">Dernier contrôle du texte : ${escapeHtml(x.dernier_controle_utc?.slice(0,10) || 'Non établi')}</p>
-      </article>`).join('') : '<p>Aucune synthèse disponible pour cette personne. Cela ne signifie pas une absence de propositions.</p>';
+    const retenues = syntheses.filter(x => !choisi || x.candidat === choisi).sort((a,b) =>
+      String(b.date_evenement || b.date_publication || '').localeCompare(String(a.date_evenement || a.date_publication || '')));
+    document.getElementById("syntheses-grid").innerHTML = retenues.length ? retenues.map(x => {
+      const date = (x.date_evenement || x.date_publication || '').slice(0, 10)
+        || 'Date de publication non établie';
+      const sourceNom = x.source_nom || (x.type_source === 'media' ? 'média' : 'source de campagne');
+      const type = x.type_intervention === 'interview' ? 'Entretien ou interview'
+        : x.type_intervention === 'meeting' ? 'Meeting ou intervention'
+        : x.type_intervention === 'publication' ? 'Publication de campagne'
+        : x.type_source === 'media' ? 'Intervention médiatique'
+        : 'Document de campagne';
+      const paragraphes = (x.paragraphes || []).map(p => `
+        <section class="summary-section">
+          <h5>${escapeHtml(p.titre || 'Résumé')}</h5>
+          <p>${escapeHtml(p.texte || '').replace(/\n\n/g, '</p><p>')}</p>
+        </section>
+      `).join('');
+      const lien = lienSource(x.url, x.type_source === 'media'
+        ? `Consulter l’article de ${sourceNom}`
+        : `Consulter la source de ${sourceNom}`);
+      return `<article class="card news-card">
+        <p class="summary-meta"><strong>${escapeHtml(x.candidat || 'Personne suivie')}</strong> · ${escapeHtml(type)} · ${escapeHtml(date)}</p>
+        <h4>${escapeHtml(x.titre || 'Document suivi')}</h4>
+        <p><strong>Source :</strong> ${escapeHtml(sourceNom)}${x.nature ? ` · ${escapeHtml(x.nature)}` : ''}</p>
+        ${paragraphes || '<p>Résumé indisponible pour le moment.</p>'}
+        <div class="summary-update">
+          <strong>État et évolution du document</strong>
+          <p>${escapeHtml(x.evolution || 'Nouveauté politique non établie.')}</p>
+        </div>
+        ${x.limite ? `<p><strong>Limites de lecture :</strong> ${escapeHtml(x.limite)}</p>` : ''}
+        ${x.verification_differee ? '<p class="source-meta"><strong>Vérification différée :</strong> la source n’a pas pu être relue lors du dernier cycle ; le résumé conserve son précédent contrôle.</p>' : ''}
+        ${afficherPointReflexion(x)}
+        <p><strong>Document d’origine :</strong> ${lien || 'Lien source indisponible.'}</p>
+        <p class="source-meta">Dernier contrôle du texte : ${escapeHtml(x.dernier_controle_utc?.slice(0,10) || 'Non établi')}</p>
+      </article>`;
+    }).join('') : '<p>Aucune synthèse disponible pour cette personne. Cela ne signifie pas une absence de propositions.</p>';
     const actualites = [...(electionData?.actualites || [])].filter(x => !choisi || (x.candidats_mentions || []).includes(choisi)).sort((a, b) =>
       String(b.date_publication || '').localeCompare(String(a.date_publication || '')));
 
