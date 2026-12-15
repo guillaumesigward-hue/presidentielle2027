@@ -20,12 +20,15 @@
         "texte": "Ce discours présente une cohérence de gouvernement et des engagements politiques. Il ne constitue ni une loi adoptée ni une évaluation indépendante de leurs effets. Le financement détaillé et le calendrier de chaque mesure doivent être recherchés dans les documents programmatiques associés."
       }
     ],
-    "nature": "Synthèse sourcée du discours",
+    "nature": "Synthèse de meeting ou intervention de campagne",
     "evolution": "Présentation du programme au Bourget ; caractère inédit de chaque mesure non établi par cette seule transcription.",
-    "dernier_controle_utc": "2026-12-14T22:37:34.961639+00:00",
+    "dernier_controle_utc": "2026-12-15T20:00:03.390554+00:00",
     "limite": "Source primaire de campagne : engagements attribués au candidat, sans validation indépendante de leur faisabilité.",
     "version": "synthese-campagne-v1",
-    "verification_differee": false
+    "verification_differee": false,
+    "source_nom": "Campagne de Jean-Luc Mélenchon",
+    "type_source": "campagne",
+    "type_intervention": "meeting"
   },
   {
     "candidat": "Bruno Retailleau",

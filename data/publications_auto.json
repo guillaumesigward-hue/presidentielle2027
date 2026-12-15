@@ -1,6 +1,51 @@
 {
-  "last_checked_utc": "2026-12-14T22:36:50.200127+00:00",
+  "last_checked_utc": "2026-12-15T19:59:17.011651+00:00",
   "articles": [
+    {
+      "titre": "Dans le Var, un maire RN refuse qu’on prononce le nom de « Mélenchon » dans un cinéma",
+      "source": "Blast",
+      "url": "https://www.blast-info.fr/articles/2026/dans-le-var-un-maire-rn-refuse-quon-prononce-le-nom-de-melenchon-dans-un-cinema-MWX5sK4fTSqDRoWqJJ091g",
+      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
+      "date_publication": "2026-12-15T18:15:00+00:00",
+      "controle": "automatique",
+      "themes": [],
+      "candidats_mentions": [
+        "Jean-Luc Mélenchon"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Lien de presse — contrôle automatique",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "Les erreurs économiques de Lisnard, par Gabriel Zucman",
+      "source": "Blast",
+      "url": "https://www.blast-info.fr/articles/2026/les-erreurs-economiques-de-lisnard-par-gabriel-zucman-YRo6eA6JTtSgxXbv_EMWbg",
+      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
+      "date_publication": "2026-12-15T16:30:00+00:00",
+      "controle": "automatique",
+      "themes": [
+        "École",
+        "Santé",
+        "Énergie",
+        "Fiscalité",
+        "Finances publiques",
+        "Institutions / libertés publiques",
+        "Travail"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Lien de presse — contrôle automatique",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
+      "resume_erreur": "RuntimeError"
+    },
     {
       "titre": "Marine Le Pen éligible en 2027 ? Sa dangereuse stratégie pour l'État de droit",
       "source": "Blast",
@@ -15,10 +60,10 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "resume_tente_utc": "2026-12-14T22:51:58.276926+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
-      "resume_tente_utc": "2026-12-14T22:51:58.276926+00:00",
       "resume": "Selon Blast, Marine Le Pen mène une stratégie juridique complexe pour rester éligible à la présidence en 2027. Condamnée dans l'affaire des assistants parlementaires européens, elle a déposé des questions prioritaires de constitutionnalité devant la Cour de cassation, qui examinera ces questions le 16 décembre prochain.\n\nLa Cour de cassation examinera les questions prioritaires de constitutionnalité le 16 décembre. Aucune réponse officielle n'est encore disponible concernant l'issue de cette procédure.",
       "resume_empreinte": "d313e0f3c291d9aa6765cdebe6fbeca7a98af2f13b462f26e6fa172de8ed8e35",
       "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
@@ -37,11 +82,11 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "resume_tente_utc": "2026-12-15T20:10:24.081817+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
-      "resume_tente_utc": "2026-12-14T22:53:18.978287+00:00",
-      "resume_erreur": "ValueError"
+      "resume_erreur": "OSError"
     },
     {
       "titre": "David Lisnard, une campagne sous influence israélienne",
@@ -62,7 +107,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_tente_utc": "2026-12-14T22:46:26.946413+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -86,7 +131,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -106,7 +151,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -124,7 +169,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -144,7 +189,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -162,7 +207,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -182,7 +227,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -202,7 +247,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -222,57 +267,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
-      "resume_statut": "indisponible",
-      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
-    },
-    {
-      "titre": "Cher David Lisnard – Boxing Day #104",
-      "source": "Blast",
-      "url": "https://www.blast-info.fr/articles/2026/cher-david-lisnard-boxing-day-104-y8NXKibUR1-z21VJJHCnUg",
-      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
-      "date_publication": "2026-11-28T16:00:00+00:00",
-      "controle": "automatique",
-      "themes": [
-        "École",
-        "Santé",
-        "Énergie",
-        "Fiscalité",
-        "Finances publiques",
-        "Écologie",
-        "Institutions / libertés publiques",
-        "Immigration",
-        "Travail"
-      ],
-      "candidats_mentions": [
-        "David Lisnard"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
-      "resume_tente_utc": "2026-11-28T22:59:50.090559+00:00",
-      "resume_statut": "disponible",
-      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment. Article long : résumé établi à partir du début, de la fin et des passages liés au titre accessibles ; certaines parties intermédiaires n’ont pas été traitées.",
-      "resume": "Selon Blast, David Lisnard, maire de Cannes et candidat à la présidence française, a attiré l'attention médiatique pour avoir perdu 28% de l'audimat lors d'une interview sur France 2. L'article critique également son programme politique et son expérience professionnelle, soulignant des contradictions dans ses déclarations.\n\nDavid Lisnard n'a pas fourni de réponse directe à ces critiques. L'article mentionne des enquêtes en cours sans donner de détails sur les réponses officielles ou les éventuelles sanctions.",
-      "resume_empreinte": "fefa92de66cc972ae7349265d8ccd217941f4185a24c9cac00f3d933b81f0c89",
-      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
-    },
-    {
-      "titre": "Antisémitisme de Bardella : de nouvelles révélations du Monde et de Mediapart",
-      "source": "Blast",
-      "url": "https://www.blast-info.fr/articles/2026/antisemitisme-de-bardella-de-nouvelles-revelations-du-monde-et-de-mediapart-xwIPxw4gR3GmfGaU4aWAYg",
-      "description": "Lien de presse sélectionné automatiquement. Les informations et analyses sont celles du média cité.",
-      "date_publication": "2026-11-26T14:50:00+00:00",
-      "controle": "automatique",
-      "themes": [],
-      "candidats_mentions": [
-        "Jordan Bardella"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-14T22:36:50.200127+00:00",
+      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     }

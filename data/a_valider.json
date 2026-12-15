@@ -1899,5 +1899,41 @@
     ],
     "statut": "À vérifier manuellement",
     "publication_automatique": false
+  },
+  {
+    "source": "Blast",
+    "titre": "Dans le Var, un maire RN refuse qu’on prononce le nom de « Mélenchon » dans un cinéma",
+    "url": "https://www.blast-info.fr/articles/2026/dans-le-var-un-maire-rn-refuse-quon-prononce-le-nom-de-melenchon-dans-un-cinema-MWX5sK4fTSqDRoWqJJ091g",
+    "resume": "",
+    "date_detection": "15 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "Jean-Luc Mélenchon"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
+  },
+  {
+    "source": "Blast",
+    "titre": "Les erreurs économiques de Lisnard, par Gabriel Zucman",
+    "url": "https://www.blast-info.fr/articles/2026/les-erreurs-economiques-de-lisnard-par-gabriel-zucman-YRo6eA6JTtSgxXbv_EMWbg",
+    "resume": "Premier mythe : celui d’une gabegie d’argent public. Celui-ci prospère sur un paradoxe : la France affiche un niveau de dépenses publiques parmi les plus élevés au monde, 53,8 % du PIB en 2025. (1) Cela signifie qu’environ la moitié des revenus générés chaque année sur notre sol sont dépensés par la puissance publique — État, collectivités locales et administrations de sécurité sociale — pour payer les salaires des fonctionnaires (professeurs, policiers, personnels hospitaliers…), investir (dans les infrastructures de transport, la recherche, la défense) et verser des transferts monétaires (comme les retraites et les remboursements des soins…",
+    "date_detection": "15 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "École",
+      "Santé",
+      "Énergie",
+      "Fiscalité",
+      "Finances publiques",
+      "Institutions / libertés publiques",
+      "Travail"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
   }
 ]
