@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T19:59:17.011651+00:00",
+  "last_checked_utc": "2026-12-16T01:10:09.473080+00:00",
   "articles": [
     {
       "titre": "Dans le Var, un maire RN refuse qu’on prononce le nom de « Mélenchon » dans un cinéma",
@@ -15,7 +15,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -41,10 +41,13 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
-      "resume_statut": "indisponible",
-      "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
-      "resume_erreur": "RuntimeError"
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
+      "resume_statut": "disponible",
+      "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
+      "resume_tente_utc": "2026-12-16T01:26:30.398122+00:00",
+      "resume": "Selon Blast, l'article de Gabriel Zucman intitulé 'Les erreurs économiques de Lisnard' critique les propositions de David Lisnard visant à réduire les dépenses publiques de 200 milliards d'euros par an. Zucman affirme que ces économies ne sont pas réalisables sans sacrifier des services essentiels comme l'éducation et la santé.\n\nDavid Lisnard n'a pas fourni de réponse directe à ces critiques dans l'article. L'article souligne que les propositions de Lisnard pourraient entraîner une privatisation de l'assurance maladie, ce qui, selon Zucman, pourrait coûter plus cher à la collectivité.",
+      "resume_empreinte": "980b9b151395407c9b05334f408dbbbfbeff34ad751dc398f6192f38880d2fed",
+      "resume_version": "qwen14b-gguf-v6-b466e1f8-b11541"
     },
     {
       "titre": "Marine Le Pen éligible en 2027 ? Sa dangereuse stratégie pour l'État de droit",
@@ -60,7 +63,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_tente_utc": "2026-12-14T22:51:58.276926+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -82,11 +85,11 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
-      "resume_tente_utc": "2026-12-15T20:10:24.081817+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
+      "resume_tente_utc": "2026-12-16T01:21:11.070112+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
-      "resume_erreur": "OSError"
+      "resume_erreur": "ValueError"
     },
     {
       "titre": "David Lisnard, une campagne sous influence israélienne",
@@ -107,7 +110,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_tente_utc": "2026-12-14T22:46:26.946413+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -131,7 +134,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -151,7 +154,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -169,7 +172,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -189,7 +192,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -207,7 +210,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -227,7 +230,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -247,7 +250,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -267,7 +270,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-15T19:59:17.011651+00:00",
+      "derniere_verification_utc": "2026-12-16T01:10:09.473080+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     }
