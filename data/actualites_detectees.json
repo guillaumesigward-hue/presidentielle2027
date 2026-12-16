@@ -3756,5 +3756,48 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10433 Pres IV OPINIONWAY Cnews 15 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+    "date_detection": "16 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10431 Pres Barometre politique ODOXA 15 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2461",
+    "date_detection": "16 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10432 Pres Le regard des Français sur David Lisnard IFOP 15 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2460",
+    "date_detection": "16 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "media_independant_investigation",
+    "source": "Blast",
+    "titre": "Antisémitisme : les pastilles Vichy de la campagne Lisnard",
+    "url": "https://www.blast-info.fr/articles/2026/antisemitisme-les-pastilles-vichy-de-la-campagne-lisnard-32XPTwY0QiiK-PTdnBMUlA",
+    "resume": "",
+    "date_detection": "16 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
   }
 ]

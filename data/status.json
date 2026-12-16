@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-12-16T01:10:09.473080+00:00",
+  "last_checked_utc": "2026-12-16T15:59:02.005187+00:00",
   "last_checked_fr": "16 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
       "ok": true,
       "url": "https://www.commission-des-sondages.fr/notices/",
-      "notices_detectees": 262,
-      "dernier_id_detecte": 2459,
+      "notices_detectees": 265,
+      "dernier_id_detecte": 2462,
       "publication_automatique": false,
       "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
     },
@@ -22,13 +22,13 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 5,
+      "detections": 6,
       "liens_examines": 16,
       "extractions_vides": 4,
       "liens_trouves": 116,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 5,
+        "nombre": 6,
         "articles": [
           {
             "type": "media_independant_investigation",
@@ -408,20 +408,20 @@
     "notices_examinees": 8,
     "scenarios_extraits": 5,
     "non_exploitables": [
+      "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2432",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2431",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2430",
-      "https://www.commission-des-sondages.fr/medias/fichiers/add/2424",
-      "https://www.commission-des-sondages.fr/medias/fichiers/add/2417"
+      "https://www.commission-des-sondages.fr/medias/fichiers/add/2424"
     ],
     "nouvelles_personnes_testees": 0,
     "date_verification_fr": "16 décembre 2026"
   },
   "campagnes_automatiques": {
-    "pages_examinees": 71,
-    "pages_accessibles": 59,
+    "pages_examinees": 72,
+    "pages_accessibles": 60,
     "propositions_extraites": 2,
     "statuts_actualises": 0,
     "sources": {
@@ -434,8 +434,8 @@
         "accessibles": 10
       },
       "Fabien Roussel": {
-        "examinees": 6,
-        "accessibles": 5
+        "examinees": 7,
+        "accessibles": 6
       },
       "Jean-Luc Mélenchon": {
         "examinees": 10,
