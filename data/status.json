@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-12-16T15:59:02.005187+00:00",
+  "last_checked_utc": "2026-12-16T23:27:45.204949+00:00",
   "last_checked_fr": "16 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
       "ok": true,
       "url": "https://www.commission-des-sondages.fr/notices/",
-      "notices_detectees": 265,
-      "dernier_id_detecte": 2462,
+      "notices_detectees": 266,
+      "dernier_id_detecte": 2463,
       "publication_automatique": false,
       "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
     },
@@ -22,14 +22,30 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 6,
+      "detections": 5,
       "liens_examines": 16,
       "extractions_vides": 4,
       "liens_trouves": 116,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 6,
+        "nombre": 5,
         "articles": [
+          {
+            "type": "media_independant_investigation",
+            "source": "Blast",
+            "titre": "Antisémitisme : les pastilles Vichy de la campagne Lisnard",
+            "url": "https://www.blast-info.fr/articles/2026/antisemitisme-les-pastilles-vichy-de-la-campagne-lisnard-32XPTwY0QiiK-PTdnBMUlA",
+            "resume": "",
+            "date_detection": "16 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
           {
             "type": "media_independant_investigation",
             "source": "Blast",
@@ -106,22 +122,6 @@
             "statut": "À vérifier manuellement",
             "publication_automatique": false,
             "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
-          },
-          {
-            "type": "media_independant_investigation",
-            "source": "Blast",
-            "titre": "2027 : pour les médias, c’est tout sauf Mélenchon",
-            "url": "https://www.blast-info.fr/emissions/2026/2027-pour-les-medias-cest-tout-sauf-melenchon-bxIuS2erSgC0SGMWOoSv9g",
-            "resume": "Pour les deux dernière numéros de l’année 2026, Propaganda fait le point sur la campagne : où elle en est, comment elle se passe et ce qui se dessine. Dans l’épisode de cette semaine on va s’intéresser au terrain médiatique et à l’influence qu’il exerce sur la campagne : qu'est-ce que les débats, grands oraux et autres dispositifs permettent de révéler sur le positionnement mutuel de la presse mainstream et des candidats. Pour cela, on a écouté le Grand Oral tenu par l'association de la presse présidentielle le lundi 7 décembre, pour esquisser des perspectives critiques après 4 mois de campagne.",
-            "date_detection": "16 décembre 2026",
-            "nature": "actualité à qualifier",
-            "themes": [],
-            "candidats_mentions": [
-              "Jean-Luc Mélenchon"
-            ],
-            "statut": "À vérifier manuellement",
-            "publication_automatique": false,
-            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
           }
         ]
       }
@@ -134,7 +134,7 @@
       "detections": 0,
       "liens_examines": 20,
       "extractions_vides": 0,
-      "liens_trouves": 165,
+      "liens_trouves": 164,
       "etat_extraction": "ok",
       "mise_a_jour": {
         "nombre": 0,
@@ -250,7 +250,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 11,
+    "interventions_media_detectees": 12,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
