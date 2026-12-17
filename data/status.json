@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T11:41:22.640060+00:00",
+  "last_checked_utc": "2026-12-17T21:13:21.201758+00:00",
   "last_checked_fr": "17 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -22,13 +22,13 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 5,
+      "detections": 4,
       "liens_examines": 16,
       "extractions_vides": 4,
       "liens_trouves": 116,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 5,
+        "nombre": 4,
         "articles": [
           {
             "type": "media_independant_investigation",
@@ -76,27 +76,6 @@
               "Énergie",
               "Fiscalité",
               "Finances publiques",
-              "Institutions / libertés publiques",
-              "Travail"
-            ],
-            "candidats_mentions": [
-              "David Lisnard"
-            ],
-            "statut": "À vérifier manuellement",
-            "publication_automatique": false,
-            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
-          },
-          {
-            "type": "media_independant_investigation",
-            "source": "Blast",
-            "titre": "David Lisnard, une campagne sous influence israélienne",
-            "url": "https://www.blast-info.fr/articles/2026/david-lisnard-une-campagne-sous-influence-israelienne-8qlG6wi2TYeZySdoSTT8-Q",
-            "resume": "Pour David Lisnard, Emmanuel Macron a « commis une faute lourde » en reconnaissant l'État de Palestine. Invité de « L'Heure de vérité » sur France 2, jeudi 10 décembre, le candidat à l'Élysée a réaffirmé son soutien à Israël. Le maire de Cannes, favori de la droite selon les sondages, a estimé que cette reconnaissance relevait « soit d’une immense naïveté, soit d’une grande hypocrisie.",
-            "date_detection": "17 décembre 2026",
-            "nature": "actualité à qualifier",
-            "themes": [
-              "Énergie",
-              "Écologie",
               "Institutions / libertés publiques",
               "Travail"
             ],
@@ -250,7 +229,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 9,
+    "interventions_media_detectees": 11,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
@@ -261,8 +240,7 @@
         "ok": true
       },
       "https://www.rtl.fr/actu/politique": {
-        "ok": false,
-        "erreur": "HTTPError"
+        "ok": true
       },
       "https://www.europe1.fr/politique": {
         "ok": true
@@ -340,8 +318,8 @@
       {
         "nom": "RTL",
         "url": "https://www.rtl.fr/actu/politique",
-        "ok": false,
-        "erreur": "HTTPError"
+        "ok": true,
+        "erreur": null
       },
       {
         "nom": "Europe 1",
