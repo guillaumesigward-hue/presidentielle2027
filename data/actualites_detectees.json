@@ -3808,5 +3808,41 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10434 Pres IV IFOP 16 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2467",
+    "date_detection": "17 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10438 Pres Conflits intergénérationnels ELABE 17 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2466",
+    "date_detection": "17 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10435 Pres Déchéance de nationalité CSA Cnews 17 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2465",
+    "date_detection": "17 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10436 Pres IV YOUGOV Le HuffPost 17 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2464",
+    "date_detection": "17 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
   }
 ]
