@@ -1,6 +1,96 @@
 {
-  "last_checked_utc": "2026-12-18T11:18:34.774638+00:00",
+  "last_checked_utc": "2026-12-18T21:09:52.120200+00:00",
   "articles": [
+    {
+      "titre": "À Lyon, le souffle de l’espoir : 15 000 Français réunis autour de David Lisnard | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-18T16:15:40.358000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Santé",
+        "Énergie",
+        "Écologie",
+        "Travail"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "Sur RTL, David Lisnard précise son projet : libérer le travail, sauver notre modèle social et restaurer l’autorité | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-18T16:14:42.538000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Santé",
+        "Énergie",
+        "Écologie",
+        "Travail"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-18T16:12:56.056000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie",
+        "Immigration",
+        "Travail"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
+    {
+      "titre": "Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère | Nouvelle Énergie",
+      "source": "Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
+      "date_publication": "2026-12-18T16:12:35.100000+00:00",
+      "controle": "automatique",
+      "themes": [
+        "Énergie",
+        "Immigration",
+        "Travail"
+      ],
+      "candidats_mentions": [
+        "David Lisnard"
+      ],
+      "perimetre": "candidats-v1",
+      "enquete_anterieure": false,
+      "nature": "Publication officielle de campagne — contrôle automatique",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
+      "resume_statut": "indisponible",
+      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
+    },
     {
       "titre": "Dans le Var, un maire RN refuse qu’on prononce le nom de « Mélenchon » dans un cinéma",
       "source": "Blast",
@@ -15,7 +105,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -41,8 +131,8 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
-      "resume_tente_utc": "2026-12-18T11:30:02.375230+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
+      "resume_tente_utc": "2026-12-18T21:20:44.783386+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
       "resume": "Selon Blast, l'article de Gabriel Zucman intitulé 'Les erreurs économiques de Lisnard' critique les propositions de David Lisnard visant à réduire les dépenses publiques de 200 milliards d'euros par an. Zucman affirme que ces économies ne sont pas réalisables sans sacrifier des services essentiels comme l'éducation et la santé.\n\nDavid Lisnard n'a pas encore fourni de réponse officielle à ces critiques. L'article souligne que les discussions sur la réforme des dépenses publiques restent ouvertes et que des alternatives pourraient être envisagées.",
@@ -63,7 +153,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_tente_utc": "2026-12-14T22:51:58.276926+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -85,8 +175,8 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
-      "resume_tente_utc": "2026-12-18T11:26:52.889611+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
+      "resume_tente_utc": "2026-12-18T21:18:03.549431+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
       "resume_erreur": "ValueError"
@@ -110,7 +200,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_tente_utc": "2026-12-14T22:46:26.946413+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -134,7 +224,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -154,7 +244,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -172,7 +262,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -192,7 +282,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -210,67 +300,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
-      "resume_statut": "indisponible",
-      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
-    },
-    {
-      "titre": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle | Nouvelle Énergie",
-      "source": "Nouvelle Énergie",
-      "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
-      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
-      "date_publication": "2026-12-04T15:20:32.236000+00:00",
-      "controle": "automatique",
-      "themes": [
-        "Énergie"
-      ],
-      "candidats_mentions": [
-        "David Lisnard"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
-      "resume_statut": "indisponible",
-      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
-    },
-    {
-      "titre": "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l’attractivité de la France | Nouvelle Énergie",
-      "source": "Nouvelle Énergie",
-      "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
-      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
-      "date_publication": "2026-12-04T15:19:55.727000+00:00",
-      "controle": "automatique",
-      "themes": [
-        "Énergie"
-      ],
-      "candidats_mentions": [
-        "David Lisnard"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
-      "resume_statut": "indisponible",
-      "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
-    },
-    {
-      "titre": "« Je ne cherche pas à faire carrière. Je cherche à faire le ménage au sommet de l’État » | Nouvelle Énergie",
-      "source": "Nouvelle Énergie",
-      "url": "https://www.unenouvelleenergie.fr/je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
-      "description": "Publication du site officiel de campagne ; les déclarations restent attribuées à leur auteur.",
-      "date_publication": "2026-12-04T15:18:31.701000+00:00",
-      "controle": "automatique",
-      "themes": [
-        "Énergie"
-      ],
-      "candidats_mentions": [
-        "David Lisnard"
-      ],
-      "perimetre": "candidats-v1",
-      "enquete_anterieure": false,
-      "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-18T11:18:34.774638+00:00",
+      "derniere_verification_utc": "2026-12-18T21:09:52.120200+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     }

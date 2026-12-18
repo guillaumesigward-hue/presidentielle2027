@@ -3862,5 +3862,85 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "À Lyon, le souffle de l’espoir : 15 000 Français réunis autour de David Lisnard 18 décembre 2026 Dimanche 13 décembre 2026, à Eurexpo Lyon, 15 000 Français venus de toute la France se sont réunis autour de David Lisnard pour son premier meeting de campagne présidentielle. Alors que Nouvelle Énergie vient de franchir le cap des 200 000 adhérents. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "resume": "Actualités , Dans les médias Sur RTL, David Lisnard précise son projet : libérer le travail, sauver notre modèle social et restaurer l’autorité 18 décembre 2026 Deux jours après avoir réuni 15 000 personnes à Lyon pour son premier meeting de campagne présidentielle, David Lisnard était l’invité de Marc-Olivier Fogiel, mardi 15 décembre, sur RTL. Retraites, Sécurité sociale, écologie, autorité républicaine, dynamique présidentielle : le président de Nouvelle Énergie a précisé ses propositions et répondu aux critiques formulées à l’encontre de son projet de redressement de la France.",
+    "date_detection": "18 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Santé",
+      "Énergie",
+      "Écologie",
+      "Travail"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Sur RTL, David Lisnard précise son projet : libérer le travail, sauver notre modèle social et restaurer l’autorité 18 décembre 2026 Deux jours après avoir réuni 15 000 personnes à Lyon pour son premier meeting de campagne présidentielle, David Lisnard était l’invité de Marc-Olivier Fogiel, mardi 15 décembre, sur RTL. Retraites, Sécurité sociale, écologie, autorité républicaine, dynamique présidentielle : le président de Nouvelle Énergie a précisé ses propositions et répondu aux critiques formulées à l’encontre de son projet de redressement de la France. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+    "resume": "Actualités À Lyon, le souffle de l’espoir : 15 000 Français réunis autour de David Lisnard 18 décembre 2026 Dimanche 13 décembre 2026, à Eurexpo Lyon, 15 000 Français venus de toute la France se sont réunis autour de David Lisnard pour son premier meeting de campagne présidentielle. Alors que Nouvelle Énergie vient de franchir le cap des 200 000 adhérents.",
+    "date_detection": "18 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Santé",
+      "Énergie",
+      "Écologie",
+      "Travail"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative 18 décembre 2026 Reçu dans sa permanence de campagne à Cannes, David Lisnard a accordé un grand entretien à Valeurs actuelles. Il y présente les piliers de son projet pour faire de la France une superpuissance éducative, et répond aussi sur les économies budgétaires, l’immigration de travail, ainsi que sur les grandes questions de société. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+    "resume": "Actualités , Dans les médias Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère 18 décembre 2026 Dans un grand entretien accordé à L’Express, David Lisnard expose pour la première fois en détail sa vision géopolitique et militaire. Ukraine, Russie, Otan, Europe, Algérie, Proche-Orient : le candidat à l’élection présidentielle de 2027 défend une diplomatie réaliste, fondée sur la puissance intérieure et la défense des intérêts de la France.",
+    "date_detection": "18 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Immigration",
+      "Travail"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+  },
+  {
+    "type": "campagne_officielle",
+    "source": "Nouvelle Énergie",
+    "titre": "Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère 18 décembre 2026 Dans un grand entretien accordé à L’Express, David Lisnard expose pour la première fois en détail sa vision géopolitique et militaire. Ukraine, Russie, Otan, Europe, Algérie, Proche-Orient : le candidat à l’élection présidentielle de 2027 défend une diplomatie réaliste, fondée sur la puissance intérieure et la défense des intérêts de la France. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "resume": "Actualités , Dans les médias Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative 18 décembre 2026 Reçu dans sa permanence de campagne à Cannes, David Lisnard a accordé un grand entretien à Valeurs actuelles. Il y présente les piliers de son projet pour faire de la France une superpuissance éducative, et répond aussi sur les économies budgétaires, l’immigration de travail, ainsi que sur les grandes questions de société.",
+    "date_detection": "18 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Immigration",
+      "Travail"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
   }
 ]
