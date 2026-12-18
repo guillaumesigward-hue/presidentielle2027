@@ -3844,5 +3844,23 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10439 Pres Les Français et les discussions pendant les fêtes ODOXA 17 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2469",
+    "date_detection": "18 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10429 Pres Le piège du présent VARDAXOGLOU ADVISORY 17 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2468",
+    "date_detection": "18 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
   }
 ]
