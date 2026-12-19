@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-19T10:46:41.774244+00:00",
+  "last_checked_utc": "2026-12-19T20:17:08.363597+00:00",
   "last_checked_fr": "19 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -183,7 +183,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 11,
+    "interventions_media_detectees": 10,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
@@ -341,9 +341,8 @@
   },
   "sondages_automatiques": {
     "notices_examinees": 8,
-    "scenarios_extraits": 5,
+    "scenarios_extraits": 9,
     "non_exploitables": [
-      "https://www.commission-des-sondages.fr/medias/fichiers/add/2467",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2464",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
       "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
