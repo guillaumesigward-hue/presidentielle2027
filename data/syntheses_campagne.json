@@ -25,7 +25,7 @@
     "dernier_controle_utc": "2026-12-18T21:10:43.670570+00:00",
     "limite": "Source primaire de campagne : engagements attribués au candidat, sans validation indépendante de leur faisabilité.",
     "version": "synthese-campagne-v1",
-    "verification_differee": false,
+    "verification_differee": true,
     "source_nom": "Campagne de Jean-Luc Mélenchon",
     "type_source": "campagne",
     "type_intervention": "meeting"
