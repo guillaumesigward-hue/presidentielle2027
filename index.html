@@ -537,6 +537,37 @@
       color: #071d49;
     }
 
+    .candidate-filter {
+      margin: 20px 0 24px;
+      padding: 16px 18px;
+      border: 1px solid #d5e0ee;
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .candidate-filter label {
+      display: block;
+      margin-bottom: 8px;
+      color: #071d49;
+    }
+
+    .candidate-filter select {
+      width: min(100%, 560px);
+      min-height: 44px;
+      padding: 9px 12px;
+      border: 1px solid #9aacc3;
+      border-radius: 6px;
+      background: #fff;
+      color: #182033;
+      font: inherit;
+    }
+
+    .candidate-filter p {
+      margin: 9px 0 0;
+      color: #5c6575;
+      font-size: .92rem;
+    }
+
     footer {
       background: #071d49;
       color: #dce7f8;
@@ -650,6 +681,14 @@
       la fiche est indiquée comme <strong>non évaluée</strong>.
     </div>
 
+    <div class="candidate-filter">
+      <label for="programmes-candidat"><strong>Choisir un profil à étudier</strong></label>
+      <select id="programmes-candidat" onchange="afficherProgrammes()">
+        <option value="">Tous les profils suivis</option>
+      </select>
+      <p>La liste regroupe les candidatures déclarées et les personnes testées dans les sondages présentes dans les données du site. Leur statut est indiqué dans le menu ; une personne testée n’est pas présentée comme candidate déclarée.</p>
+    </div>
+
     <div id="programme-lisnard-axes" class="programme-general"></div>
 
     <div class="theme-buttons">
@@ -672,10 +711,13 @@
       seuls ne sont pas résumés. La liste des sources et le dernier bilan sont affichés ci-dessous.
     </p>
     <div id="interventions-bilan" class="interventions-bilan" aria-live="polite"></div>
-    <label for="actualites-candidat"><strong>Filtrer les fiches par personne</strong></label>
-    <select id="actualites-candidat" onchange="afficherActualites()" style="display:block;max-width:100%;padding:.65rem;margin:.5rem 0 1.5rem">
-      <option value="">Toutes les personnes suivies</option>
-    </select>
+    <div class="candidate-filter">
+      <label for="actualites-candidat"><strong>Choisir un profil pour ses actualités et interventions</strong></label>
+      <select id="actualites-candidat" onchange="afficherActualites()">
+        <option value="">Tous les profils suivis</option>
+      </select>
+      <p>Les mêmes profils sont proposés dans le filtre des programmes, avec leur statut de candidature ou de présence dans les sondages.</p>
+    </div>
     <h3>Discours, programmes, meetings et entretiens</h3>
     <p>Les résumés distinguent les propos documentés, les propositions, les conditions énoncées et ce que la source ne précise pas. Une modification de texte ou sa présence en ligne ne suffit pas à établir une nouvelle position politique, une mesure adoptée, son financement ou son efficacité.</p>
     <div class="grid" id="syntheses-grid" aria-live="polite"></div>
@@ -849,6 +891,48 @@ ecologie: "Écologie"
         ${escapeHtml(nom || "Voir la source")}
       </a>
     `;
+  }
+
+  function profilsSuivis() {
+    const profils = new Map();
+    const ajouter = item => {
+      const nom = typeof item === "string" ? item : item?.nom;
+      if (!nom || typeof nom !== "string") return;
+      const description = typeof item === "object" ? item.description || "" : "";
+      const nature = typeof item === "object" && item.nature === "personne_testee"
+        ? "personne_testee"
+        : /candidature déclarée/i.test(description)
+          ? "candidature_declaree"
+          : "statut_non_precise";
+      const precedent = profils.get(nom);
+      if (!precedent || (precedent.nature === "statut_non_precise" && nature !== "statut_non_precise")) {
+        profils.set(nom, { nom, nature });
+      }
+    };
+
+    (electionData?.candidatures || []).forEach(ajouter);
+    (programmesData?.pretendants || []).forEach(ajouter);
+    (electionData?.syntheses_campagne || []).forEach(item => ajouter(item.candidat));
+
+    return [...profils.values()].sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+  }
+
+  function actualiserSelecteurCandidat(id, choixActuel) {
+    const select = document.getElementById(id);
+    if (!select) return "";
+    const profils = profilsSuivis();
+    const choixValide = profils.some(profil => profil.nom === choixActuel) ? choixActuel : "";
+    const options = profils.map(profil => {
+      const statut = profil.nature === "personne_testee"
+        ? " — testée dans un sondage, candidature non déclarée"
+        : profil.nature === "candidature_declaree"
+          ? " — candidature déclarée"
+          : " — statut non précisé";
+      return `<option value="${escapeHtml(profil.nom)}">${escapeHtml(profil.nom + statut)}</option>`;
+    }).join("");
+    select.innerHTML = `<option value="">Tous les profils suivis (${profils.length})</option>${options}`;
+    select.value = choixValide;
+    return choixValide;
   }
 
   function afficherDates() {
@@ -1267,16 +1351,34 @@ ecologie: "Écologie"
     const container =
       document.getElementById("programmes-grid");
 
-    const personnes =
+    const select = document.getElementById("programmes-candidat");
+    const choixCandidat = actualiserSelecteurCandidat(
+      "programmes-candidat", select?.value || ""
+    );
+    const profils =
       programmesData?.pretendants || [];
+    const personnes = choixCandidat
+      ? profils.filter(personne => personne.nom === choixCandidat)
+      : profils;
 
-    if (!personnes.length) {
+    if (!profils.length) {
       container.innerHTML =
         '<div class="programme-card">Aucune fiche programme disponible.</div>';
+      afficherAxesProgrammeLisnard(choixCandidat);
       return;
     }
 
-    afficherAxesProgrammeLisnard();
+    if (choixCandidat && !personnes.length) {
+      container.innerHTML = `<article class="programme-card">
+        <h3>${escapeHtml(choixCandidat)}</h3>
+        <p>Aucune fiche programme détaillée n’est disponible pour ce profil dans les données actuelles.</p>
+        <p>Cette absence d’information ne permet pas de conclure à une position favorable ou défavorable.</p>
+      </article>`;
+      afficherAxesProgrammeLisnard(choixCandidat);
+      return;
+    }
+
+    afficherAxesProgrammeLisnard(choixCandidat);
 
     container.innerHTML = personnes.map(personne => {
       const theme =
@@ -1387,11 +1489,15 @@ ecologie: "Écologie"
           ${eclairagesAutomatiques(themeActif, personne.nom)}
         </article>
       `;
-    }).join("") + eclairagesAutomatiques(themeActif, null);
+    }).join("") + (choixCandidat ? "" : eclairagesAutomatiques(themeActif, null));
   }
 
-  function afficherAxesProgrammeLisnard() {
+  function afficherAxesProgrammeLisnard(choixCandidat = "") {
     const container = document.getElementById("programme-lisnard-axes");
+    if (choixCandidat && choixCandidat !== "David Lisnard") {
+      container.innerHTML = "";
+      return;
+    }
     const personne = programmesData?.pretendants?.find(
       candidat => candidat.nom === "David Lisnard"
     );
@@ -1448,10 +1554,10 @@ ecologie: "Écologie"
       document.getElementById("actualites-grid");
 
     const select = document.getElementById("actualites-candidat");
-    const choisi = select.value || "";
+    const choisi = actualiserSelecteurCandidat(
+      "actualites-candidat", select?.value || ""
+    );
     const syntheses = electionData?.syntheses_campagne || [];
-    const personnes = [...new Set(syntheses.map(x => x.candidat).concat((electionData?.actualites || []).flatMap(x => x.candidats_mentions || [])))].sort((a,b) => a.localeCompare(b, 'fr'));
-    select.innerHTML = '<option value="">Toutes les personnes suivies</option>' + personnes.map(nom => `<option value="${escapeHtml(nom)}" ${nom === choisi ? 'selected' : ''}>${escapeHtml(nom)}</option>`).join('');
     const retenues = syntheses.filter(x => !choisi || x.candidat === choisi).sort((a,b) =>
       String(b.date_evenement || b.date_publication || '').localeCompare(String(a.date_evenement || a.date_publication || '')));
     document.getElementById("syntheses-grid").innerHTML = retenues.length ? retenues.map(x => {

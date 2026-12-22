@@ -19,7 +19,7 @@ const buttons = ['ecole', 'sante', 'energie', 'fiscalite', 'ecologie'].map(theme
 const requests = [];
 const context = vm.createContext({
   console, Date, document: {
-    getElementById(id) { return elements[id] ||= { innerHTML: '' }; },
+    getElementById(id) { return elements[id] ||= { innerHTML: '', value: '' }; },
     querySelectorAll() { return buttons; }
   }, fetch: async url => {
     requests.push(url);
@@ -57,6 +57,32 @@ setImmediate(() => {
     assert(elements['programmes-grid'].innerHTML.includes('<article'));
   }
   const programmes = JSON.parse(fs.readFileSync(path.join(process.env.SITE_DATA_DIR || '.', 'data/programmes.json'), 'utf8'));
+  const election = JSON.parse(fs.readFileSync(path.join(process.env.SITE_DATA_DIR || '.', 'data/election.json'), 'utf8'));
+  const profilsAttendus = new Set([
+    ...election.candidatures.map(personne => personne.nom),
+    ...programmes.pretendants.map(personne => personne.nom)
+  ]);
+  const optionsProgramme = elements['programmes-candidat'].innerHTML;
+  assert.equal((optionsProgramme.match(/<option\b/g) || []).length, profilsAttendus.size + 1);
+  for (const nom of profilsAttendus) assert(optionsProgramme.includes(`value="${nom}"`), nom);
+  assert(optionsProgramme.includes('candidature déclarée'));
+  assert(optionsProgramme.includes('testée dans un sondage, candidature non déclarée'));
+  assert(elements['actualites-candidat'].innerHTML.includes('Tous les profils suivis'));
+  assert.equal(
+    (elements['actualites-candidat'].innerHTML.match(/<option\b/g) || []).length,
+    profilsAttendus.size + 1
+  );
+  elements['programmes-candidat'].value = 'Gabriel Attal';
+  vm.runInContext('afficherProgrammes()', context);
+  assert(elements['programmes-grid'].innerHTML.includes('Gabriel Attal'));
+  assert(!elements['programmes-grid'].innerHTML.includes('Bruno Retailleau'));
+  assert(!elements['programme-lisnard-axes'].innerHTML.includes('Vue d’ensemble'));
+  elements['programmes-candidat'].value = 'David Lisnard';
+  vm.runInContext('afficherProgrammes()', context);
+  assert(elements['programmes-grid'].innerHTML.includes('David Lisnard'));
+  assert(elements['programme-lisnard-axes'].innerHTML.includes('Vue d’ensemble'));
+  elements['programmes-candidat'].value = '';
+  vm.runInContext('afficherProgrammes()', context);
   const lisnard = programmes.pretendants.find(personne => personne.nom === 'David Lisnard');
   assert(lisnard.axes_generaux.dernier_controle_sources);
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Vue d’ensemble et autres volets du programme officiel'));
@@ -96,8 +122,14 @@ setImmediate(() => {
   assert(elements['interventions-bilan'].innerHTML.includes('Franceinfo'));
   assert(elements['interventions-bilan'].innerHTML.includes('interventions repérées'));
   assert(elements['interventions-bilan'].innerHTML.includes('3 accessibles sur 4 examinés'));
-  vm.runInContext('electionData.actualites = [{titre:"Lien sans texte",date_publication:"2026-11-01",controle:"automatique",resume_statut:"indisponible"},{titre:"Enquête résumée",date_publication:"2026-11-16",controle:"automatique",resume_statut:"disponible",resume:"Résumé attribué",source:"Disclose"}]; afficherActualites()', context);
+  vm.runInContext('electionData.actualites = [{titre:"Lien sans texte",date_publication:"2026-11-01",controle:"automatique",resume_statut:"indisponible",candidats_mentions:["Nathalie Arthaud"]},{titre:"Enquête résumée",date_publication:"2026-11-16",controle:"automatique",resume_statut:"disponible",resume:"Résumé attribué",source:"Disclose",candidats_mentions:["Marine Le Pen"]}]; afficherActualites()', context);
   assert(elements['actualites-grid'].innerHTML.indexOf('Enquête résumée') < elements['actualites-grid'].innerHTML.indexOf('Lien sans texte'));
+  elements['actualites-candidat'].value = 'Nathalie Arthaud';
+  vm.runInContext('afficherActualites()', context);
+  assert(elements['actualites-grid'].innerHTML.includes('Lien sans texte'));
+  assert(!elements['actualites-grid'].innerHTML.includes('Enquête résumée'));
+  elements['actualites-candidat'].value = '';
+  vm.runInContext('afficherActualites()', context);
   vm.runInContext(`electionData.syntheses_campagne = [
     {candidat:"Jean-Luc Mélenchon",titre:"Bourget",date_evenement:"2026-11-07",paragraphes:[{titre:"Mesures",texte:"<iframe src='x'>"}],url:"https://melenchon.fr/texte",point_reflexion:{version:"lecture-thematique-v2",analyse_par_sujet:[{theme:"École",statut:"aborde",elements:["École publique"]},{theme:"Santé",statut:"non_aborde",elements:[]}]}},
     {candidat:"Édouard Philippe",titre:"Retraites",date_evenement:"2026-11-12",paragraphes:[],url:"https://www.edouardphilippe.fr/programme/retraites"},
