@@ -3960,5 +3960,23 @@
     "statut": "À vérifier manuellement",
     "publication_automatique": false,
     "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10440 Pres Indices de popularite PR PM IFOP L'Opinion 21 decembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2473",
+    "date_detection": "22 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
+  },
+  {
+    "type": "commission_sondages",
+    "titre": "10443 Pres Baromètre image RN VERIAN Le Monde 18 décembre",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2472",
+    "date_detection": "22 décembre 2026",
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false,
+    "note": "Cette notice peut être une intention de vote, une enquête thématique ou une autre question d'opinion. Ne pas publier comme sondage électoral sans vérification du document."
   }
 ]
