@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T12:42:23.940846+00:00",
+  "last_checked_utc": "2026-12-22T17:38:52.990375+00:00",
   "articles": [
     {
       "titre": "À Lyon, le souffle de l’espoir : 15 000 Français réunis autour de David Lisnard | Nouvelle Énergie",
@@ -20,7 +20,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -43,7 +43,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -65,7 +65,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -87,7 +87,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -105,7 +105,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -131,8 +131,8 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
-      "resume_tente_utc": "2026-12-22T12:58:25.175926+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
+      "resume_tente_utc": "2026-12-22T17:55:05.257077+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
       "resume": "Selon Blast, l'article de Gabriel Zucman intitulé 'Les erreurs économiques de Lisnard' critique les propositions de David Lisnard visant à réduire les dépenses publiques de 200 milliards d'euros par an. Zucman affirme que ces économies ne sont pas réalisables sans sacrifier des services essentiels comme l'éducation et la santé.\n\nDavid Lisnard n'a pas fourni de réponse directe à ces critiques dans l'article. L'article souligne que les propositions de Lisnard pourraient entraîner une privatisation de l'assurance maladie, ce qui, selon Zucman, pourrait coûter plus cher à la collectivité.",
@@ -153,7 +153,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_tente_utc": "2026-12-14T22:51:58.276926+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -175,8 +175,8 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
-      "resume_tente_utc": "2026-12-22T12:53:33.864421+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
+      "resume_tente_utc": "2026-12-22T17:50:15.225304+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Résumé indisponible : extraction ou contrôle automatique non abouti. Aucun contenu supplémentaire n’a été inventé.",
       "resume_erreur": "ValueError"
@@ -200,7 +200,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_tente_utc": "2026-12-14T22:46:26.946413+00:00",
       "resume_statut": "disponible",
       "resume_limite": "Résumé automatique du texte accessible. Les affirmations restent attribuées au média et ne sont pas vérifiées indépendamment.",
@@ -224,7 +224,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -244,7 +244,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -262,7 +262,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -282,7 +282,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Publication officielle de campagne — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     },
@@ -300,7 +300,7 @@
       "perimetre": "candidats-v1",
       "enquete_anterieure": false,
       "nature": "Lien de presse — contrôle automatique",
-      "derniere_verification_utc": "2026-12-22T12:42:23.940846+00:00",
+      "derniere_verification_utc": "2026-12-22T17:38:52.990375+00:00",
       "resume_statut": "indisponible",
       "resume_limite": "Le texte accessible est insuffisant pour produire un résumé détaillé fiable."
     }
