@@ -85,11 +85,18 @@ setImmediate(() => {
   vm.runInContext('afficherProgrammes()', context);
   const lisnard = programmes.pretendants.find(personne => personne.nom === 'David Lisnard');
   assert(lisnard.axes_generaux.dernier_controle_sources);
+  assert(elements['programmes-grid'].innerHTML.includes('David Lisnard'));
+  assert(elements['programmes-grid'].innerHTML.includes('Gabriel Attal'));
+  assert.equal(elements['programme-lisnard-axes'].innerHTML, '');
+  elements['programmes-candidat'].value = 'David Lisnard';
+  vm.runInContext('afficherProgrammes()', context);
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Vue d’ensemble et autres volets du programme officiel'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Sécurité et justice'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Immigration'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes('Agriculture et souveraineté alimentaire'));
   assert(elements['programme-lisnard-axes'].innerHTML.includes(`Sources contrôlées le ${lisnard.axes_generaux.dernier_controle_sources}`));
+  elements['programmes-candidat'].value = '';
+  vm.runInContext('afficherProgrammes()', context);
   vm.runInContext("themeActif = 'ecole'; afficherProgrammes()", context);
   assert(elements['programmes-grid'].innerHTML.includes('programme officiel de Nouvelle Énergie'));
   const datesControleEcole = programmes.pretendants

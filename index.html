@@ -665,10 +665,9 @@
     <h2>Programmes par thème</h2>
 
     <p class="section-intro">
-      Les cinq thèmes prioritaires sont présentés directement sur le site :
-      mesures, chiffrage ou financement lorsqu'ils sont disponibles,
-      populations concernées et sources. Une synthèse distincte présente
-      également les axes généraux et les dossiers spécifiques du programme de David Lisnard.
+      Les programmes des profils suivis sont présentés au même niveau et peuvent être filtrés par thème ou par profil.
+      Les mesures, leur chiffrage ou financement lorsqu'ils sont disponibles, les populations concernées et les sources sont indiqués.
+      Le niveau de détail dépend des informations publiques disponibles pour chaque personne.
     </p>
 
     <div class="methodology">
@@ -682,11 +681,11 @@
     </div>
 
     <div class="candidate-filter">
-      <label for="programmes-candidat"><strong>Choisir un profil à étudier</strong></label>
+      <label for="programmes-candidat"><strong>Choisir un candidat ou profil à étudier</strong></label>
       <select id="programmes-candidat" onchange="afficherProgrammes()">
         <option value="">Tous les profils suivis</option>
       </select>
-      <p>La liste regroupe les candidatures déclarées et les personnes testées dans les sondages présentes dans les données du site. Leur statut est indiqué dans le menu ; une personne testée n’est pas présentée comme candidate déclarée.</p>
+      <p>La liste comprend les candidatures déclarées et les personnes testées dans les sondages. Le statut est indiqué pour chacun ; une personne testée n’est pas présentée comme candidate déclarée.</p>
     </div>
 
     <div id="programme-lisnard-axes" class="programme-general"></div>
@@ -1494,7 +1493,7 @@ ecologie: "Écologie"
 
   function afficherAxesProgrammeLisnard(choixCandidat = "") {
     const container = document.getElementById("programme-lisnard-axes");
-    if (choixCandidat && choixCandidat !== "David Lisnard") {
+    if (choixCandidat !== "David Lisnard") {
       container.innerHTML = "";
       return;
     }
