@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-23T12:18:47.355968+00:00",
+  "last_checked_utc": "2026-12-23T21:58:14.790168+00:00",
   "last_checked_fr": "23 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -22,14 +22,50 @@
       "url": "https://www.blast-info.fr/",
       "publication_automatique": false,
       "raison": "Détections soumises aux contrôles automatiques de publication.",
-      "detections": 0,
+      "detections": 2,
       "liens_examines": 16,
       "extractions_vides": 4,
-      "liens_trouves": 118,
+      "liens_trouves": 117,
       "etat_extraction": "partielle",
       "mise_a_jour": {
-        "nombre": 0,
-        "articles": []
+        "nombre": 2,
+        "articles": [
+          {
+            "type": "media_independant_investigation",
+            "source": "Blast",
+            "titre": "🦏 Lisnard : le slop français",
+            "url": "https://www.blast-info.fr/emissions/2026/lisnard-le-slop-francais-1MCVGA_VTq-vqP1CIFtAdw",
+            "resume": "Bienvenue dans Rhinocéros, aujourd’hui on va bien sûr revenir sur le phénomène médiatique du moment : David Lisnard. Vous n’avez pas pu y échapper, le nom du maire de Cannes est sur toutes les bouches, on en parle partout... Nan mais ça c’était notre conclusion faut pas dire ça tout de suite.",
+            "date_detection": "23 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          },
+          {
+            "type": "media_independant_investigation",
+            "source": "Blast",
+            "titre": "Les antisémites, c'est eux",
+            "url": "https://www.blast-info.fr/emissions/2026/les-antisemites-c-est-eux-2PYbrmc5Twy9bCUGpWxU-A",
+            "resume": "Dans ce dernier épisode de Propaganda pour 2026, on va faire un point sur la campagne pour voir quels rapports de force se dessinent et quelles dynamiques structurelles se dégagent. On parlera des dingueries de Lisnard, de l’accord insoumis-écolos et de l’article de Mediapart. Bref, ce qu’il faut pour tout comprendre avant les fêtes.",
+            "date_detection": "23 décembre 2026",
+            "nature": "actualité à qualifier",
+            "themes": [
+              "Finances publiques",
+              "Institutions / libertés publiques"
+            ],
+            "candidats_mentions": [
+              "David Lisnard"
+            ],
+            "statut": "À vérifier manuellement",
+            "publication_automatique": false,
+            "note": "Extrait automatique incomplet possible. Vérifier la source, les chiffres et le contexte avant publication."
+          }
+        ]
       }
     },
     "disclose": {
@@ -158,7 +194,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 4,
+    "interventions_media_detectees": 5,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
@@ -298,15 +334,16 @@
     ]
   },
   "resumes_automatiques": {
-    "resumes": 0,
+    "resumes": 1,
     "reutilises": 2,
-    "indisponibles": 12,
+    "indisponibles": 11,
     "modele": "Qwen/Qwen2.5-14B-Instruct-GGUF",
     "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
-    "rejets": {},
+    "rejets": {
+      "noms": 1
+    },
     "erreurs": {
-      "OSError": 1,
-      "RuntimeError": 1
+      "ValueError": 1
     }
   },
   "publications_par_media": {
