@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T12:26:58.521164+00:00",
+  "last_checked_utc": "2026-12-24T22:00:16.640799+00:00",
   "last_checked_fr": "24 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -333,15 +333,16 @@
     ]
   },
   "resumes_automatiques": {
-    "resumes": 0,
+    "resumes": 1,
     "reutilises": 2,
-    "indisponibles": 12,
+    "indisponibles": 11,
     "modele": "Qwen/Qwen2.5-14B-Instruct-GGUF",
     "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
-    "rejets": {},
+    "rejets": {
+      "noms": 1
+    },
     "erreurs": {
-      "OSError": 1,
-      "RuntimeError": 1
+      "ValueError": 1
     }
   },
   "publications_par_media": {
