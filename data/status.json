@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-25T12:13:44.001866+00:00",
+  "last_checked_utc": "2026-12-25T21:58:28.064176+00:00",
   "last_checked_fr": "25 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -25,7 +25,7 @@
       "detections": 2,
       "liens_examines": 16,
       "extractions_vides": 4,
-      "liens_trouves": 117,
+      "liens_trouves": 116,
       "etat_extraction": "partielle",
       "mise_a_jour": {
         "nombre": 2,
