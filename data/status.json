@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-12-29T01:06:44.622437+00:00",
+  "last_checked_utc": "2026-12-29T13:33:04.883052+00:00",
   "last_checked_fr": "29 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
       "ok": true,
       "url": "https://www.commission-des-sondages.fr/notices/",
-      "notices_detectees": 276,
-      "dernier_id_detecte": 2473,
+      "notices_detectees": 279,
+      "dernier_id_detecte": 2476,
       "publication_automatique": false,
       "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
     },
@@ -215,7 +215,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 4,
+    "interventions_media_detectees": 2,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
@@ -355,8 +355,8 @@
     ]
   },
   "resumes_automatiques": {
-    "resumes": 2,
-    "reutilises": 1,
+    "resumes": 1,
+    "reutilises": 2,
     "indisponibles": 11,
     "modele": "Qwen/Qwen2.5-14B-Instruct-GGUF",
     "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
