@@ -2071,5 +2071,71 @@
     ],
     "statut": "À vérifier manuellement",
     "publication_automatique": false
+  },
+  {
+    "source": "Nouvelle Énergie",
+    "titre": "Comment David Lisnard veut présider la France. 29 décembre 2026 Tout au long du mois de décembre, Le Grand Continent a publié une série de six entretiens-fleuves avec les principaux candidats à l’élection présidentielle de 2027. Après Marine Le Pen, Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann et Jean-Luc Mélenchon, Benjamin Morel, chercheur et constitutionnaliste à l’université Paris II Panthéon-Assas, a interrogé David Lisnard, président de Nouvelle Énergie et maire de Cannes, sur sa conception de l’État, du droit et du pouvoir présidentiel. Dans ce grand entretien, il expose sa vision des institutions, de la souveraineté, des libertés et de la réorganisation de l’action publique. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "resume": "Actualités Cannes : 85 millions d’euros de dette en moins, des investissements record et une fiscalité maîtrisée 29 décembre 2026 Pour la treizième année consécutive, David Lisnard démontre à Cannes qu’une gestion rigoureuse des finances publiques permet de conjuguer désendettement, maîtrise de la fiscalité, investissements ambitieux et amélioration du service public. Des résultats concrets qui illustrent la méthode de « rigueur bénéfique » défendue par le président de Nouvelle Énergie.",
+    "date_detection": "29 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie",
+      "Fiscalité",
+      "Finances publiques"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
+  },
+  {
+    "source": "Nouvelle Énergie",
+    "titre": "Cannes : 85 millions d’euros de dette en moins, des investissements record et une fiscalité maîtrisée 29 décembre 2026 Pour la treizième année consécutive, David Lisnard démontre à Cannes qu’une gestion rigoureuse des finances publiques permet de conjuguer désendettement, maîtrise de la fiscalité, investissements ambitieux et amélioration du service public. Des résultats concrets qui illustrent la méthode de « rigueur bénéfique » défendue par le président de Nouvelle Énergie. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/cannes-85-millions-deuros-de-dette-en-moins-des-investissements-record-et-une-fiscalite-maitrisee/",
+    "resume": "Actualités Brigitte Bardot rejoint le patrimoine cinématographique cannois 29 décembre 2026 Mercredi 16 décembre 2026, David Lisnard a inauguré une fresque monumentale de 140 m² à l’effigie de Brigitte Bardot. Située avenue du Docteur Picaud, cette nouvelle œuvre rend hommage à une figure incontournable du cinéma français et international, symbole de liberté et d’engagement pour la cause animale.",
+    "date_detection": "29 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie",
+      "Fiscalité",
+      "Finances publiques"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
+  },
+  {
+    "source": "Nouvelle Énergie",
+    "titre": "Brigitte Bardot rejoint le patrimoine cinématographique cannois 29 décembre 2026 Mercredi 16 décembre 2026, David Lisnard a inauguré une fresque monumentale de 140 m² à l’effigie de Brigitte Bardot. Située avenue du Docteur Picaud, cette nouvelle œuvre rend hommage à une figure incontournable du cinéma français et international, symbole de liberté et d’engagement pour la cause animale. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/brigitte-bardot-rejoint-le-patrimoine-cinematographique-cannois/",
+    "resume": "Actualités Un hommage à deux figures emblématiques 29 décembre 2026 Lors du conseil municipal de Cannes du 17 décembre 2026, une minute de silence a été observée à la mémoire de Ginette Kolinka, rescapée d’un camp de concentration et décédée le 9 décembre, ainsi que de Jean-Paul Gendre, cofondateur du rugby club de Cannes disparu le 20 novembre à 86 ans.",
+    "date_detection": "29 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
+  },
+  {
+    "source": "Nouvelle Énergie",
+    "titre": "Cannes récompensée pour son engagement dans la lutte contre les arrêts cardiaques 29 décembre 2026 Le 26 novembre 2026, la municipalité de Cannes, conduite par David Lisnard, a obtenu le label national « Ma commune a du cœur », décerné par l’association Staying Alive. Avec trois cœurs, soit la plus haute distinction de ce label, Cannes voit reconnue sa politique de prévention et de lutte contre les arrêts cardiaques engagée depuis 2014. Lire l’article",
+    "url": "https://www.unenouvelleenergie.fr/cannes-recompensee-pour-son-engagement-dans-la-lutte-contre-les-arrets-cardiaques/",
+    "resume": "Actualités « Il ne faut pas venir dire n’importe quoi parce qu’il y a les médias ! » 29 décembre 2026 Réduction des émissions de gaz à effet de serre, transition énergétique, logements sociaux, intelligence artificielle… La majorité municipale de Cannes a déroulé sa politique en faveur du développement durable, mais le débat a été vif lors du conseil municipal, avec l’opposition de droite comme de gauche.",
+    "date_detection": "29 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
   }
 ]
