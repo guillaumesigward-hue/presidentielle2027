@@ -2052,5 +2052,24 @@
     ],
     "statut": "À vérifier manuellement",
     "publication_automatique": false
+  },
+  {
+    "source": "Blast",
+    "titre": "Guerre numérique et astroturfing : plongée dans la campagne en ligne de David Lisnard",
+    "url": "https://www.blast-info.fr/articles/2026/guerre-numerique-et-astroturfing-plongee-dans-la-campagne-en-ligne-de-david-lisnard-drysAH_DQOOkcwBH7Xf8Ug",
+    "resume": "Tout commence par des courbes qui s’affolent. En quelques mois, David Lisnard est passé de 2 % à une fourchette comprise entre 15 % et 21 % dans les sondages présidentiels, selon les instituts. Sur Instagram, son compteur est passé de 110 000 à plus de 780 000 abonnés entre le 2 juillet et le 16 décembre.",
+    "date_detection": "29 décembre 2026",
+    "nature": "actualité à qualifier",
+    "themes": [
+      "Énergie",
+      "Finances publiques",
+      "Institutions / libertés publiques",
+      "Immigration"
+    ],
+    "candidats_mentions": [
+      "David Lisnard"
+    ],
+    "statut": "À vérifier manuellement",
+    "publication_automatique": false
   }
 ]
