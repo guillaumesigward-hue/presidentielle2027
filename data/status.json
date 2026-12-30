@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-12-30T12:52:11.642256+00:00",
+  "last_checked_utc": "2026-12-30T22:47:16.473547+00:00",
   "last_checked_fr": "30 décembre 2026",
   "publication_automatique": true,
   "sources": {
     "commission_sondages": {
       "ok": true,
       "url": "https://www.commission-des-sondages.fr/notices/",
-      "notices_detectees": 280,
-      "dernier_id_detecte": 2477,
+      "notices_detectees": 281,
+      "dernier_id_detecte": 2478,
       "publication_automatique": false,
       "raison": "La rubrique présidentielle de la Commission peut contenir des enquêtes thématiques qui ne sont pas des intentions de vote. Seuls les tableaux explicitement identifiés et contrôlés sont extraits automatiquement."
     },
@@ -222,7 +222,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 2,
+    "interventions_media_detectees": 3,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
@@ -233,8 +233,7 @@
         "ok": true
       },
       "https://www.rtl.fr/actu/politique": {
-        "ok": false,
-        "erreur": "HTTPError"
+        "ok": true
       },
       "https://www.europe1.fr/politique": {
         "ok": true
@@ -267,7 +266,8 @@
         "ok": true
       },
       "https://melenchon2027.fr/": {
-        "ok": true
+        "ok": false,
+        "erreur": "HTTPError"
       },
       "https://www.edouardphilippe.fr/": {
         "ok": true
@@ -314,8 +314,8 @@
       {
         "nom": "RTL",
         "url": "https://www.rtl.fr/actu/politique",
-        "ok": false,
-        "erreur": "HTTPError"
+        "ok": true,
+        "erreur": null
       },
       {
         "nom": "Europe 1",
@@ -394,8 +394,8 @@
     "date_verification_fr": "30 décembre 2026"
   },
   "campagnes_automatiques": {
-    "pages_examinees": 71,
-    "pages_accessibles": 59,
+    "pages_examinees": 68,
+    "pages_accessibles": 54,
     "propositions_extraites": 2,
     "statuts_actualises": 0,
     "sources": {
@@ -412,8 +412,8 @@
         "accessibles": 5
       },
       "Jean-Luc Mélenchon": {
-        "examinees": 10,
-        "accessibles": 5
+        "examinees": 7,
+        "accessibles": 0
       },
       "Édouard Philippe": {
         "examinees": 9,
