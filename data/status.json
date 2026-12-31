@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-31T13:06:11.078137+00:00",
+  "last_checked_utc": "2026-12-31T22:42:06.075055+00:00",
   "last_checked_fr": "31 décembre 2026",
   "publication_automatique": true,
   "sources": {
@@ -222,7 +222,7 @@
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
-    "interventions_media_detectees": 3,
+    "interventions_media_detectees": 2,
     "interventions_media_accessibles": 0,
     "syntheses_media": 0,
     "sources": {
@@ -233,7 +233,8 @@
         "ok": true
       },
       "https://www.rtl.fr/actu/politique": {
-        "ok": true
+        "ok": false,
+        "erreur": "HTTPError"
       },
       "https://www.europe1.fr/politique": {
         "ok": true
@@ -314,8 +315,8 @@
       {
         "nom": "RTL",
         "url": "https://www.rtl.fr/actu/politique",
-        "ok": true,
-        "erreur": null
+        "ok": false,
+        "erreur": "HTTPError"
       },
       {
         "nom": "Europe 1",
