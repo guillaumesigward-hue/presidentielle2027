@@ -33,30 +33,28 @@
   {
     "candidat": "Bruno Retailleau",
     "url": "https://www.avecretailleau.fr/projet/theme/logement",
-    "titre": "Bruno Retailleau : construction de logements et règles du marché locatif",
-    "empreinte": "faaacd4523bffa1ce1254d3079101597f29160b3004d64624ef2cb0655b3de69",
+    "titre": "Logement · Le projet · Bruno Retailleau 2027",
+    "empreinte": "9de7c92efa63f60a7f170d5e6e53b4bf96575e5c06bd045b45dc3e18bf7220b5",
     "date_publication": null,
-    "date_evenement": null,
+    "source_nom": "Campagne de Bruno Retailleau",
+    "type_source": "campagne",
+    "type_intervention": "publication",
+    "nature": "Synthèse automatique de source primaire",
     "paragraphes": [
       {
-        "titre": "L’objectif et les moyens",
-        "texte": "Le projet de Bruno Retailleau vise un million de logements supplémentaires en cinq ans. Il mise sur une construction facilitée avec les maires, des incitations aux communes et la transformation de bureaux inutilisés en logements. Il propose aussi un gel de dix ans des normes de construction."
+        "titre": "Propositions présentées",
+        "texte": "Bruno Retailleau propose de construire un million de logements supplémentaires en cinq ans. Il critique la pénurie de logements et les normes de construction actuelles, qui selon lui, déséquilibrent le marché. Il propose 16 mesures pour faciliter l'accès au logement, notamment en gelant les normes de construction pendant dix ans et en supprimant l'encadrement des loyers."
       },
       {
-        "titre": "Les changements de règles",
-        "texte": "Son projet prévoit de supprimer l’encadrement des loyers, de lever les interdictions de louer liées au DPE et d’abroger le ZAN. Il souhaite faciliter l’achat de logements HLM par leurs locataires et rendre les intérêts d’emprunt déductibles pour les familles."
-      },
-      {
-        "titre": "Ce qui reste à apprécier",
-        "texte": "Il s’agit des engagements du candidat, sans démonstration ici de leurs effets sur les loyers ou de leur coût total. La page consultée ne permet pas de dater précisément l’annonce initiale."
+        "titre": "Mise en œuvre et points non précisés",
+        "texte": "Les mesures proposées nécessitent des financements et des ajustements législatifs. Le document ne précise pas comment ces mesures seront financées ni quelles seront les conséquences sur le marché immobilier."
       }
     ],
-    "nature": "Synthèse sourcée du programme",
-    "evolution": "Engagements actuellement publiés ; date initiale et nouveauté politique non établies.",
-    "dernier_controle_utc": "2026-12-13T19:59:50.014050+00:00",
-    "limite": "Source primaire de campagne : engagements attribués au candidat, sans validation indépendante de leur faisabilité.",
     "version": "synthese-campagne-v1",
-    "verification_differee": true
+    "dernier_controle_utc": "2027-01-01T13:41:02.680190+00:00",
+    "date_evenement": null,
+    "evolution": "Texte source modifié depuis le contrôle du 2026-12-13. Synthèse actualisée ; la nouveauté de chaque proposition reste à établir.",
+    "limite": "Propositions de campagne attribuées à leur source, sans validation indépendante de leur faisabilité."
   },
   {
     "candidat": "Jean-Luc Mélenchon",
