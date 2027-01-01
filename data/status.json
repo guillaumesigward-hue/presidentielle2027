@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2027-01-01T13:40:11.798663+00:00",
+  "last_checked_utc": "2027-01-01T22:45:59.166908+00:00",
   "last_checked_fr": "1 janvier 2027",
   "publication_automatique": true,
   "sources": {
@@ -217,8 +217,8 @@
     }
   },
   "syntheses_campagne": {
-    "documents_examines": 3,
-    "accessibles": 2,
+    "documents_examines": 2,
+    "accessibles": 1,
     "syntheses": 6,
     "reportes": 1,
     "sources_radio_television": 10,
@@ -295,9 +295,6 @@
         "erreur": "HTTPError"
       },
       "https://www.edouardphilippe.fr/programme/retraites": {
-        "ok": true
-      },
-      "https://www.avecretailleau.fr/projet/theme/logement": {
         "ok": true
       }
     },

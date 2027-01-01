@@ -54,7 +54,8 @@
     "dernier_controle_utc": "2027-01-01T13:41:02.680190+00:00",
     "date_evenement": null,
     "evolution": "Texte source modifié depuis le contrôle du 2026-12-13. Synthèse actualisée ; la nouveauté de chaque proposition reste à établir.",
-    "limite": "Propositions de campagne attribuées à leur source, sans validation indépendante de leur faisabilité."
+    "limite": "Propositions de campagne attribuées à leur source, sans validation indépendante de leur faisabilité.",
+    "verification_differee": true
   },
   {
     "candidat": "Jean-Luc Mélenchon",
